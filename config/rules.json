@@ -118,7 +118,12 @@
     "SolidPool",
     "TrueLayer",
     "Hugging Face",
-    "Google DeepMind"
+    "Google DeepMind",
+    "Monero",
+    "Helius",
+    "DeepSeek",
+    "Arkham",
+    "XRP Ledger"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -305,6 +310,11 @@
     "SolidPool": "Privacy",
     "TrueLayer": "Agentic Wallet",
     "Hugging Face": "AI",
-    "Google DeepMind": "AI"
+    "Google DeepMind": "AI",
+    "Monero": "Privacy",
+    "Helius": "Privacy",
+    "DeepSeek": "AI",
+    "Arkham": "Privacy",
+    "XRP Ledger": "Privacy"
   }
 }
