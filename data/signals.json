@@ -1835,7 +1835,7 @@
       "url": "https://www.coingecko.com/en/coins/evaa-protocol",
       "category": "Web3",
       "type": "News",
-      "summary": "EVAA Protocol is in CoinGecko's top trending searches in the last 24 hours, rank #216.",
+      "summary": "EVAA Protocol is in CoinGecko's top trending searches in the last 24 hours, rank #224.",
       "angle": "",
       "score": 40,
       "published_at": "2026-11-30",
@@ -1844,15 +1844,15 @@
       "tags": []
     },
     {
-      "id": "auto-trending-on-coingecko-extended-xten",
-      "title": "Trending on CoinGecko: Extended (XTEN)",
+      "id": "auto-trending-on-coingecko-world-liberty-financial-wlfi",
+      "title": "Trending on CoinGecko: World Liberty Financial (WLFI)",
       "project": "",
       "source": "CoinGecko Trending",
       "source_type": "api",
-      "url": "https://www.coingecko.com/en/coins/extended-2",
+      "url": "https://www.coingecko.com/en/coins/world-liberty-financial",
       "category": "Web3",
       "type": "News",
-      "summary": "Extended is in CoinGecko's top trending searches in the last 24 hours, rank #414.",
+      "summary": "World Liberty Financial is in CoinGecko's top trending searches in the last 24 hours, rank #106.",
       "angle": "",
       "score": 40,
       "published_at": "2026-11-30",
@@ -1895,32 +1895,15 @@
       "tags": []
     },
     {
-      "id": "auto-trending-on-coingecko-world-liberty-financial-wlfi",
-      "title": "Trending on CoinGecko: World Liberty Financial (WLFI)",
+      "id": "auto-trending-on-coingecko-extended-xten",
+      "title": "Trending on CoinGecko: Extended (XTEN)",
       "project": "",
       "source": "CoinGecko Trending",
       "source_type": "api",
-      "url": "https://www.coingecko.com/en/coins/world-liberty-financial",
+      "url": "https://www.coingecko.com/en/coins/extended-2",
       "category": "Web3",
       "type": "News",
-      "summary": "World Liberty Financial is in CoinGecko's top trending searches in the last 24 hours, rank #106.",
-      "angle": "",
-      "score": 40,
-      "published_at": "2026-11-30",
-      "discovered_at": "2026-11-30",
-      "manual": false,
-      "tags": []
-    },
-    {
-      "id": "auto-trending-on-coingecko-hyperliquid-hype",
-      "title": "Trending on CoinGecko: Hyperliquid (HYPE)",
-      "project": "",
-      "source": "CoinGecko Trending",
-      "source_type": "api",
-      "url": "https://www.coingecko.com/en/coins/hyperliquid",
-      "category": "Web3",
-      "type": "News",
-      "summary": "Hyperliquid is in CoinGecko's top trending searches in the last 24 hours, rank #10.",
+      "summary": "Extended is in CoinGecko's top trending searches in the last 24 hours, rank #416.",
       "angle": "",
       "score": 40,
       "published_at": "2026-11-30",
@@ -1938,6 +1921,23 @@
       "category": "Web3",
       "type": "News",
       "summary": "Derive is in CoinGecko's top trending searches in the last 24 hours, rank #107.",
+      "angle": "",
+      "score": 40,
+      "published_at": "2026-11-30",
+      "discovered_at": "2026-11-30",
+      "manual": false,
+      "tags": []
+    },
+    {
+      "id": "auto-trending-on-coingecko-hyperliquid-hype",
+      "title": "Trending on CoinGecko: Hyperliquid (HYPE)",
+      "project": "",
+      "source": "CoinGecko Trending",
+      "source_type": "api",
+      "url": "https://www.coingecko.com/en/coins/hyperliquid",
+      "category": "Web3",
+      "type": "News",
+      "summary": "Hyperliquid is in CoinGecko's top trending searches in the last 24 hours, rank #10.",
       "angle": "",
       "score": 40,
       "published_at": "2026-11-30",
@@ -2026,6 +2026,23 @@
       "angle": "",
       "score": 46,
       "published_at": "2026-11-30",
+      "discovered_at": "2026-11-30",
+      "manual": false,
+      "tags": []
+    },
+    {
+      "id": "auto-github-activity-auditware-zedr",
+      "title": "GitHub activity: Auditware/zedr",
+      "project": "Auditware/zedr",
+      "source": "GitHub Search",
+      "source_type": "api",
+      "url": "https://github.com/Auditware/zedr",
+      "category": "Privacy",
+      "type": "Release",
+      "summary": "Privacy EDR for Web3 teams powered by ZK Proofs",
+      "angle": "",
+      "score": 65,
+      "published_at": "2026-11-23",
       "discovered_at": "2026-11-30",
       "manual": false,
       "tags": []
@@ -2210,6 +2227,26 @@
       ]
     },
     {
+      "id": "auto-midnight-release-midnight-ledger-proof-server-10-0-0-rc-0",
+      "title": "Midnight release: midnight-ledger proof-server-10.0.0-rc.0",
+      "project": "Midnight",
+      "source": "GitHub Project Watch",
+      "source_type": "github",
+      "url": "https://github.com/midnightntwrk/midnight-ledger/releases/tag/proof-server-10.0.0-rc.0",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "summary": "Proof Server 10.0.0-rc.0. Image: `ghcr.io/midnight-ntwrk/proof-server:10.0.0-rc.0` (also `docker.io/midnightntwrk/proof-server:10.0.0-rc.0`)\nDigest: `sha256:42ae844046d47b40b201077054f36984290cdef0874515f70ba0166a8218fe8a`\n\nVerify the build manifest with the attached public key:\n\n```\ngpg --import midnight-proof-server-public.asc\ngpg --verify build-manifest.json.asc build-manife",
+      "angle": "",
+      "score": 78,
+      "published_at": "2026-11-30",
+      "discovered_at": "2026-11-30",
+      "manual": false,
+      "tags": [
+        "midnight",
+        "release"
+      ]
+    },
+    {
       "id": "auto-nillion-dev-activity-nilvm",
       "title": "Nillion dev activity: nilvm",
       "project": "Nillion",
@@ -2287,6 +2324,26 @@
       "tags": [
         "coinbase agentkit",
         "development"
+      ]
+    },
+    {
+      "id": "auto-crossmint-release-crossmint-swift-sdk-1-6-0",
+      "title": "Crossmint release: crossmint-swift-sdk 1.6.0",
+      "project": "Crossmint",
+      "source": "GitHub Project Watch",
+      "source_type": "github",
+      "url": "https://github.com/Crossmint/crossmint-swift-sdk/releases/tag/1.6.0",
+      "category": "Agentic Wallet",
+      "type": "Project Watch",
+      "summary": "Release 1.6.0. ## What's Changed\n* Read quorum signers on wallets by @tomas-martins-crossmint in https://github.com/Crossmint/crossmint-swift-sdk/pull/202\n* Read quorum approval progress on transactions by @tomas-martins-crossmint in https://github.com/Crossmint/crossmint-swift-sdk/pull/208\n* Approve as a quorum signer by @tomas-martins-crossmint in https://github.com/Crossmint",
+      "angle": "",
+      "score": 78,
+      "published_at": "2026-11-23",
+      "discovered_at": "2026-11-30",
+      "manual": false,
+      "tags": [
+        "crossmint",
+        "release"
       ]
     }
   ]
