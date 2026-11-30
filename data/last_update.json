@@ -1,5 +1,6 @@
 {
-  "updated_at": "2026-11-30 17:28 UTC",
-  "auto_count": 48,
-  "total": 120
+  "last_update": "2026-11-30T19:00:00+01:00",
+  "note": "Sweep 2026-11-30 evening (repair run). Found the 6 evening signals and GMADAO already live on remote from an earlier 18:00 WAT local merge whose push landed; merged onto the fresh remote snapshot instead so stale auto entries were not resurrected. Expired 12 signals published Nov 23 (7-day window). All 6 evening signals re-verified against their sources: Monero Coindoo Nov 29, Gloam Startup in 60 Nov 30, Hoskinson DeFi Planet Nov 30, GPTOnline AI shutdown Nov 30, Hum Pub x402 Nov 29, AgentShield The Colony Nov 29. PlunderPort re-checked live: still Minting soon, 0 of 3,333, as of 18:39 WAT Nov 30. Money: added 1 Campaign, Binance Agentic Wallet sharing campaign, 5,000 USDT, to Dec 3 08:15 UTC, needs a completed Prediction Market trade first. No money retired: Binance challenges and mini-game close Nov 30 23:59 UTC, CreditVeto closes Nov 30, ElevenLabs closes Nov 30 11:59:59 PM ET, all still open at the evening check, retire next run. Ambassador forms re-checked live: Chronimy, each::labs, LTX Studio, OrcaRouter all open.",
+  "signals": 108,
+  "updated_at": "2026-11-30T19:00:00+01:00"
 }

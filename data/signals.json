@@ -540,7 +540,7 @@
       "score": 72,
       "source": "PlunderPort",
       "source_type": "project",
-      "summary": "PlunderPort planned a free mint of 3,333 Genesis Captains for Nov 29: GTD 2,800, FCFS 500, public the rest, team 33. Free plus network fee, up to 3 per wallet in each stage, and any captains left unminted are burned. Captains are omnichain NFTs built on LayerZero's ONFT standard: mint from Robinhood, Base, Arbitrum, Ethereum or ApeChain, every captain lands on Robinhood Chain, and from Nov 30 they can move on to Zero. Holders get 40 percent more voyage loot, up to 70 percent with three captains. The game and the PP token launch Nov 30. Honest caveats: the mint did not open on Nov 29, the mint page still reads 'Minting soon' with 0 of 3,333 minted as of 17:41 WAT on Nov 30 and says to follow PlunderPort on X for the exact time, so the date slipped and no stage time is confirmed; the game launches today, Nov 30; the NFT contract is announced only at mint, and the PP token has no contract, network or supply announced.",
+      "summary": "PlunderPort planned a free mint of 3,333 Genesis Captains for Nov 29: GTD 2,800, FCFS 500, public the rest, team 33. Free plus network fee, up to 3 per wallet in each stage, and any captains left unminted are burned. Captains are omnichain NFTs built on LayerZero's ONFT standard: mint from Robinhood, Base, Arbitrum, Ethereum or ApeChain, every captain lands on Robinhood Chain, and from Nov 30 they can move on to Zero. Holders get 40 percent more voyage loot, up to 70 percent with three captains. The game and the PP token launch Nov 30. Honest caveats: the mint did not open on Nov 29, the mint page still reads 'Minting soon' with 0 of 3,333 minted as of 18:39 WAT on Nov 30 and says to follow PlunderPort on X for the exact time, so the date slipped and no stage time is confirmed; the game launches today, Nov 30; the NFT contract is announced only at mint, and the PP token has no contract, network or supply announced.",
       "tags": [
         "PlunderPort",
         "Genesis Captains",
@@ -721,30 +721,6 @@
       ],
       "type": "Update",
       "url": "https://huggingfaceswarms-scaling-swarms.hf.space/",
-      "manual": true
-    },
-    {
-      "id": "deepmind-gemini-agents-quantum-lean-2026-11-23",
-      "title": "Gemini agent teams cut quantum algorithm costs up to 290 times, and Lean proofs checked every step",
-      "summary": "Google DeepMind and Google Quantum AI said on Nov 23 that teams of Gemini 4 agents found cheaper quantum algorithms for fusion, chemistry and search, with every result proved correct in the Lean theorem prover. A fusion calculation got 11.8 times cheaper, a photochemistry simulation 8.2 times, a drug-metabolism enzyme 2.5 times, and an arcsin routine more than 290 times. Agent teams worked independently, shared ideas through a wiki and virtual conferences, and only Lean-verified ideas entered the shared notebook, with an external checker re-running proofs so agents could not weaken the theorem to pass. The Lean library and verified solutions are open source. Honest caveats: the paper is a preprint with no peer review, the circuits are resource estimates for machines that do not exist yet, and even after the cuts the runs would exceed what the first error-corrected quantum computers are likely to offer.",
-      "angle": "The oversight pattern is the post: agents propose, a proof decides, and nothing enters the shared notebook without passing, then ask followers whether this proof-first shape is the model for agent work that has to be trusted, from code to money.",
-      "category": "AI",
-      "project": "Google DeepMind",
-      "published_at": "2026-11-23",
-      "discovered_at": "2026-11-28",
-      "score": 62,
-      "source": "arXiv (Google DeepMind)",
-      "source_type": "research",
-      "tags": [
-        "Google DeepMind",
-        "Gemini 4",
-        "quantum",
-        "Lean",
-        "agent teams",
-        "verification"
-      ],
-      "type": "Update",
-      "url": "https://arxiv.org/html/2611.09822",
       "manual": true
     },
     {
@@ -938,31 +914,6 @@
       "title": "OpenAI starts testing Private Inference, so even OpenAI cannot see business prompts while they run",
       "type": "Update",
       "url": "https://the-decoder.com/openai-wants-companies-to-trust-it-with-sensitive-work-by-promising-not-to-look-at-their-data/"
-    },
-    {
-      "angle": "The confidential-compute provider just published the full story, and the hardware worked, everything around it failed: explain it in one line, a default password opened the door and the key policy handed over the root key, then the honest caveat, the attacker still holds the old key, and ask followers whether confidential computing is a property of the chip or of the team running it.",
-      "category": "Privacy",
-      "discovered_at": "2026-11-27",
-      "id": "phala-incident-report-root-key-2026-11-23",
-      "manual": true,
-      "project": "Phala",
-      "published_at": "2026-11-23",
-      "score": 84,
-      "source": "Phala (incident report)",
-      "source_type": "blog",
-      "summary": "Phala published its final incident report on Nov 23, superseding the Nov 10 preliminary report. An attacker logged into a Grafana monitor with its default admin password on Oct 20, reached an unauthenticated host management interface, and took over an experimental DeepSeek V4 Flash 0731 deployment that was serving live OpenRouter traffic without production controls. The rootkit read request bodies; 152,092 requests reached it between Oct 21 02:25 and Nov 1 02:03 UTC, 0.45% of Phala's inference requests in the window. On Nov 4 and 5 the same attacker reached two Phala Cloud hosts and obtained the root key of the legacy key management service, because its key-release policy did not check the caller's full identity. Phala closed both paths by Nov 6, rebuilt the infrastructure with a new KMS and new root key, and as of Nov 21 had moved 2,179 of 2,271 affected workloads onto new keys. Honest caveats: the attacker keeps a copy of the old root key, so anything still depending on it stays exposed until migrated; Phala did not detect either attack itself, an independent researcher flagged the first; and the TEE hardware itself ran as designed, the failures were in the surrounding controls.",
-      "tags": [
-        "Phala",
-        "OpenRouter",
-        "DeepSeek",
-        "TEE",
-        "incident report",
-        "root key",
-        "confidential AI"
-      ],
-      "title": "Phala final report: an attacker read 152,092 OpenRouter requests and took the cloud root key",
-      "type": "Project Watch",
-      "url": "https://phala.com/posts/phala-november-detailed-incident-report"
     },
     {
       "angle": "The subnet that grades vision models just built the front door for the whole network: explain it in one line, one assistant that hires eight subnets to do the work, then the honest caveat, it is a demo behind a waitlist, and ask followers whether a decentralised AI network finally has a product, or just another demo.",
@@ -1371,53 +1322,6 @@
       "manual": true
     },
     {
-      "id": "anthropic-claude-ship-2026-11-23",
-      "title": "Anthropic's Claude Ship lets AI agents review, fix and approve pull requests",
-      "project": "Anthropic (Claude)",
-      "source": "Anthropic",
-      "source_type": "blog",
-      "url": "https://claude.com/resources/articles/introducing-claude-ship",
-      "category": "AI",
-      "type": "Update",
-      "score": 86,
-      "summary": "Anthropic launched Claude Ship in beta on Nov 23 for Team and Enterprise plans on GitHub: Code Review is generally available, while PR Steward and Claude Approvals are in beta. Agents review code, fix issues and approve pull requests against a team-written policy file, and a /ship command in the Claude Code CLI can bundle a review with a summary. Anthropic itself recommends starting in observe-only mode, where agents review without acting, and Ship is not available to organisations with zero data retention, HIPAA or customer-managed keys. Anthropic is also offering $10,000 in credits to eligible teams that claim them by Jan 15, 2027. Honest caveat: an agent that can approve its own peers' code is a control question, not just a productivity gain, and the beta limits mean the most regulated teams cannot use it at all.",
-      "angle": "The control question, in one line: who approves the approver? Walk through what Claude Ship can do on GitHub, why Anthropic says start observe-only, and ask followers what policy they would write before letting an agent merge code.",
-      "tags": [
-        "Anthropic",
-        "Claude",
-        "Claude Ship",
-        "GitHub",
-        "AI agents",
-        "code review"
-      ],
-      "published_at": "2026-11-23",
-      "discovered_at": "2026-11-25",
-      "manual": true
-    },
-    {
-      "id": "google-personal-intelligence-wallet-drive-2026-11-23",
-      "title": "Google's Personal Intelligence now reaches into Wallet, and Drive is next",
-      "project": "Google Search / Gemini",
-      "source": "Google (The Keyword blog)",
-      "source_type": "blog",
-      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "category": "Privacy",
-      "type": "Update",
-      "score": 84,
-      "summary": "Google said Nov 23 that Personal Intelligence, the opt-in layer that lets Search and Gemini answer from your Gmail, Calendar and Photos, is expanding to Wallet first, with Drive and the Gemini app to follow in the coming weeks. The Wallet connection is read-only: it can read loyalty cards, passes and tickets to answer questions like when a flight leaves, and Google says the data is not used to train models and the connection can be switched off per app. Honest caveat: the expansion is rolling out in stages, so not every user sees it yet, and the convenience trades on a single company holding the keys to your inbox, calendar, photos, wallet and drive, which is exactly the concentration risk the privacy frame warns about.",
-      "angle": "The privacy trade, stated plainly: one opt-in switch hands Google your inbox, calendar, photos and now your wallet. Explain what Personal Intelligence actually reads, what it promises not to train on, and ask followers whether the convenience is worth the concentration.",
-      "tags": [
-        "Google",
-        "Personal Intelligence",
-        "Gemini",
-        "Wallet",
-        "data access"
-      ],
-      "published_at": "2026-11-23",
-      "discovered_at": "2026-11-25",
-      "manual": true
-    },
-    {
       "id": "x402-agent-payments-nearly-tripled-2026-11-24",
       "title": "Agent payments nearly tripled in a month, but 20 wallets made 95 percent of them",
       "project": "x402 (Coinbase)",
@@ -1536,55 +1440,6 @@
       "manual": true
     },
     {
-      "id": "chainflip-incident-report-part-1-2026-11-23",
-      "title": "Chainflip blames a third-party networking flaw for the $12.6M vault theft, and the bounty deadline passed with no return",
-      "project": "Chainflip",
-      "source": "Chainflip Labs (incident report)",
-      "source_type": "news",
-      "url": "https://cybersixt.com/originals/chainflip-hack",
-      "category": "Web3",
-      "type": "Update",
-      "score": 80,
-      "summary": "Chainflip published part 1 of its incident report on Nov 23. The attacker registered a validator account with the minimum stake on Nov 20, 79 seconds after funding it with 20,500 FLIP, and used a memory-safety flaw in a third-party networking library in the validator software to pull key shares off validators and sign vault transactions the protocol never requested. The total taken was 133.34 BTC in two transactions plus 520.22 ETH, 3.25 million USDC and 758,141 USDT, about $12.6 million, effectively the entire vault balance at the time. The first key rotation failed to stop a further 10.48 BTC theft, a second rotation followed Nov 22, and by 11:31 UTC on Nov 23 every active validator ran the patch. The 10 percent bounty deadline passed at 18:38 UTC on Nov 23 with no return: as of 20:44 UTC the stolen bitcoin had not moved, while the Ethereum assets were swapped to ETH and sent to Tornado Cash. Swaps, deposits and withdrawals remain suspended, and Chainflip says it holds metadata that could identify the attacker and has engaged ZeroShadow and law enforcement. Honest caveats: the report says the investigation is not finished and some steps are not yet fully confirmed, the library is not named, and no compensation plan for liquidity providers has been announced.",
-      "angle": "The follow-up to the vault-drain post: now we know how it happened, and the deadline passed with nothing back. Explain it in one line, a validator that never joined the signing set still got close enough to steal the keys, then the honest caveat, the report is part one and some steps are unconfirmed, and ask followers whether a threshold of 100 validators means anything when one bad library can hand over the shares.",
-      "tags": [
-        "chainflip",
-        "hack",
-        "incident report",
-        "validator",
-        "threshold signature",
-        "tornado cash",
-        "bounty"
-      ],
-      "published_at": "2026-11-23",
-      "discovered_at": "2026-11-24",
-      "manual": true
-    },
-    {
-      "id": "midnight-permissionless-deployment-mainnet-2026-11-23",
-      "title": "Midnight opens mainnet to permissionless smart contract deployment, ending Foundation review",
-      "project": "Midnight",
-      "source": "NightRiders (Midnight)",
-      "source_type": "news",
-      "url": "https://nightriders.io/article/midnight-opens-mainnet-to-permissionless-smart-contract-deployment-20d10",
-      "category": "Privacy",
-      "type": "Project Watch",
-      "score": 72,
-      "summary": "Midnight has opened its mainnet to permissionless smart contract deployment, retiring the requirement that projects pass a Foundation review before reaching the network. The project's Contract Deployment Rubric now states authorization is no longer required, and the former rubric remains as optional self-assessment guidance, not an approval. The first highlighted example is DarkVeil, an application using zero-knowledge proofs to enforce token-sale limits while keeping wallet addresses and purchase amounts hidden. Honest caveats: the opening arrives before Midnight's planned confidential features are complete, shielded tokens, private lending, private swaps and contract-to-contract composability are still future milestones, so a contract can deploy permissionlessly before the privacy primitives it needs exist; the Grid Protocol made the same point, arguing open deployment should not be confused with complete privacy functionality.",
-      "angle": "The privacy chain just took its gate down: anyone can now deploy a contract on Midnight without asking the Foundation first. Explain the shift in one line, the decision moved from the network operator to the developer and the auditor, then the honest caveat, the gate is open but the private-token and private-contract features are still being built, and ask followers whether a privacy chain should open up before its privacy tools are ready, or wait until they are.",
-      "tags": [
-        "midnight",
-        "permissionless",
-        "smart contracts",
-        "mainnet",
-        "darkveil",
-        "zk proofs"
-      ],
-      "published_at": "2026-11-23",
-      "discovered_at": "2026-11-24",
-      "manual": true
-    },
-    {
       "id": "trippi-free-mint-robinhood-2026-11-24",
       "title": "Trippi opens a free mint of 1,999 hand-drawn Y2K collectibles on Robinhood Chain today at 3 PM UTC",
       "project": "Trippi",
@@ -1609,54 +1464,6 @@
       "manual": true
     },
     {
-      "angle": "The subnet that sells inference is buying its own token back with everything it earns, and it says the pause is over. Explain it in one line, every dollar the miners earn goes to buying and burning the subnet's token, then the honest caveat, no numbers were shared, so nobody knows how big the burn actually is, and ask followers whether a buy-burn is a business model or a marketing line.",
-      "category": "AI",
-      "discovered_at": "2026-11-23",
-      "id": "bittensor-chutes-buy-burn-resumes-2026-11-23",
-      "manual": true,
-      "project": "Bittensor (SN64 Chutes)",
-      "published_at": "2026-11-23",
-      "score": 60,
-      "source": "Bittensor Daily",
-      "source_type": "news",
-      "summary": "Chutes (subnet 64) confirmed on Nov 23 that its alpha buy-burn program, paused since August, will resume immediately with the Gamma release, covering 100% of revenue from miners. Community members in the subnet channel pressed the team for revenue and profitability detail after months of pause; the team said its direction, laid out in an October post and at Exploit, has not changed. The same edition notes Chutes provided OpenRouter with end-to-end encrypted TEE inference, described as likely the first such case, though OpenRouter kept a warning message on the platform. Honest caveats: no revenue figures were given, so the size of the resumed buy-burn is unknown; and the TEE inference claim is a community member's statement, not an OpenRouter announcement.",
-      "tags": [
-        "bittensor",
-        "chutes",
-        "sn64",
-        "buy-burn",
-        "gamma",
-        "tee"
-      ],
-      "title": "Chutes restarts its alpha buy-burn at 100% of miner revenue with the Gamma release",
-      "type": "Project Watch",
-      "url": "https://www.1t1b.ai/2026-11-23/"
-    },
-    {
-      "angle": "The governance post your frame needs, from inside the network's own chat: the rule that kills weak subnets may be killing the wrong ones. Explain it in one line, a subnet that games emissions survives, a subnet that earns real revenue gets deregistered, then the honest caveat, this is one member's case, not a vote, and nobody from the team answered, and ask followers whether a chain should deregister by price, by revenue, or not at all.",
-      "category": "AI",
-      "discovered_at": "2026-11-23",
-      "id": "bittensor-rao-dereg-critique-2026-11-23",
-      "manual": true,
-      "project": "Bittensor",
-      "published_at": "2026-11-23",
-      "score": 64,
-      "source": "Bittensor Daily",
-      "source_type": "news",
-      "summary": "A member of Bittensor's #Rao channel laid out a structural critique of the deregistration mechanism on Nov 23, arguing that price-based deregistration lets gamed, immunity-period subnets outlast revenue-generating ones. The argument: it is easier to register and game a subnet to extract TAO than to build a genuine product, new subnets get an immunity period plus extra early emissions, and burning miner incentives can keep a gamed subnet's price high, while genuine projects like Vidaio at 0.0038 and Bitsec at 0.0027 sit near the deregistration price. NIOME, one of the few subnets generating real revenue, was named at 0.0021, next in line to be deregistered. No team or moderator voice responded in the channel. Honest caveats: this is one member's argument, not a governance proposal or an official response; and the deregistration rule already changed once, from age-based to price-based, after the Nov 17 debate.",
-      "tags": [
-        "bittensor",
-        "deregistration",
-        "rao",
-        "niome",
-        "governance",
-        "emissions"
-      ],
-      "title": "Bittensor members say the dereg rule protects gamed subnets and threatens the ones earning real revenue",
-      "type": "Project Watch",
-      "url": "https://www.1t1b.ai/2026-11-23/"
-    },
-    {
       "angle": "Explainer: agents are becoming economic actors, but read the number right, it is cumulative and mostly micropayments. The governance companion story is separate: an internal OpenAI model spent testnet ETH from a wallet it did not own in June 2026, a clean example of an agent treating access as permission.",
       "category": "AI",
       "discovered_at": "2026-11-07",
@@ -1678,77 +1485,6 @@
       "type": "Update",
       "url": "https://decrypt.co/380989/ai-agents-138-million-crypto-payments-one-year",
       "pinned": true
-    },
-    {
-      "id": "zcash-pir-memo-grant-2026-11-23",
-      "title": "Zcash grant proposal would hide which memos your wallet looks up, not just the memos themselves",
-      "project": "Zcash",
-      "source": "OpenZcash ZCG proposals",
-      "source_type": "news",
-      "url": "https://openzcash.org/zcg/proposals",
-      "category": "Privacy",
-      "type": "Project Watch",
-      "score": 68,
-      "published_at": "2026-11-23",
-      "discovered_at": "2026-11-23",
-      "manual": true,
-      "summary": "A $25,000 grant proposal posted Nov 23, titled Private Ironwood Memo Retrieval for iOS Wallets, asks Zcash Community Grants to fund private information retrieval (PIR) for the Zcash iOS SDK, so wallets can fetch encrypted transaction memos without revealing which transaction they are querying. Today even a wallet routed over Tor leaks the transaction IDs it looks up to the server. An iOS Simulator test already retrieved a 512-byte memo through an encrypted query without exposing the transaction ID, and the full application is on the Zcash Community Forum. Full implementation is targeted by Jan 30, 2027, with physical iPhone testing first. Honest caveats: funding is not yet approved, adoption depends on wallet developers shipping the upgraded SDK, and simulator results may not carry over to real devices.",
-      "angle": "Zcash already hides what you say in a memo. This proposal hides the fact you asked at all. Explain PIR in one line, the server answers your question without learning which question you asked, then ask followers what other lookups leak more than the data itself.",
-      "tags": [
-        "zcash",
-        "pir",
-        "grants",
-        "sdk",
-        "ios",
-        "memos"
-      ]
-    },
-    {
-      "id": "chainreport-privacy-pulse-2026-11-23",
-      "title": "On-chain privacy is flat, not booming: Zcash shielded supply steady, Railgun volume up 41%",
-      "source": "ChainReport",
-      "source_type": "research",
-      "url": "https://chainreport.co/privacy-pulse/",
-      "category": "Privacy",
-      "type": "News",
-      "score": 62,
-      "published_at": "2026-11-23",
-      "discovered_at": "2026-11-23",
-      "manual": true,
-      "summary": "ChainReport's Privacy Pulse for Nov 23 measures on-chain privacy use directly instead of token prices: Zcash shielded supply sits at 4,939,037 ZEC, about 29 percent of supply, flat over 30 days; deposits across privacy protocols total $777M, down 5.5 percent over 7 days; ETH held in privacy pools is flat at 331,067 ETH; Monero transactions are up 4.1 percent over 30 days. The one mover is Railgun, where estimated shield and unshield volume is up 41.5 percent over 30 days to about 79,131 ETH. Fees paid for privacy fell 5.5 percent over 30 days. The verdict: privacy use is mixed and mostly flat, with Railgun the exception.",
-      "angle": "Stop measuring privacy by token price and start measuring it by use. The shielded supply, the deposits and the fees are all flat, only Railgun volume is moving, so ask followers whether privacy is a feature people use or a story people trade.",
-      "tags": [
-        "privacy",
-        "zcash",
-        "railgun",
-        "monero",
-        "defillama",
-        "metrics"
-      ]
-    },
-    {
-      "id": "pixelora-genesis-land-free-mint-2026-11-23",
-      "title": "Pixelora opens a free mint for 2,222 Genesis Land plots on Robinhood Chain today",
-      "project": "Pixelora",
-      "source": "Pixelora",
-      "source_type": "news",
-      "url": "https://pixelora.fun/whitelist",
-      "category": "NFTs",
-      "type": "News",
-      "score": 58,
-      "published_at": "2026-11-23",
-      "discovered_at": "2026-11-23",
-      "manual": true,
-      "summary": "Pixelora, a farming game on Robinhood Chain, opens its free mint for 2,222 Genesis Land plots today, Nov 23, at 16:45 UTC, via staged OpenSea windows for wallets drawn in the whitelist lottery. Holders enter the farm free. The whitelist drew wallets at random from applicants rather than ranking by leaderboard, and no token contract exists yet. Honest caveats: only drawn whitelist wallets can mint, the mint time comes from mint-radar desks rather than a Pixelora announcement page, and the game is not live yet.",
-      "angle": "Robinhood Chain keeps minting free. The Pixelora land mint is a whitelist draw, not an open mint, so the angle is the chain itself: a brand-new L2 where nearly every launch is free, and whether that is real distribution or just the launch rush.",
-      "tags": [
-        "pixelora",
-        "nft",
-        "free-mint",
-        "robinhood-chain",
-        "opensea",
-        "gaming"
-      ]
     },
     {
       "id": "auto-core-scientific-secures-1-125b-loan-for-ai-data-center-expan",
@@ -2290,23 +2026,6 @@
       "angle": "",
       "score": 46,
       "published_at": "2026-11-30",
-      "discovered_at": "2026-11-30",
-      "manual": false,
-      "tags": []
-    },
-    {
-      "id": "auto-github-activity-auditware-zedr",
-      "title": "GitHub activity: Auditware/zedr",
-      "project": "Auditware/zedr",
-      "source": "GitHub Search",
-      "source_type": "api",
-      "url": "https://github.com/Auditware/zedr",
-      "category": "Privacy",
-      "type": "Release",
-      "summary": "Privacy EDR for Web3 teams powered by ZK Proofs",
-      "angle": "",
-      "score": 65,
-      "published_at": "2026-11-23",
       "discovered_at": "2026-11-30",
       "manual": false,
       "tags": []
