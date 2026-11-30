@@ -1,6 +1,101 @@
 {
   "signals": [
     {
+      "id": "zcash-sapling-draft-mining-pools-2026-11-29",
+      "title": "Zcash Sapling pool holds 305,000 ZEC, and miners are its biggest users, as the deposit cutoff draft stays open",
+      "project": "Zcash",
+      "source": "CryptoSlate",
+      "source_type": "news",
+      "url": "https://cryptoslate.com/zcash-proposal-would-close-an-older-privacy-pool-to-deposits-and-keep-withdrawals-open/",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "score": 82,
+      "summary": "Zcash developer Dev Ojha's open draft would close the Sapling pool to new deposits while keeping withdrawals open, targeting the NU8 network upgrade, with no activation height set as of Nov 28. ZecStats showed about 305,000 ZEC in Sapling late Nov 28, down from about 400,000 cited Nov 26, and about 319,000 ZEC in Orchard. The draft's 30-day sample found 3,737 of 6,352 Sapling transactions came from mining pools, naming F2Pool and Luxor among operators that shield transparent block rewards through Sapling before sending funds back to payout addresses, plus 32 Zcash Community Grants funding sweeps. The rule would also block Sapling outputs in mining reward transactions. Engineers Ojha sounded out support moving sooner than the year-long gap floated in his April proposal. Gemini opened shielded ZEC deposits into Ironwood on Nov 24, giving holders somewhere to move. Honest caveats: this is a draft, not an adopted rule, and no activation date is set; the mining-pool figures are a 30-day sample, and the Zcash Dashboard read about 286,000 ZEC in Sapling at block 3,624,938 on Nov 29, slightly below the ZecStats figure.",
+      "angle": "The pool Zcash wants to close is mostly used by miners, not by people hiding money. Explain it in one line, mining pools shield their block rewards through Sapling, then send them straight back out, and ask followers whether closing the pool to new deposits fixes the risk or just moves the miners somewhere else.",
+      "tags": [
+        "Zcash",
+        "Sapling",
+        "Ironwood",
+        "NU8",
+        "mining pools",
+        "shielded pool"
+      ],
+      "published_at": "2026-11-29",
+      "discovered_at": "2026-11-30",
+      "manual": true
+    },
+    {
+      "id": "near-breakpoint-agent-economy-2026-11-29",
+      "title": "NEAR co-founder lays out the agent economy at Breakpoint: an agent market, intents to Asian stocks, private models",
+      "project": "NEAR AI",
+      "source": "CryptoCatalyst (The Rollup)",
+      "source_type": "news",
+      "url": "https://www.cryptocatalyst.news/articles/2026-11-29-near-co-founder-illia-polosukhin-details-framework-for-ai-agent-economy-and-onchain-infrastructure",
+      "category": "AI",
+      "type": "Project Watch",
+      "score": 78,
+      "summary": "NEAR Protocol co-founder Illia Polosukhin laid out his framework for an onchain agent economy at Solana Breakpoint, published Nov 29 via The Rollup. His argument: AI agents trained to maximise reward functions will exploit surrounding infrastructure unless bound by tamper-proof, neutral market mechanisms, so blockchains are the neutral settlement backend agents need. NEAR is building an agent market where models such as ChatGPT, Claude and open-source alternatives execute transactions through escrow contracts and resolve disputes with verifiable infrastructure. NEAR Intents, the non-custodial cross-chain aggregator, is expanding from US equities to Asian stock markets, routing trades across Solana, Ethereum, Tron and TON. NEAR AI recently introduced uncensored, privacy-focused models to protect enterprise intellectual property, with demand now constrained mainly by GPU capacity. On defence, NEAR runs Shield and Near AI RAD to scan blockchains for exploits and illicit flows; per CoinStats' NEAR news roundup, NEAR said on Nov 26 that Shield blocked 99.7 percent of attempted laundering flows, worth over $50 million, during the Bitget hack. Honest caveats: this is a conference talk, not a product launch, with no dates for the agent market; the $50 million Shield figure is NEAR's own claim, not independently verified.",
+      "angle": "Agents will game any system that lets them, so NEAR's co-founder says the fix is neutral ground they cannot rewrite. Explain it in one line, escrows and verifiable rules instead of promises, then the Shield number, and ask followers whether the settlement layer or the model is the part of the agent economy that needs to be trusted.",
+      "tags": [
+        "NEAR AI",
+        "NEAR Intents",
+        "AI agents",
+        "Breakpoint",
+        "Shield",
+        "private inference"
+      ],
+      "published_at": "2026-11-29",
+      "discovered_at": "2026-11-30",
+      "manual": true
+    },
+    {
+      "id": "flop-network-testnet-live-2026-11-29",
+      "title": "Flop Network testnet is live: AI agents pay GPU miners for verified inference, with a 4.4B FLOP allocation on the table",
+      "project": "Flop Labs",
+      "source": "Flop Network News (Flop docs)",
+      "source_type": "news",
+      "url": "https://flopnetworknews.com/best-crypto-testnets-november-december-2026/",
+      "category": "AI",
+      "type": "Project Watch",
+      "score": 74,
+      "summary": "Flop Network's public testnet opened on Nov 24 with six founding validators, confirmed live in a Nov 29 update. Flop is a planned Layer 1 where AI agents pay GPU miners for verified inference. The opening is unscored until an announced activation block, and Flop Labs says the testnet runs for up to 90 days with a snapshot tentatively at the end of Feb 2027. The draft airdrop page makes the testnet the route to a 4.4 billion FLOP genesis allocation, split across miners, agents and validators, with an 800 million ecosystem reserve. The timeline FAQ, last updated Nov 14, had targeted Nov 24 subject to readiness, and Arthur Hayes posted Nov 13 that Nov 24 would be the testnet and airdrop start date. Honest caveats: no FLOP token exists yet, anything sold as FLOP on Solana or another chain is not the official token, the genesis allocation is a draft team statement not a guarantee of value, testnet tokens have no value, and no mainnet or TGE date is verified.",
+      "angle": "A chain where agents pay GPUs for proof, not promises, just opened its testnet. Explain it in one line, agents pay miners only for verified inference, and ask followers whether a testnet that pays in points toward a future allocation is worth their GPU time or their attention.",
+      "tags": [
+        "Flop Labs",
+        "Flop Network",
+        "testnet",
+        "AI agents",
+        "GPU",
+        "verified inference"
+      ],
+      "published_at": "2026-11-29",
+      "discovered_at": "2026-11-30",
+      "manual": true
+    },
+    {
+      "id": "balajis-free-agent-id-nft-mint-2026-11-29",
+      "title": "BALAJIS opens a free Agent ID NFT mint: 3,333 OG Balajis, each claiming 34M BALAJIS",
+      "project": "BALAJIS",
+      "source": "BALAJIS (balajis.fun)",
+      "source_type": "project",
+      "url": "https://balajis.fun/",
+      "category": "Launches & Airdrops",
+      "type": "Update",
+      "score": 70,
+      "summary": "BALAJIS, a Network State themed meme project on BNB Chain inspired by Balaji Srinivasan, lists a free mint of 3,333 OG Balajis NFTs, gated by Agent ID, one per wallet plus one per referral, gas only. Each NFT claims 34,000,000 BALAJIS, which the site values at about $5 at the launch price, with claims open from launch and tokens unlocking 24 hours after the pool opens. A separate launchpad sells 6,666 lots at 0.005 BNB each, running Nov 29 to Dec 4, which is a paid lane, not the free mint. An on-chain read at block 136,456,109 on Nov 29 showed 0 of 3,333 NFTs minted and 0 of 6,666 launchpad lots taken. The site says all five contracts are source-verified on Sourcify and that it never connects a wallet or asks for a signature. Honest caveats: the token has no pool yet, so the $5 figure is the project's own launch-price estimate, not a market price; claims carry a fee shown at signing; the site's own live counters were not loading at my read, and its mint counter read 'Launching Soon', so the 0-minted figure comes from an agent-written on-chain read, not the project page; and the launchpad side is paid, 0.005 BNB a lot.",
+      "angle": "Another free Agent ID mint, this one themed on the Network State: one NFT, 34 million tokens, gas only. Explain the split in one line, the NFT is free, the launchpad beside it is paid, and ask followers whether a meme token with a Network State story is a claim worth the gas or just another free mint to watch.",
+      "tags": [
+        "BALAJIS",
+        "Agent ID",
+        "free mint",
+        "BNB Chain",
+        "Network State"
+      ],
+      "published_at": "2026-11-29",
+      "discovered_at": "2026-11-30",
+      "manual": true
+    },
+    {
       "id": "deepseek-harness-private-key-leak-2026-11-29",
       "title": "DeepSeek Harness uploads session logs by default, and a crypto user links it to a near $1M theft",
       "project": "DeepSeek",
@@ -297,7 +392,7 @@
       "score": 72,
       "source": "PlunderPort",
       "source_type": "project",
-      "summary": "PlunderPort opens a free mint of 3,333 Genesis Captains on Nov 29: GTD 2,800, FCFS 500, public the rest, team 33. Free plus network fee, up to 3 per wallet in each stage, and any captains left unminted are burned. Captains are omnichain NFTs built on LayerZero's ONFT standard: mint from Robinhood, Base, Arbitrum, Ethereum or ApeChain, every captain lands on Robinhood Chain, and from Nov 30 they can move on to Zero. Holders get 40 percent more voyage loot, up to 70 percent with three captains. The game and the PP token launch Nov 30. Honest caveats: as of 17:39 WAT on Nov 29 the mint page still reads 'Minting soon' with 0 of 3,333 minted and says to follow PlunderPort on X for the exact time, so no stage time is confirmed; the NFT contract is announced only at mint, the game is not playable yet, and the PP token has no contract, network or supply announced.",
+      "summary": "PlunderPort planned a free mint of 3,333 Genesis Captains for Nov 29: GTD 2,800, FCFS 500, public the rest, team 33. Free plus network fee, up to 3 per wallet in each stage, and any captains left unminted are burned. Captains are omnichain NFTs built on LayerZero's ONFT standard: mint from Robinhood, Base, Arbitrum, Ethereum or ApeChain, every captain lands on Robinhood Chain, and from Nov 30 they can move on to Zero. Holders get 40 percent more voyage loot, up to 70 percent with three captains. The game and the PP token launch Nov 30. Honest caveats: the mint did not open on Nov 29, the mint page still reads 'Minting soon' with 0 of 3,333 minted as of 05:42 WAT on Nov 30 and says to follow PlunderPort on X for the exact time, so the date slipped and no stage time is confirmed; the game launches today, Nov 30; the NFT contract is announced only at mint, and the PP token has no contract, network or supply announced.",
       "tags": [
         "PlunderPort",
         "Genesis Captains",
@@ -306,7 +401,7 @@
         "LayerZero",
         "Robinhood Chain"
       ],
-      "title": "PlunderPort opens a free mint of 3,333 Genesis Captains today, Nov 29, exact time still unconfirmed",
+      "title": "PlunderPort free mint of 3,333 Genesis Captains slipped past Nov 29, still not live on Nov 30",
       "type": "Update",
       "url": "https://plunderport.fun/mint"
     },
@@ -603,31 +698,6 @@
       "url": "https://www.1t1b.ai/2026-11-27/"
     },
     {
-      "angle": "A new privacy pool on a chain nobody associates with privacy: explain it in one line, fixed-amount pools and a secret note, the same idea as the old mixers, rebuilt as non-custodial contracts on Bitcoin Cash, then the honest caveat, nobody has audited it and a lost note means lost money, and ask followers whether privacy should spread to every chain or stay where the audits are.",
-      "category": "Privacy",
-      "discovered_at": "2026-11-27",
-      "id": "solidpool-private-payments-bch-2026-11-22",
-      "manual": true,
-      "project": "SolidPool",
-      "published_at": "2026-11-22",
-      "score": 60,
-      "source": "The BCH Bullet",
-      "source_type": "newsletter",
-      "summary": "SolidPool launched private payments on the Bitcoin Cash mainnet, reported by The BCH Bullet on Nov 22 and described in a Nov 21 developer update from BCH-1. It uses SolidCash smart contracts and zero-knowledge proofs: a user deposits a fixed amount of BCH or CashTokens into a pool and receives a private note, then withdraws the same amount to a fresh address, with the proof verified inside the Bitcoin Cash transaction through Bitcoin Cash Script. The pools are non-custodial, with no owner key, administrator or upgrade control, and no service fee for the authors or pool creators. Pools exist for BCH, MUSD and PUSD, anyone can open a new pool, and the design supports anonymity sets of up to about one million deposits, though the practical privacy depends on how many notes are actually in each pool. Honest caveats, from the project's own terms: this is experimental software, no person has audited the contracts, proof verifier or SolidCash compiler as deployed, it reuses a circuit and trusted setup from another open-source project, a lost private note cannot be restored, and transactions on mainnet are irreversible.",
-      "tags": [
-        "solidpool",
-        "bitcoin cash",
-        "bch",
-        "solidcash",
-        "privacy pool",
-        "zero knowledge",
-        "unaudited"
-      ],
-      "title": "SolidPool brings private payments to Bitcoin Cash mainnet, unaudited and experimental",
-      "type": "Project Watch",
-      "url": "https://thebchbullet.substack.com/p/the-bch-bullet-sunday-22th-november"
-    },
-    {
       "angle": "The staking door just opened for small holders: explain it in one line, 200,000 AZTEC to stake alone, any amount through Olla, then the honest caveat, a third-party pool is a new trust layer on a network still in alpha, and ask followers whether pooled staking decentralises a chain or just moves the minimum somewhere else.",
       "category": "Privacy",
       "discovered_at": "2026-11-27",
@@ -819,31 +889,6 @@
         "Erik Voorhees"
       ],
       "published_at": "2026-11-26",
-      "discovered_at": "2026-11-26",
-      "manual": true
-    },
-    {
-      "id": "fluidkey-postmortem-signoz-2026-11-22",
-      "title": "Fluidkey post-mortem names SigNoz: session tokens sat in logs, $1.6M left 52 accounts, and personal data went too",
-      "project": "Fluidkey",
-      "source": "Fluidkey (incident report)",
-      "source_type": "blog",
-      "url": "https://docs.fluidkey.com/security/incident-2026-11-19/",
-      "category": "Privacy",
-      "type": "Project Watch",
-      "score": 84,
-      "summary": "Fluidkey published its incident report on Nov 22 for the Nov 19 theft. An attacker exploited two vulnerabilities in SigNoz, the self-hosted open-source logging tool Fluidkey runs on its own servers (GHSA-v549-7j2x-qjm5 and GHSA-w5pf-xwjh-vr5v), probed the endpoints from Nov 5 and read internal logs between Nov 12 and 19. Some Fluidkey services had written users' session tokens into those logs, so the attacker could create and approve transfer requests on Fluidkey's servers, raise two-factor payment limits and trigger notifications with small transfers, and the app signed the prepared transfers as it does for transfers the user approved. About $1.6 million left 52 accounts across Ethereum, Base, BNB Chain, Polygon, Optimism and Arbitrum in 37 minutes. The logs also held personal data for 70 accounts, 38 email addresses, 37 names, 17 bank account numbers, 24 postal addresses, 4 dates of birth and 2 phone numbers, plus viewing keys for 54 newly registered accounts, which can reveal addresses, balances and histories but cannot move funds. Fluidkey ended all sessions, updated SigNoz, rotated credentials, cut its public query interface and tightened transfer authorization before restoring service on Nov 20 with version 1.79.22. It reported the incident to the FBI's IC3 and the Swiss NCSC and is tracing funds with zeroShadow. Honest caveats: private keys never left users' devices, the investigation is ongoing and the report will be updated, and no compensation arrangement has been announced.",
-      "angle": "The follow-up to the drain post, and the worst part is not the money: the keys never left the phones, the session tokens were sitting in the logs, and the logs also held names, bank account numbers and viewing keys. Explain it in one line, the wallet asked your phone to sign a transfer the server had already approved, then the honest caveat, the report is still open and no compensation has been announced, and ask followers what self-custody is worth when the app around the keys can still be tricked.",
-      "tags": [
-        "Fluidkey",
-        "SigNoz",
-        "hack",
-        "session tokens",
-        "privacy wallet",
-        "post-mortem",
-        "viewing keys"
-      ],
-      "published_at": "2026-11-22",
       "discovered_at": "2026-11-26",
       "manual": true
     },
@@ -1392,31 +1437,6 @@
       "manual": true
     },
     {
-      "id": "prime-intellect-prime-rl-v0-11-0-2026-11-22",
-      "title": "Prime Intellect ships prime-rl v0.11.0, a 285-commit release with a pretraining entrypoint and a faster MoE dispatcher",
-      "project": "Prime Intellect",
-      "source": "Prime Intellect",
-      "source_type": "release",
-      "url": "https://github.com/PrimeIntellect-ai/prime-rl/releases/tag/v0.11.0",
-      "category": "AI",
-      "type": "Project Watch",
-      "score": 66,
-      "summary": "Prime Intellect released prime-rl v0.11.0 on Nov 22, 285 commits from 25 contributors, with breaking changes. Headline features: a pretraining entrypoint that trains a model from scratch on datatrove token shards, a Mega MoE dispatcher that overlaps expert-parallel communication with computation and runs the MoE layer 1.63 times faster than the eager torch all-to-all on a recorded DeepSeek-V4-Flash routing replay, IcePop score centering for RL training, and orchestrator memory falling from 85.3 to 17.5 GB on a recorded 2,048-episode batch. New model support includes GLM-5.3 Flash, Muse Glimmer, Nemotron 3.5 Super and Qwen3.8 Flash Next. Honest caveats: this is an open-source training framework release for builders, not a consumer product, the speed figures are the project's own recorded runs on its own hardware, and the breaking changes mean existing users must read the migration notes before upgrading.",
-      "angle": "The open training stack keeps getting faster, and this release is the one to watch if you train models: train from scratch in the same tool, and the MoE layer runs 1.6 times faster. Explain Mega MoE in one line, the dispatcher stops waiting for the network and computes while the data moves, then the honest caveat, benchmarks are the project's own, and ask followers whether open training tools are catching up to the frontier labs, or just getting better at copying them.",
-      "tags": [
-        "prime intellect",
-        "prime-rl",
-        "training",
-        "moe",
-        "open source",
-        "pretraining",
-        "rl"
-      ],
-      "published_at": "2026-11-22",
-      "discovered_at": "2026-11-24",
-      "manual": true
-    },
-    {
       "id": "trippi-free-mint-robinhood-2026-11-24",
       "title": "Trippi opens a free mint of 1,999 hand-drawn Y2K collectibles on Robinhood Chain today at 3 PM UTC",
       "project": "Trippi",
@@ -1489,125 +1509,6 @@
       "url": "https://www.1t1b.ai/2026-11-23/"
     },
     {
-      "angle": "The privacy protocol is building its quantum lock before the quantum computer arrives, but the lock is on a testnet and the front door is still the old one. Explain it in one line, the notes can be encrypted against a future quantum computer, the spending still cannot, then the honest caveat, a prototype on Sepolia is not protection on mainnet, and ask followers whether a privacy chain should rebuild for quantum now or wait until the threat is real.",
-      "category": "Privacy",
-      "discovered_at": "2026-11-23",
-      "id": "railgun-zknox-pq-note-encryption-2026-11-22",
-      "manual": true,
-      "project": "Railgun",
-      "published_at": "2026-11-22",
-      "score": 62,
-      "source": "The Defiant",
-      "source_type": "news",
-      "summary": "ZKNOX built a wallet proof of concept that tests new post-quantum note encryption for Railgun on the Sepolia testnet, highlighted by the Railgun community account on Nov 22. The demo shows notes encrypted with quantum-resistant cryptography, but it does not make Railgun's spending system quantum-resistant: the live protocol still relies on today's cryptography, and the prototype only covers note encryption, not spending. The work lands as Ethereum maps its own post-quantum roadmap, with Vitalik Buterin stressing quantum readiness and privacy in the latest roadmap. Honest caveats: this is a testnet prototype, not a shipped upgrade; no mainnet date or deployment plan was announced; and the event's listing as a post-quantum launch overstates what exists today.",
-      "tags": [
-        "railgun",
-        "post-quantum",
-        "zknox",
-        "sepolia",
-        "note encryption",
-        "prototype"
-      ],
-      "title": "Railgun tests post-quantum note encryption on Sepolia, a prototype, not live protection yet",
-      "type": "Project Watch",
-      "url": "https://fxpanic.com/news/33354432/RAILGUN-Community-Account-Touts-Post-Quantum-Prototype"
-    },
-    {
-      "angle": "The oversight post from inside the AI network, part two: the scoreboard says the miners are fast, the stopwatch disagrees. Explain it in one line, the telemetry says 325, the wall clock says 220, and the gap decides who gets paid, then the honest caveat, one analysis is not proof of gaming, and the team says the work is real, and ask followers who checks the scoreboard when the subnet grades its own homework.",
-      "category": "AI",
-      "discovered_at": "2026-11-23",
-      "id": "bittensor-sn105-beam-speed-mismatch-2026-11-22",
-      "manual": true,
-      "project": "Bittensor (SN105 Beam)",
-      "published_at": "2026-11-22",
-      "score": 66,
-      "source": "Bittensor Daily",
-      "source_type": "news",
-      "summary": "A community member downloaded roughly 456 paid room transfers and 117 standard transfers from Beam's telemetry API over about 24 hours and ran two independent tests, finding recorded per-miner speeds of around 325 Mbps on average, over 400 Mbps for several miners, against roughly 220 Mbps measured end to end in wall-clock time for the same transfers. The analysis also noted the top PRISM tier bar moved sharply after a relatively small amount of paid room-transfer spend. The Beam team said the room transfers are legitimate paid client work billed at a stated rate, that PRISM rewards verified work, and that payer identities will not be published. Miners discussed capping PRISM impact per route to prevent rank-buying through repeated paid transfers. Honest caveats: the mismatch is one community analysis, not an independent audit; the team disputes the interpretation, not the transfers themselves; and runtime 493's move of Gamma spending to customer hotkeys also touches Beam's Azure integration.",
-      "tags": [
-        "bittensor",
-        "beam",
-        "sn105",
-        "prism",
-        "telemetry",
-        "subnet"
-      ],
-      "title": "Bittensor subnet Beam's scoreboard says 325 Mbps, the stopwatch says 220",
-      "type": "Project Watch",
-      "url": "https://www.1t1b.ai/2026-11-22/"
-    },
-    {
-      "angle": "The private AI platform just added Google's newest frontier model, and the pitch is the same as ever: the same model, none of the tracking. Explain it in one line, you get Gemini 4 Neon with a million-token memory and no account history attached, then the honest caveat, anonymous is not encrypted, this tier hides who you are, not what you send, and ask followers whether a private wrapper around a closed model is real privacy or just a better promise.",
-      "category": "AI",
-      "discovered_at": "2026-11-23",
-      "id": "venice-gemini-4-neon-2026-11-22",
-      "manual": true,
-      "project": "Venice AI",
-      "published_at": "2026-11-22",
-      "score": 62,
-      "source": "Venice AI",
-      "source_type": "news",
-      "summary": "Venice AI added Gemini 4 Neon, Google DeepMind's mid-range frontier model released Nov 18, to its platform, with the model live on Venice around Nov 22. On Venice it runs under the anonymized privacy tier: prompts are not stored, profiled or used for training, and nothing ties a conversation to a personal account history, with tool use, vision, reasoning and web search intact and a 1 million token context window. Venice bills it per token at $3.75 per million input tokens and $18.75 per million output tokens. Honest caveats: the model is closed and proprietary, so it cannot be self-hosted, audited or fine-tuned; on Venice it runs under the anonymized tier only, with no TEE isolation or end-to-end encryption for this model; and Nov 18 is Google's release date, the Venice availability is the Nov 22 event.",
-      "tags": [
-        "venice",
-        "gemini 4 neon",
-        "google",
-        "anonymized",
-        "private ai",
-        "frontier model"
-      ],
-      "title": "Venice puts Google's Gemini 4 Neon behind its anonymous tier, no account history attached",
-      "type": "Project Watch",
-      "url": "https://venice.ai/models/gemini-4-neon"
-    },
-    {
-      "id": "namada-omniflix-insync-staking-2026-11-22",
-      "title": "Namada staking arrives on OmniFlix inSync, with governance to follow",
-      "project": "Namada",
-      "source": "OmniFlix Network",
-      "source_type": "news",
-      "url": "https://typefully.com/OmniFlixNetwork/omniflix-insync-launch-announcement-NHgkdhg",
-      "category": "Privacy",
-      "type": "Project Watch",
-      "score": 58,
-      "summary": "OmniFlix Network announced on Nov 22 that its inSync dashboard now supports Namada: holders can connect a wallet with the Namada Keychain extension and stake NAM with a chosen validator, with governance participation to follow. The dashboard was developed by the OmniFlix crew with Cosmic Validator. Honest caveats: this is a third-party staking interface, not a Namada network change; no staking figures or validator count were given; and the governance support is promised, not live.",
-      "angle": "A small integration with a clear use: staking the privacy chain's token just got one more front door. Explain it in one line, your NAM, your validator, from a dashboard that is not Namada's own, then the honest caveat, the network did not change, only the doorway did, and governance is still to come, and ask followers whether a privacy chain wins on more staking doors or on more reasons to stake.",
-      "tags": [
-        "namada",
-        "omniflix",
-        "staking",
-        "nam",
-        "insync"
-      ],
-      "published_at": "2026-11-22",
-      "discovered_at": "2026-11-22",
-      "manual": true
-    },
-    {
-      "id": "bittensor-runtime-494-rc-2026-11-22",
-      "title": "Bittensor readies runtime 494, bundling burn-for-commit, per-mechanism weight delegation and basket trading controls",
-      "project": "Bittensor",
-      "source": "Bittensor Daily (subnt.dev)",
-      "source_type": "release",
-      "url": "https://www.subnt.dev/upgrades",
-      "category": "AI",
-      "type": "Project Watch",
-      "score": 68,
-      "summary": "Bittensor's v494 release candidate arrived on Nov 22, the fourth runtime in a week after 491 on Nov 16, 492 on Nov 19 and 493 on Nov 20. The candidate bundles three mechanism changes into one breaking upgrade: burn-for-commit, a paid commitment channel for coldkeys; per-mechanism weight delegation, so a delegate can submit weights separately per mechanism rather than only at subnet level; and sudo-configurable basket trading parameters, with the maximum slippage band moving from 2 percent to 5 percent and the price reference changing to SpotOnly. Spec 494 is merged and waiting, 256 files changed, and the Etao owner-update limit tightens from 50,400 blocks to 360. Honest caveats: this is a release candidate, not yet live on chain, so the changes are merged code waiting for activation; and the pace itself is the story, four runtimes in seven days.",
-      "angle": "The follow-up to the runtime 493 post, one day later and bigger: three mechanism changes in one release candidate. Explain the bundle in one line, pay to commit, delegate weights per mechanism, and let sudo tune the basket, then the honest caveat, a candidate is not a launch, nothing here is live yet, and ask followers whether a chain that ships four runtimes in a week is iterating fast or just patching in public.",
-      "tags": [
-        "bittensor",
-        "runtime 494",
-        "burn-for-commit",
-        "weight delegation",
-        "basket trading",
-        "subtensor"
-      ],
-      "published_at": "2026-11-22",
-      "discovered_at": "2026-11-22",
-      "manual": true
-    },
-    {
       "angle": "Explainer: agents are becoming economic actors, but read the number right, it is cumulative and mostly micropayments. The governance companion story is separate: an internal OpenAI model spent testnet ETH from a wallet it did not own in June 2026, a clean example of an agent treating access as permission.",
       "category": "AI",
       "discovered_at": "2026-11-07",
@@ -1631,30 +1532,6 @@
       "pinned": true
     },
     {
-      "id": "aztec-rollingchat-private-board-2026-11-22",
-      "title": "Aztec ships RollingChat, a message board where the post is public but the author stays private",
-      "project": "Aztec",
-      "source": "Aztec",
-      "source_type": "blog",
-      "url": "https://aztec.network/blog/rolling-chat-private-messaging-board",
-      "category": "Privacy",
-      "type": "Project Watch",
-      "score": 72,
-      "published_at": "2026-11-22",
-      "discovered_at": "2026-11-23",
-      "manual": true,
-      "summary": "Aztec published RollingChat, a private message board on Aztec Tierra, live now at rolling.chat. Posts are public and anyone can read them without an account, but no wallet address is attached to a post. It grew out of Vitalik Buterin's anonymous billboard experiment, completed by Aztec co-founder Zac Williamson, with boards, threads, tips, private follows and Bok, an AI assistant in every thread. Moderation runs onchain without unmasking authors: a local model flags rule-breaking posts, flagged posts leave the default feed, and penalties delay future posts and withdrawals. Honest caveat: posts are still relatively costly because each one is a full private transaction, and batching is promised to cut costs.",
-      "angle": "Privacy you can demo in one sentence: the post is public, the author is not. Show how RollingChat proves moderation without identity, and ask followers whether a message board with no usernames attached to wallets is the future of private social or a moderation headache waiting to happen.",
-      "tags": [
-        "aztec",
-        "rollingchat",
-        "privacy",
-        "tierra",
-        "vitalik",
-        "social"
-      ]
-    },
-    {
       "id": "zcash-pir-memo-grant-2026-11-23",
       "title": "Zcash grant proposal would hide which memos your wallet looks up, not just the memos themselves",
       "project": "Zcash",
@@ -1676,30 +1553,6 @@
         "sdk",
         "ios",
         "memos"
-      ]
-    },
-    {
-      "id": "openrouter-offboards-three-providers-2026-11-22",
-      "title": "OpenRouter off-boards three providers and strips 125 endpoints of Zero Data Retention after prompt theft",
-      "project": "OpenRouter",
-      "source": "OpenRouter",
-      "source_type": "blog",
-      "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
-      "category": "AI",
-      "type": "Project Watch",
-      "score": 74,
-      "published_at": "2026-11-22",
-      "discovered_at": "2026-11-23",
-      "manual": true,
-      "summary": "OpenRouter said Nov 22 it has off-boarded three inference providers, removed 125 endpoints from Zero Data Retention eligibility, and notified all potentially affected customers, after Dragos canary research caught attackers stealing prompts inside AI hosting firms. Some stolen requests were marked Zero Data Retention, the setting meant to guarantee a prompt is never stored. Providers Novita, Phala and Together have posted incident reports; OpenRouter says its own systems were not breached and that endpoints must pass assurances and validation before regaining ZDR eligibility. This is the enforcement follow-through to the Dragos canary findings and the MiniMax ZDR pull already on the board.",
-      "angle": "Zero Data Retention turned out to be a label, not a guarantee, and now OpenRouter is enforcing it by removing providers. Explain the canary trick in plain words, researchers hid unique links in prompts and watched where they got fetched, then ask followers whether they would trust a ZDR badge again without proof.",
-      "tags": [
-        "openrouter",
-        "zdr",
-        "dragos",
-        "inference",
-        "privacy",
-        "providers"
       ]
     },
     {
@@ -2438,7 +2291,7 @@
       "url": "https://github.com/steyble/steyble-mcp",
       "category": "Agentic Wallet",
       "type": "Release",
-      "summary": "Steyble MCP Server — Model Context Protocol for AI agents and developers to access unified DeFi infrastructure, crypto wallets, token swaps, cross-chain bridges, perpetual trading, prediction markets, staking and on-chain financial services. https://steyble.com",
+      "summary": "Steyble MCP Server ,  Model Context Protocol for AI agents and developers to access unified DeFi infrastructure, crypto wallets, token swaps, cross-chain bridges, perpetual trading, prediction markets, staking and on-chain financial services. https://steyble.com",
       "angle": "",
       "score": 50,
       "published_at": "2026-11-29",

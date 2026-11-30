@@ -123,7 +123,8 @@
     "Helius",
     "DeepSeek",
     "Arkham",
-    "XRP Ledger"
+    "XRP Ledger",
+    "BALAJIS"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -315,6 +316,7 @@
     "Helius": "Privacy",
     "DeepSeek": "AI",
     "Arkham": "Privacy",
-    "XRP Ledger": "Privacy"
+    "XRP Ledger": "Privacy",
+    "BALAJIS": "Agentic Wallet"
   }
 }
