@@ -1,6 +1,5 @@
 {
-  "last_update": "2026-12-01T17:38:00+01:00",
-  "note": "Sweep 2026-12-01 evening. Merged onto fresh remote snapshot (111 signals, auto updater 15:59 UTC). Expired 0 signals (oldest non-pinned published Nov 24, inside the 7-day window; pinned 138M entry exempt). Added 6 signals, all verified against original sources: Injective CypherOS privacy testnet (Crypto Briefing, Dec 1), Polymath Confidential Assets on Polymesh mainnet (PR Newswire, Dec 1), BNB Chain second L1 litepaper for AI agents with delegated permissions and shielded pool (Crypto Briefing, litepaper Nov 26), XRP Ledger x402 agent payments pass 16.4M (Bitcoin.com, Nov 30), three Bittensor Grok-style agents with Bitts live (TokenPost, Nov 30), Venice AI daily revenue and VVV burn records (TokenPost via VeniceStats, Dec 1). Injective and Polymath added to watched_projects as Privacy. Rejected: CoinMarketCap privacy institutional piece (originally published May 28, 2026, republish trap), Zama vaults (Nov 18, outside window), CARNAGE mint and AWS agent wallet interview (weaker fit than the six chosen). Money: added 2 Ambassador Programs, OORT (paid yearlong, amount unstated, form verified live) and DeshiChain (top 25 share up to $1,000 a month, Cycle 1 ends Dec 31, invite ID needed). Rejected Sparkling and Legion creator campaign: scored on trading volume at points per $100 traded, which is pay-to-compete. Retired 0: HeyGen rechecked still open closing Dec 1 11:59 PM PT, TokenPocket and Swap.io Superteam listings rechecked live with no closed banner, all other dated entries still inside their deadlines as verified in the morning run.",
-  "signals": 117,
-  "updated_at": "2026-12-01T17:38:00+01:00"
+  "updated_at": "2026-12-01 17:28 UTC",
+  "auto_count": 51,
+  "total": 120
 }
