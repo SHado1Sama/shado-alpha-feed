@@ -1,6 +1,23 @@
 {
   "opportunities": [
     {
+      "id": "funs-ai-video-creation-contest-2026",
+      "title": "Funs.AI Video Creation Contest, $1,400 in cash for a 45 to 90 second video on the social AI platform, to Dec 6",
+      "type": "Campaign",
+      "project": "Funs.AI",
+      "deadline": "2026-12-06",
+      "effort": "Medium",
+      "fit_score": 55,
+      "reward_text": "1st $500, 2nd $300 x2, 3rd $100 x3. $1,400 cash total. Contest, only placed entries are paid",
+      "reward_usd_est": 500,
+      "source": "Knowpia/Funs.AI official Medium announcement, published 2026-11-21, checked 2026-12-01, contest Nov 23 to Dec 6, 2026 PST, results Dec 9, 2026 8pm PST",
+      "summary": "Funs.AI, a social AI platform from Knowpia Inc. built on Base, is paying $1,400 in cash for 45 to 90 second videos about the platform: tutorials, features, the FUNS Launchpad, business model or future smart social features. Entry is free, no purchase required. Complete the registration form, follow @funsai_knowp on X, publish the video on your own X account during the contest period and tag the account. Scoring is 50 points from the judging panel (originality 20, clarity and production quality 15, relevance 15) and 50 points from verified views, likes and reposts rankings. Honest fit: short video is your format and the prize is real cash, but half the score is audience rankings, which works against a 2,500 follower page, and the Nov 27 newsletter says 2,000+ creators registered with only 52 videos submitted so far, so the field is crowded.",
+      "requirements": "Make an original 45 to 90 second video about Funs.AI. Complete the registration form, follow @funsai_knowp on X, publish the video on your own X account during the contest period Nov 23 to Dec 6, 2026 PST, and tag @funsai_knowp. No fee, no purchase to enter.",
+      "published_at": "2026-11-21",
+      "url": "https://funs-ai.medium.com/knowpia-announces-funs-ai-video-creation-contest-with-1-400-in-cash-prizes-d1d11571efd3",
+      "manual": true
+    },
+    {
       "id": "binance-agentic-wallet-sharing-campaign",
       "title": "Binance Agentic Wallet sharing campaign, share of 5,000 USDT for X posts on Prediction Markets, to Dec 3",
       "type": "Campaign",
@@ -120,40 +137,6 @@
       "manual": true
     },
     {
-      "id": "binance-blockchain-week-challenges-2026",
-      "title": "Binance Blockchain Week challenges, share of 1,000 USDC in token vouchers for X posts, to Nov 30",
-      "type": "Campaign",
-      "project": "Binance",
-      "deadline": "2026-11-30",
-      "effort": "Low",
-      "fit_score": 50,
-      "reward_text": "Top 25 posts in each of two challenges share 500 USDC in token vouchers each. 1,000 USDC total. Contest, only placed entries are paid",
-      "reward_usd_est": 20,
-      "source": "Binance official announcement, published 2026-11-27, checked 2026-11-30 evening, still open, activity Nov 28 01:00 UTC to Nov 30 23:59 UTC, closes Dec 1 00:59 WAT, retire next run",
-      "summary": "Binance is paying 1,000 USDC in token vouchers for two Blockchain Week Bangkok challenges, Nov 28 to Nov 30, 2026. Challenge 1, the remote lane: post a real photo or an AI-generated image of yourself at Binance Blockchain Week with the 3 most memorable quotes from the event, add #BinanceBlockchainWeek, and submit the post in the Binance survey; the 25 best posts share 500 USDC. Challenge 2 needs a photo with a Community Hero at the event in Bangkok, so it is not doable from Nigeria. Identity verification is required, and the US, UK, EEA, Hong Kong and Singapore are excluded; Nigeria is not on the exclusion list. Rewards land in the Rewards Hub by Dec 30 and vouchers are valid 30 days. Honest fit: Challenge 1 is a quick X post with an AI image and three quotes, but only 25 posts win, the reward is a token voucher not cash, and the theme is a Binance event, not your Privacy x AI niche. This is separate from the 1,500 USDC mini game already on the board.",
-      "requirements": "Verified Binance account with identity verification completed. Challenge 1: post on X a real or AI-generated image of yourself at Binance Blockchain Week with the 3 most memorable quotes from the event, add #BinanceBlockchainWeek, and submit the post link in the Binance survey. Challenge 2 needs a photo with a Community Hero at the Bangkok event. No fee to enter. US, UK, EEA, Hong Kong and Singapore residents are excluded; Nigeria is not on the exclusion list.",
-      "published_at": "2026-11-27",
-      "url": "https://www.binance.com/en/support/announcement/detail/2bd181fe130a41868e054b959586cb40",
-      "manual": true
-    },
-    {
-      "deadline": "2026-11-30",
-      "effort": "Low",
-      "fit_score": 50,
-      "id": "binance-blockchain-week-mini-game-2026",
-      "manual": true,
-      "project": "Binance",
-      "published_at": "2026-11-23",
-      "requirements": "Verified Binance account with identity verification completed. Play the Binance Blockchain Week Pixel Mini Game and generate your life completion card. Post the card on X with where your Mini Avatar is from, what its job is and when you joined Binance, plus #BinanceBlockchainWeek. Submit the post link in the Binance survey. No fee to enter. US, UK, EEA, Hong Kong and Singapore residents are excluded; Nigeria is not on the exclusion list.",
-      "reward_text": "Top 25 X posts share 1,000 USDC in token vouchers; top 10 mini game scores share 500 USDC in token vouchers. 1,500 USDC total. Contest, only placed entries are paid",
-      "reward_usd_est": 40,
-      "source": "Binance official announcement, published 2026-11-23, checked 2026-11-30 evening, still open, activity Nov 23 to Nov 30 23:59 UTC, closes Dec 1 00:59 WAT, retire next run",
-      "summary": "Binance is paying 1,500 USDC in token vouchers for its Blockchain Week Bangkok Pixel Mini Game, Nov 23 to Nov 30, 2026. Challenge 1, the creator lane: play the mini game, generate your life completion card, post it on X with where your avatar is from, its job and when you joined Binance, add #BinanceBlockchainWeek, and submit the post in the Binance survey; the 25 best posts share 1,000 USDC. Challenge 2 is a score leaderboard on Discord, top 10 share 500 USDC. Rewards land in the Rewards Hub by Dec 30 and vouchers are valid 30 days. Honest fit: the X post is trivial effort and Nigeria is not excluded, but the theme is a Binance event, not your Privacy x AI niche, only 25 posts win, and the reward is a token voucher, not cash.",
-      "title": "Binance Blockchain Week mini game, share of 1,500 USDC in token vouchers for an X post, to Nov 30",
-      "type": "Campaign",
-      "url": "https://www.binance.com/en/support/announcement/detail/5c077c7a5cb6455a90de786a36054d6d"
-    },
-    {
       "deadline": "",
       "effort": "Low",
       "fit_score": 45,
@@ -239,23 +222,6 @@
       "manual": true
     },
     {
-      "id": "creditveto-mycreditvetostory-contest",
-      "title": "CreditVeto MyCreditVetoStory contest, share of 4,000,000 naira for a story about credit and money, to Nov 30",
-      "type": "Campaign",
-      "project": "CreditVeto",
-      "deadline": "2026-11-30",
-      "effort": "Low",
-      "fit_score": 40,
-      "reward_text": "Top 3 win 500,000, 300,000 and 200,000 naira; 100 randomly selected writers get 30,000 naira each. 4,000,000 naira total. Contest, only placed and drawn entries are paid",
-      "reward_usd_est": null,
-      "source": "CreditVeto official Instagram, contest announced Nov 9, 2026, checked 2026-11-30 evening, contest post still live, closes Nov 30, retire next run",
-      "summary": "CreditVeto, a Nigerian credit score platform, is paying 4,000,000 naira in its MyCreditVetoStory storytelling contest: write a personal or fictional story about experiences, work, business, finances, family, struggles or lessons learned, post it with #MyCreditVetoStory tagging @creditvetoafrica, download the app and submit the entry form. The top three storytellers win 500,000, 300,000 and 200,000 naira, and 100 randomly selected writers get 30,000 naira each. Honest fit: the writing is yours and 103 winners gives real odds with a Nigerian audience, but this is a credit fintech story contest, not your Privacy x AI niche, and entry means downloading the app and submitting a story, not a post on your own page.",
-      "requirements": "Write an original story and post it with #MyCreditVetoStory, tagging @creditvetoafrica, download the CreditVeto app and submit the entry form. No fee to enter. Entries close Nov 30, 2026.",
-      "published_at": "2026-11-09",
-      "url": "https://www.instagram.com/p/DfhMM5_OeBS/",
-      "manual": true
-    },
-    {
       "id": "superteam-nova-ai-thread-bounty",
       "title": "NOVA AI X thread bounty, $200 for a thread on the AI Web3 security tool",
       "type": "Bounty",
@@ -338,23 +304,6 @@
       "requirements": "Follow @annaos_ai, @notinvariant and @causisresearch on X. Publish an original X thread of at least 3 posts introducing Anna, in English, with at least one original visual, tagging @annaos_ai where relevant. Submit the thread URL through Superteam Earn with your X username, a short description of your approach and any visuals. Disclose the paid partnership on X. One submission per participant. No fee, deposit or purchase to enter.",
       "published_at": "2026-11-09",
       "url": "https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1",
-      "manual": true
-    },
-    {
-      "id": "elevenlabs-year-of-more-creator-contest",
-      "title": "ElevenLabs Year of More contest, $200,000 for videos made with ElevenCreative, closes Nov 30",
-      "type": "Campaign",
-      "project": "ElevenLabs",
-      "deadline": "2026-11-30T23:59:59-05:00",
-      "effort": "Medium",
-      "fit_score": 50,
-      "reward_text": "15 daily prizes of $10,000 each (one per day Nov 16 to Nov 30), plus a $50,000 Grand Prize picked from the daily winners. $200,000 total. Contest, only daily winners are paid, and only daily winners advance to Grand Prize judging",
-      "reward_usd_est": 10000,
-      "source": "ElevenLabs official competition rules, checked 2026-11-30 evening, still open, closes Nov 30 11:59:59 PM ET (Dec 1 05:59 WAT), retire next run",
-      "summary": "ElevenLabs is paying $200,000 for videos made with ElevenCreative, its image and video tool: 15 daily prizes of $10,000 each, one per day from Nov 16 to Nov 30, and a $50,000 Grand Prize picked from the daily winners. Make an original video, 30 seconds to 5 minutes, edited from at least 2 shots, clips or images, with at least one visual and one audio component created in ElevenCreative through your own account, include the official contest watermark, post it publicly on two of X, Instagram, TikTok, YouTube or LinkedIn with #morethanvoice and #ElevenCreativeCompetitionVol2, tagging @elevenlabs and @elevencreative, then submit the entry form within 24 hours of the second post. No purchase needed and a free account is enough. Nigeria is not among the excluded countries in the official rules. Honest fit: video is your current format and the AI lane fits, but the audio component must be made in ElevenCreative, so your usual own-voice recording alone does not satisfy the rule, a generated narration does, and only one entry a day counts, so this is a craft-heavy long shot, not a quick bounty.",
-      "requirements": "18 or older, ElevenLabs account in your own name. Make an original video 30 seconds to 5 minutes with ElevenCreative, at least 2 shots, clips or images, at least one visual and one audio component created in ElevenCreative, include the official watermark. Post publicly on two of X, Instagram, TikTok, YouTube or LinkedIn on the same day, with #morethanvoice and #ElevenCreativeCompetitionVol2, tagging @elevenlabs and @elevencreative. Submit the entry form at join.elevenlabs.io/year-of-more within 24 hours of the second post. One entry per day, max 15. No purchase, free account is enough. Posts must stay public through Jan 31, 2027.",
-      "published_at": "2026-11-16",
-      "url": "https://join.elevenlabs.io/year-of-more/terms",
       "manual": true
     },
     {
@@ -555,8 +504,8 @@
       "requirements": "Original content about AirdropBuzz or airdrops, in one of 5 formats (X, Telegram, article, YouTube, Reddit). Submit the published link on airdropbuzz.com/creator-campaign. Max 5 entries. No guaranteed earnings claims in the content.",
       "reward_text": "1st $175, 2nd $125, 3rd $85, 4th $65, 5th $50, 6th to 10th $25 each, plus 100 BUZZ points per ranked creator. $625 USDC total. Contest, only placed entries are paid",
       "reward_usd_est": 175,
-      "source": "AirdropBuzz official campaign page, checked 2026-11-27, still open, deadline Dec 26, 135 entries approved",
-      "summary": "AirdropBuzz, an airdrop discovery platform, is paying for original content about AirdropBuzz, airdrops, safety tools or Market Pulse: X posts and threads, Telegram posts, articles, YouTube videos or Reddit posts. Publish, then submit the link on the campaign page. Free to enter, up to 5 entries per creator, 98 creators joined and 132 entries approved so far. The deadline was extended from Nov 19 to Dec 26 because participation was lower than hoped. Rewards are competitive, not guaranteed. Off the Privacy x AI niche, but honest review content fits a creator page and the field is small.",
+      "source": "AirdropBuzz official campaign page, checked 2026-12-01, still open, deadline Dec 26, 157 entries approved, 114 creators joined",
+      "summary": "AirdropBuzz, an airdrop discovery platform, is paying for original content about AirdropBuzz, airdrops, safety tools or Market Pulse: X posts and threads, Telegram posts, articles, YouTube videos or Reddit posts. Publish, then submit the link on the campaign page. Free to enter, up to 5 entries per creator, 114 creators joined and 157 entries approved so far. The deadline was extended from Nov 19 to Dec 26 because participation was lower than hoped. Rewards are competitive, not guaranteed. Off the Privacy x AI niche, but honest review content fits a creator page and the field is small.",
       "title": "AirdropBuzz Creator Campaign, $625 USDC for Top 10 creators",
       "type": "Campaign",
       "url": "https://airdropbuzz.com/creator-campaign"

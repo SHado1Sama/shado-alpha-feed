@@ -125,7 +125,9 @@
     "Arkham",
     "XRP Ledger",
     "BALAJIS",
-    "AgentShield"
+    "AgentShield",
+    "Ai2",
+    "Localhost Research"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -319,6 +321,8 @@
     "Arkham": "Privacy",
     "XRP Ledger": "Privacy",
     "BALAJIS": "Agentic Wallet",
-    "AgentShield": "Agentic Wallet"
+    "AgentShield": "Agentic Wallet",
+    "Ai2": "AI",
+    "Localhost Research": "Privacy"
   }
 }
