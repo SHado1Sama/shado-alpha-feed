@@ -127,7 +127,9 @@
     "BALAJIS",
     "AgentShield",
     "Ai2",
-    "Localhost Research"
+    "Localhost Research",
+    "Injective",
+    "Polymath"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -323,6 +325,8 @@
     "BALAJIS": "Agentic Wallet",
     "AgentShield": "Agentic Wallet",
     "Ai2": "AI",
-    "Localhost Research": "Privacy"
+    "Localhost Research": "Privacy",
+    "Injective": "Privacy",
+    "Polymath": "Privacy"
   }
 }
