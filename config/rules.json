@@ -129,7 +129,9 @@
     "Ai2",
     "Localhost Research",
     "Injective",
-    "Polymath"
+    "Polymath",
+    "Ambire",
+    "Shielded"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -327,6 +329,8 @@
     "Ai2": "AI",
     "Localhost Research": "Privacy",
     "Injective": "Privacy",
-    "Polymath": "Privacy"
+    "Polymath": "Privacy",
+    "Ambire": "Privacy",
+    "Shielded": "Privacy"
   }
 }
