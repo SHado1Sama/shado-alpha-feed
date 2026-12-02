@@ -1,6 +1,40 @@
 {
   "opportunities": [
     {
+      "id": "ghostlabs-partner-program",
+      "title": "GhostLabs Partner Program, 9% to 20% USDC commission on referred contract audits, paid monthly",
+      "type": "Creator Platform",
+      "project": "GhostLabs",
+      "deadline": "",
+      "effort": "Low",
+      "fit_score": 35,
+      "reward_text": "Commission on referred revenue paid in USDC monthly: 9% at entry tier, 17% at $5,000 trailing 90-day referred revenue, 20% at $25,000. One referred $98 deep audit earns $8.82 at entry tier. Recurring on $129 a month Sentinel monitoring subscriptions. Pay on performance only, no retainer",
+      "reward_usd_est": null,
+      "source": "GhostLabs official partner program page, checked live 2026-12-02: tiers, USDC monthly payout on Ethereum, Base or Arbitrum, 30-day attribution, applications reviewed within 48 hours",
+      "summary": "GhostLabs, a contract security scoring tool with a free contract read and paid deep audits, runs a partner program for creators who recommend projects: you get a referral code that saves your audience 10 percent at Stripe checkout, a real-time conversion dashboard, and commission in USDC on the first of every month, 9 percent at entry, rising to 17 percent at $5,000 of trailing 90-day referred revenue and 20 percent at $25,000, including recurring commission on Sentinel monitoring subscriptions for as long as customers keep paying. Honest fit: the trust angle suits a page that explains scams and verification, and the free read is an easy thing to show an audience, but earnings need referred buyers of $98 audits, ten a month at entry tier is about $88, and a 2,500 follower educational page will convert few audit buyers, so treat it as a passive side code, not a headline earner. Note this GhostLabs is the audit tool at ghostlabs.asia, not the Solana Ghost Labs ambassador program circulating on aggregator sites, for which no primary program page could be verified.",
+      "requirements": "Apply on the official GhostLabs partners page; applications are reviewed within 48 hours and approved partners get a unique code active at Stripe checkout. Share the free contract read and your code in your content. Attribution runs 30 days from first click or code use. Do not bid on GhostLabs brand terms in Google or X ads. No fee, deposit or purchase to apply or earn.",
+      "published_at": "2026-12-02",
+      "url": "https://ghostlabs.asia/partners.html",
+      "manual": true
+    },
+    {
+      "id": "superteam-coingecko-long-tail-hackathon",
+      "title": "Long Tail hackathon, $25,000 USDC plus CoinGecko API plans for a Solana product in four tracks, to Dec 15",
+      "type": "Bounty",
+      "project": "CoinGecko API and Superteam (via Superteam Earn)",
+      "deadline": "2026-12-15T23:59:00Z",
+      "effort": "High",
+      "fit_score": 45,
+      "reward_text": "$25,000 in USDC plus one-year CoinGecko API plans valued by CoinGecko at $84,240, across four tracks and 20 winners, 5 per track. Per-winner USDC split not stated on the listing. Contest, only placed entries are paid",
+      "reward_usd_est": null,
+      "source": "Superteam Earn hackathon page, checked live 2026-12-02: build window Dec 1 to 15, prize pool $25,000 USDC plus API plans worth $84,240, 20 winners, results Dec 22; entry rules from the CoinGecko Builder Kit as reported Dec 1",
+      "summary": "CoinGecko API and Superteam are running Long Tail, a two-week Solana hackathon from Dec 1 to Dec 15, 2026, paying $25,000 in USDC plus one-year CoinGecko API plans across four tracks with 5 winners each: analytics, data and media; AI agents that research, monitor, decide and act on live CoinGecko data; consumer apps, wallets and payment flows; and trading and financial markets tools. Entries must be a working product that uses Solana, submitted on Superteam Earn with a public GitHub repository and a demo video of at most three minutes, and any screen showing the data must carry a Data by CoinGecko API credit. Every registered builder gets free CoinGecko Analyst plan access until Dec 31. Honest fit: the AI agents and analytics tracks match his beat and his way of building, directing AI tools to produce working products, and a Nigeria chapter exists on Superteam, but this is a builder contest, not a content bounty: a working Solana product in two weeks against 20 paid places is a heavy lift, the API plan value is CoinGecko's own pricing, not cash, and a reskinned starter recipe is explicitly excluded from prizes.",
+      "requirements": "Register on the Superteam Earn Long Tail page and claim the free Analyst API access. Build a working product that uses Solana and CoinGecko API data in one of the four tracks. Submit on Superteam Earn before Dec 15, 2026, 23:59 UTC with a public GitHub repository, a demo video of at most three minutes, the role of the CoinGecko API and how the project uses Solana. Credit Data by CoinGecko API on data screens and never leak API keys. No fee, deposit or purchase to enter.",
+      "published_at": "2026-12-01",
+      "url": "https://superteam.fun/earn/hackathon/long-tail",
+      "manual": true
+    },
+    {
       "id": "onchaindna-ambassador-program",
       "title": "onchainDNA Ambassador Program, 20% revenue share for on-chain identity content, no follower minimum",
       "type": "Ambassador Program",
@@ -560,23 +594,6 @@
       "title": "OKX Orbit Creator Rewards, weekly USDT share of a nearly 100,000 USDT monthly pool",
       "type": "Creator Platform",
       "url": "https://www.okx.com/en-us/help/orbit-engage-your-community-earn-rewards"
-    },
-    {
-      "id": "heygen-video-contest",
-      "title": "HeyGen Video Contest, $20K+ for videos your AI agent makes through MCP",
-      "type": "Campaign",
-      "project": "HeyGen",
-      "deadline": "2026-12-01T23:59:00-08:00",
-      "effort": "Medium",
-      "fit_score": 50,
-      "reward_text": "Grand prize $3,500; Best Product Ad, Best Story or Skit, Best Edit $1,500 each; 3 runner-ups $1,000 each; Most Viral $1,000; Audience Choice $750; 9 Weekly Spotlights $250 each; MiniMax Award $5,000 in API credits. $20K+ cash and credits total. Contest, only placed entries are paid",
-      "reward_usd_est": 3500,
-      "source": "HeyGen official contest page, rechecked 2026-12-02: still open at run time, closes Dec 1 11:59 PM PT which is Dec 2 08:59 WAT, finalists Dec 3, winners Dec 10",
-      "summary": "HeyGen is paying for videos made with HeyGen Video 1.0 through HeyGen MCP: connect the MCP to your AI agent, ask it to make the video, then edit it however you like. At least 70 percent of the video must be Video 1.0 footage made through MCP from your own HeyGen account. No paid HeyGen plan is needed, free entrants get an allowance to make Video 1.0 clips through MCP, enough for up to 3 entries. Post on X with #HeyGenVideoContest, tag @HeyGenMCP and follow it, then submit through the form on the contest page. Entries close Dec 1, 2026 at 11:59 pm PT, winners announced Dec 10. The contest is squarely in the AI agent lane, and video is your current format, but it is off the Privacy x AI crypto niche and the payout is via PayPal, so confirm Nigeria is eligible in the official rules before entering.",
-      "requirements": "Make a video with HeyGen Video 1.0 through HeyGen MCP (at least 70% of the footage), post on X with #HeyGenVideoContest in the first line, tag @HeyGenMCP and follow it, then submit the post link in the form on the contest page. Up to 3 entries per person. No paid HeyGen plan needed, free allowance covers up to 3 entries. Payout is via PayPal: confirm Nigeria is eligible in the official rules, PayPal receiving is restricted in Nigeria.",
-      "published_at": "2026-11-10",
-      "url": "https://www-redesign.heygen.com/blog/video-contest",
-      "manual": true
     },
     {
       "id": "binance-agent-id-community-promo-campaign",

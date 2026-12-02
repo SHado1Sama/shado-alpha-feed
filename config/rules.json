@@ -131,7 +131,11 @@
     "Injective",
     "Polymath",
     "Ambire",
-    "Shielded"
+    "Shielded",
+    "Monad",
+    "Cake Wallet",
+    "Espresso",
+    "Verona"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -331,6 +335,10 @@
     "Injective": "Privacy",
     "Polymath": "Privacy",
     "Ambire": "Privacy",
-    "Shielded": "Privacy"
+    "Shielded": "Privacy",
+    "Monad": "Privacy",
+    "Cake Wallet": "Privacy",
+    "Espresso": "Privacy",
+    "Verona": "Agentic Wallet"
   }
 }
