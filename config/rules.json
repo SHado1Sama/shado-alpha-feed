@@ -136,7 +136,10 @@
     "Cake Wallet",
     "Espresso",
     "Verona",
-    "Lightchain AI"
+    "Lightchain AI",
+    "WireGuard",
+    "Kitani",
+    "Ethereum Foundation"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -342,6 +345,9 @@
     "Espresso": "Privacy",
     "Verona": "Agentic Wallet",
     "Lightchain AI": "AI",
-    "Starknet": "Privacy"
+    "Starknet": "Privacy",
+    "WireGuard": "Privacy",
+    "Kitani": "AI",
+    "Ethereum Foundation": "Privacy"
   }
 }
