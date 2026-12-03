@@ -135,7 +135,8 @@
     "Monad",
     "Cake Wallet",
     "Espresso",
-    "Verona"
+    "Verona",
+    "Lightchain AI"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -339,6 +340,8 @@
     "Monad": "Privacy",
     "Cake Wallet": "Privacy",
     "Espresso": "Privacy",
-    "Verona": "Agentic Wallet"
+    "Verona": "Agentic Wallet",
+    "Lightchain AI": "AI",
+    "Starknet": "Privacy"
   }
 }
