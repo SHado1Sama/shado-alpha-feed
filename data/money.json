@@ -1,6 +1,40 @@
 {
   "opportunities": [
     {
+      "id": "zama-developer-program-season-5-confidential-gaming",
+      "title": "Zama Developer Program Mainnet Season 5, 5,000 cUSDT for a confidential game, closes Dec 15 12:59 WAT",
+      "type": "Bounty",
+      "project": "Zama",
+      "deadline": "2026-12-15T11:59:00Z",
+      "effort": "High",
+      "fit_score": 38,
+      "reward_text": "5,000 cUSDT total: 1st 2,500 cUSDT, 2nd 1,500 cUSDT, 3rd 1,000 cUSDT. Distribution may adjust on quality. cUSDT is a confidential token payout, not plain USDC",
+      "reward_usd_est": 2500,
+      "source": "Zama official Season 5 post (published Nov 9, 2026) and live submission form, checked 2026-12-04: submissions close Dec 14, 2026 at 23:59 AOE (Dec 15, 12:59 WAT), form opens and accepts entries",
+      "summary": "Zama's Developer Program Mainnet Season 5 pays 5,000 cUSDT for confidential games built on the Zama Protocol: encrypted game state with fully homomorphic encryption, deployed to Sepolia testnet, with a smart contract, frontend, docs, a 3 minute real-person pitch video and an X post introducing the project. Privacy fit is direct, the whole brief is hiding game state while the game still runs, and the real-person pitch suits a voice-led creator. Honest limits: this is a builder contest judged on code quality and gameplay, gaming is off the core Privacy x AI writing beat, the payout is cUSDT rather than plain USDC, and AI generated video or voice is explicitly not considered, so the pitch must be recorded in person. This is a time-boxed Bounty, not an ambassador program. Note the separate Zama Creator Program Season 5 is stale and closed, so this developer bounty is the current Zama route.",
+      "requirements": "Build a confidential game on the Zama Protocol and deploy to Sepolia testnet. Ship the smart contract, a frontend and docs, record a 3 minute real-person pitch video (AI generated video or voice is not considered), and publish an X post introducing the project. Submit through the official Season 5 form by Dec 14, 2026 at 23:59 AOE (Dec 15, 12:59 WAT). No entry fee stated; testnet deployment only.",
+      "published_at": "2026-11-09",
+      "url": "https://www.zama.org/post/zama-developer-program-mainnet-season-5-confidential-gaming",
+      "manual": true
+    },
+    {
+      "id": "firecrawl-ambassadors-program",
+      "title": "Firecrawl Ambassadors Program, paid per video with perks up to $2,000 a month for YouTube AI creators",
+      "type": "Ambassador Program",
+      "project": "Firecrawl",
+      "deadline": "",
+      "effort": "Medium",
+      "fit_score": 30,
+      "reward_text": "Paid per video and paid per delivery against an agreed rate, with perks listed up to $2,000 a month, plus free Firecrawl credits, early access and merch. No per video amount is published on the program page, so the real rate is agreed after acceptance",
+      "reward_usd_est": null,
+      "source": "Firecrawl official ambassadors page and live Typeform application, checked 2026-12-04: form opens, takes 7 plus minutes, applications reviewed weekly. The form requires a YouTube channel URL and 1 to 3 best video links",
+      "summary": "Firecrawl runs a genuine ambassador program for creators who make videos about AI tools: apply, get accepted into a private Slack, pitch ideas and ship videos with no monthly quotas, paid per video against an agreed rate. Flat fee per piece matches this creator's pricing preference, and AI tools video craft is adjacent to his studio work. Honest fit is low for now: the program is YouTube creator focused and the application form requires a YouTube channel URL plus best video links, and no YouTube channel is confirmed on record for this page, which is X first. Rates are unpublished, the page asks for an established tech audience, and dev tools content sits beside the Privacy x AI core rather than inside it. Worth listing as a long shot if a YouTube channel is started for video work.",
+      "requirements": "Apply on the official Typeform linked from the ambassadors page: name, email, location, YouTube channel URL (required), content language and topics, 1 to 3 best video links, sponsored content history, Firecrawl use, and content ideas. Accepted ambassadors join a private Slack, pitch ideas and ship videos with no monthly quotas. No fee to apply stated.",
+      "published_at": "2026-12-04",
+      "url": "https://www.firecrawl.dev/ambassadors",
+      "manual": true
+    },
+    {
       "id": "xrpl-education-month-2026",
       "title": "XRP Ledger Education Month, up to $40,000 in awards for teaching the XRP Ledger, closes Dec 7 00:59 WAT",
       "type": "Campaign",
@@ -219,23 +253,6 @@
       "requirements": "Apply on the official Google form linked from the ambassador page with your email, X handle, wallet or ENS, social handles, why you want to be an ambassador and how you would contribute through content, community or feedback. Direct competitors are asked to avoid conflicts. No fee, deposit or purchase to apply.",
       "published_at": "2026-12-02",
       "url": "https://onchaindna.io/ambassador.html",
-      "manual": true
-    },
-    {
-      "id": "binance-square-tradfi-knowledge-card-campaign",
-      "title": "Binance Square TradFI knowledge card campaign, share of $1,000 USDC for a Binance-branded card post, to Dec 4",
-      "type": "Campaign",
-      "project": "Binance (Binance TG Community)",
-      "deadline": "2026-12-04T17:00:00Z",
-      "effort": "Low",
-      "fit_score": 35,
-      "reward_text": "250 winners share $1,000 USDC at $4 USDC each, per the official survey page; rewards credited within 28 business days",
-      "reward_usd_est": 4,
-      "source": "Binance TG Community official Binance Square post plus official survey page, checked 2026-12-04: campaign period Nov 24 10:00 UTC to Dec 4 17:00 UTC (18:00 WAT today), survey page states 250 winners at $4 USDC each from a $1,000 USDC pool, rewards within 28 business days",
-      "summary": "Binance TG Community runs a time-boxed Binance Square campaign for Binance Blockchain Week: make a Binance-branded TradFI knowledge card, post it on Square, and share in $1,000 USDC. The task is low effort, design plus post plus a survey, with no follower minimum stated, and Binance Square is already a surface this page uses. Honest fit: TradFI knowledge cards sit outside the Privacy x AI core, the $1,000 split across winners is unstated so the realistic payout is unknown, and the window closes Dec 4 at 18:00 WAT, so this is a quick side entry only, not a niche play.",
-      "requirements": "Follow Binance TG Community and Binance Blockchain Week on Binance Square, create a Binance-branded TradFI knowledge card on Square with #BinanceSquareTG in a separate post, add a TradFI token ticker such as $BNB, fill out the linked survey and subscribe to the next live stream. A Binance account is needed for Square. No fee stated to enter.",
-      "published_at": "2026-11-24",
-      "url": "https://www.binance.com/en/square/post/391673766888571",
       "manual": true
     },
     {

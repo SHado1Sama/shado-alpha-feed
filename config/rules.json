@@ -141,7 +141,10 @@
     "Kitani",
     "Ethereum Foundation",
     "Solana",
-    "Anthropic"
+    "Anthropic",
+    "Zcrypt",
+    "0G Labs",
+    "Zenity"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -352,6 +355,9 @@
     "Kitani": "AI",
     "Ethereum Foundation": "Privacy",
     "Solana": "Privacy",
-    "Anthropic": "Privacy"
+    "Anthropic": "Privacy",
+    "Zcrypt": "Privacy",
+    "0G Labs": "AI",
+    "Zenity": "AI"
   }
 }
