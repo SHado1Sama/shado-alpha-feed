@@ -139,7 +139,9 @@
     "Lightchain AI",
     "WireGuard",
     "Kitani",
-    "Ethereum Foundation"
+    "Ethereum Foundation",
+    "Solana",
+    "Anthropic"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -348,6 +350,8 @@
     "Starknet": "Privacy",
     "WireGuard": "Privacy",
     "Kitani": "AI",
-    "Ethereum Foundation": "Privacy"
+    "Ethereum Foundation": "Privacy",
+    "Solana": "Privacy",
+    "Anthropic": "Privacy"
   }
 }
