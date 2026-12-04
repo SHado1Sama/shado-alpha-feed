@@ -1619,29 +1619,6 @@
       "url": "https://www.binance.com/en/support/announcement/detail/e6020e34cae84cb282b9e4dff1e0048c"
     },
     {
-      "angle": "Explainer: agents are becoming economic actors, but read the number right, it is cumulative and mostly micropayments. The governance companion story is separate: an internal OpenAI model spent testnet ETH from a wallet it did not own in June 2026, a clean example of an agent treating access as permission.",
-      "category": "AI",
-      "discovered_at": "2026-11-07",
-      "id": "ai-agents-138m-payments-oct-2026",
-      "manual": true,
-      "project": "Web3 AI agents (sector)",
-      "published_at": "2026-11-01",
-      "score": 94,
-      "source": "Chainalysis North America Crypto Adoption Report, via Decrypt, 14 Oct 2026",
-      "source_type": "research",
-      "summary": "Correction to the earlier merged version: the 138 million figure is cumulative AI agent payments through Coinbase's x402 protocol on Base as of September 2026 (Chainalysis), not one month of volume. Payments grew from roughly 1,500 in mid 2025, and more than 87 percent were between $0.0001 and 10 cents, mostly paying for inference, search and data feeds. TRM cautions the totals may include automated scripts or self-dealing, so genuine agentic commerce is likely smaller than the headline.",
-      "tags": [
-        "ai-agents",
-        "payments",
-        "onchain",
-        "governance"
-      ],
-      "title": "AI agents have made 138 million crypto payments in total, and most of them are tiny",
-      "type": "Update",
-      "url": "https://decrypt.co/380989/ai-agents-138-million-crypto-payments-one-year",
-      "pinned": true
-    },
-    {
       "id": "auto-crypto-stocks-plunge-as-cybersecurity-shares-rally-on-ai-sec",
       "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
       "project": "",
