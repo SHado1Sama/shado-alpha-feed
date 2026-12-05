@@ -150,7 +150,9 @@
     "Catena",
     "Cloudflare",
     "Coinbase",
-    "BNB Chain"
+    "BNB Chain",
+    "Polygon",
+    "Binance"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -370,6 +372,8 @@
     "Catena": "Agentic Wallet",
     "Cloudflare": "Privacy",
     "Coinbase": "Privacy",
-    "BNB Chain": "Privacy"
+    "BNB Chain": "Privacy",
+    "Polygon": "Privacy",
+    "Binance": "Privacy"
   }
 }
