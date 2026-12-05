@@ -144,7 +144,13 @@
     "Anthropic",
     "Zcrypt",
     "0G Labs",
-    "Zenity"
+    "Zenity",
+    "WalletConnect",
+    "Noah",
+    "Catena",
+    "Cloudflare",
+    "Coinbase",
+    "BNB Chain"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -358,6 +364,12 @@
     "Anthropic": "Privacy",
     "Zcrypt": "Privacy",
     "0G Labs": "AI",
-    "Zenity": "AI"
+    "Zenity": "AI",
+    "WalletConnect": "Agentic Wallet",
+    "Noah": "Agentic Wallet",
+    "Catena": "Agentic Wallet",
+    "Cloudflare": "Privacy",
+    "Coinbase": "Privacy",
+    "BNB Chain": "Privacy"
   }
 }
