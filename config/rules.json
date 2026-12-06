@@ -155,7 +155,8 @@
     "Binance",
     "Horizen",
     "Bitcoin",
-    "OpenAI"
+    "OpenAI",
+    "OKX"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -380,6 +381,7 @@
     "Binance": "Privacy",
     "Horizen": "Privacy",
     "Bitcoin": "Privacy",
-    "OpenAI": "Agentic Wallet"
+    "OpenAI": "Agentic Wallet",
+    "OKX": "Privacy"
   }
 }

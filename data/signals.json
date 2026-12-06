@@ -1,6 +1,77 @@
 {
   "signals": [
     {
+      "id": "ethereum-foundation-bn254-security-warning-2026-12-06",
+      "title": "Ethereum Foundation warns BN254 is now insecure, tells Tornado Cash users to withdraw calmly over coming weeks",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "project": "Ethereum Foundation",
+      "source": "Ethereum Foundation Blog",
+      "source_type": "project",
+      "url": "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
+      "published_at": "2026-12-06",
+      "discovered_at": "2026-12-06",
+      "manual": true,
+      "score": 98,
+      "summary": "On Dec 6, 2026 the Ethereum Foundation warned that BN254, a curve relied on by Tornado Cash and other SNARK based systems across Ethereum and other networks, should now be treated as insecure, including against classical, non-quantum attackers. Ethereum L1 is not at risk and ETH and tokens in ordinary wallets need no action. Tornado Cash users are recommended to calmly withdraw in the coming weeks, one transaction per deposit, to a wallet they control, using a fresh address for each withdrawal for better privacy, never sharing their note, and expecting fake sites and fake recovery services. RAILGUN and Privacy Pools also depend on BN254 and their users should look to those applications for guidance. Rollups, bridges and applications using BN254 proofs on any chain should re-examine their defence in depth, while most Ethereum applications remain unaffected. Honest limit: the advisory names no attack method, cost or timeline, so how practical an attack is today cannot be judged from this post alone.",
+      "angle": "Teach the difference between a broken lock and a broken house. Ethereum itself is fine, but one maths lock inside some privacy tools is not. The calm, specific withdrawal advice is the content: fresh address each time, never share the note, expect fake recovery sites. Ask who tells users, and how fast, when the maths under a privacy tool stops holding.",
+      "tags": [
+        "Ethereum Foundation",
+        "BN254",
+        "Tornado Cash",
+        "RAILGUN",
+        "Privacy Pools",
+        "zero-knowledge",
+        "security warning"
+      ]
+    },
+    {
+      "id": "okx-post-quantum-industry-fund-pledge-2026-12-05",
+      "title": "OKX pledges at least $10M and its own cryptographers to a proposed joint post-quantum fund",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "project": "OKX",
+      "source": "Crypto Briefing",
+      "source_type": "news",
+      "url": "https://cryptobriefing.com/post-quantum-crypto-security-binance-okx/",
+      "published_at": "2026-12-05",
+      "discovered_at": "2026-12-06",
+      "manual": true,
+      "score": 88,
+      "summary": "OKX head Star Xu proposed on Dec 5, 2026 that major exchanges including OKX, Coinbase, Kraken and Binance jointly fund post-quantum cryptography work, with OKX committing $10M or more plus dedicated scientific and engineering staff. The fund would support Bitcoin Core developers, the Ethereum Foundation and other blockchain research communities. Binance answered with its own separate Post-Quantum Support Program rather than joining a joint fund. Honest limit: the OKX fund is a proposal only, with no administrator, governance structure or contribution schedule named, and no other exchange has confirmed it will join.",
+      "angle": "Two exchanges, two answers to the same fear. OKX wants a shared pot and shared scientists, Binance built its own program. Explain simply why post-quantum work is a commons problem: every exchange depends on the same open source developers, so who pays them, and who decides what they work on?",
+      "tags": [
+        "OKX",
+        "post-quantum",
+        "industry fund",
+        "Bitcoin Core",
+        "Ethereum Foundation"
+      ]
+    },
+    {
+      "id": "midnight-js-6-release-2026-12-03",
+      "title": "Midnight ships Midnight.js 6.0.0, moving ledger 9 contracts to Compact toolchain 0.37.0",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "project": "Midnight",
+      "source": "Midnight Docs release notes",
+      "source_type": "project",
+      "url": "https://docs.midnight.network/relnotes/midnight-js",
+      "published_at": "2026-12-03",
+      "discovered_at": "2026-12-06",
+      "manual": true,
+      "score": 82,
+      "summary": "Midnight released Midnight.js 6.0.0 on Dec 3, 2026, a major release of the client library developers use to build applications on the Midnight blockchain. It moves ledger 9 contracts to Compact toolchain 0.37.0 and Compact runtime 0.22.0, and developers must recompile ledger 9 contracts when upgrading, since artifacts from toolchain 0.36.x are refused. A recompile can change verifier keys, so a deployed contract then needs its maintenance authority to replace them. Compact.js 6.1.0 and Platform JS 4.0.0 move to the @midnightntwrk scope, and testkit-js no longer logs the wallet seed. Honest limit: this is developer tooling, not a new user facing privacy feature, and the breaking changes mean upgrades need care.",
+      "angle": "Use this to teach what shipping privacy actually looks like between headlines. No launch party, just a compiler version, recompiled contracts and new verifier keys. Even the small line matters: the test tool no longer logs the wallet seed. Privacy is also what your tools refuse to write down.",
+      "tags": [
+        "Midnight",
+        "Midnight.js",
+        "Compact",
+        "ledger 9",
+        "developer release"
+      ]
+    },
+    {
       "id": "anthropic-openai-joint-cryptography-statement-2026-12-05",
       "title": "Anthropic and OpenAI confirm unreleased models found cryptography weaknesses, pull their own migration to H1 2027",
       "category": "Privacy",

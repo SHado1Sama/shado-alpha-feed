@@ -1,5 +1,8 @@
 {
-  "updated_at": "2026-12-06 11:48 UTC",
-  "auto_count": 54,
-  "total": 120
+  "updated_at": "2026-12-06 17:38 WAT",
+  "auto_count": 45,
+  "total": 123,
+  "last_update": "2026-12-06T17:38:00+01:00",
+  "note": "Sweep 2026-12-06 evening (about 17:38 WAT). Merged onto fresh remote state re-read at build time (120 signals, 46 money entries, auto updater 11:48 UTC). Expired 0 signals more than 7 days old. No pinned entries exist. Added 3 signals, each verified on its original source with the original date confirmed: Ethereum Foundation BN254 security warning telling Tornado Cash users to withdraw calmly over coming weeks, RAILGUN and Privacy Pools also depend on BN254 (EF blog, Dec 6, Project Watch Privacy), OKX pledges at least $10M plus cryptographers to a proposed joint post-quantum fund, still a proposal with no administrator or confirmed partners (Crypto Briefing, Dec 5, Project Watch Privacy), Midnight.js 6.0.0 major release moving ledger 9 contracts to Compact toolchain 0.37.0 (Midnight Docs, Dec 3, Project Watch Privacy). New watched project added to rules: OKX (Privacy). Money: added 0 opportunities, nothing new passed the rules. Retired 1 closed entry: GMADAO Phase III campaign, submissions closed Dec 6 23:59 UTC+8 (16:59 WAT) on its listing page. Status check: TokenPocket and CapsGame Superteam listings re-opened Dec 6 with briefs live and Dec 7 deadlines ahead; Funs.AI runs to Dec 6 Pacific time and XRP Ledger Education Month to Dec 6 23:59 UTC, both still open at run time; other dated entries carry future deadlines. Rejected or held: Aztec V6 compliance story (original Nov 15, stale republish), Sparkling and Legion creator campaign (scored on real trading volume, deposit and trade to earn), JAGER writing contest (no official page found, lead only), Binance cold wallet move Dec 6 (already covered by the Dec 5 Binance signal).",
+  "signals": 123
 }
