@@ -152,7 +152,10 @@
     "Coinbase",
     "BNB Chain",
     "Polygon",
-    "Binance"
+    "Binance",
+    "Horizen",
+    "Bitcoin",
+    "OpenAI"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -374,6 +377,9 @@
     "Coinbase": "Privacy",
     "BNB Chain": "Privacy",
     "Polygon": "Privacy",
-    "Binance": "Privacy"
+    "Binance": "Privacy",
+    "Horizen": "Privacy",
+    "Bitcoin": "Privacy",
+    "OpenAI": "Agentic Wallet"
   }
 }

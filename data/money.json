@@ -1,6 +1,40 @@
 {
   "opportunities": [
     {
+      "id": "coincola-10th-anniversary-story-contest-2026",
+      "title": "CoinCola 10th Anniversary Story Contest, $30 USDT for a 15 to 60 second story video, to Jan 15",
+      "type": "Campaign",
+      "project": "CoinCola",
+      "deadline": "2027-01-15",
+      "effort": "Low",
+      "fit_score": 45,
+      "reward_text": "$500 USDT total creator prize pool across 30 winners: Top 10 Video Story Legends receive $30 USDT each, 20 Instant Flex winners receive $10 USDT each. Winners are selected, not randomly drawn",
+      "reward_usd_est": 30,
+      "source": "CoinCola official contest page, checked 2026-12-06: campaign period Dec 1, 2026 to Jan 15, 2027, prize table, hashtags, registration form required. No closing time or timezone is published, so submit well before Jan 15 WAT",
+      "summary": "CoinCola is paying a $500 USDT pool for short creator stories about using the platform: a 15 to 60 second video for the $30 USDT Video Story Legends tier, judged on creativity, storytelling and engagement, or a screenshot post with an honest review for the $10 USDT Instant Flex tier. Posts can run on TikTok, Instagram Reels, X or Facebook with both campaign hashtags, and registration through the official Google Form with a CoinCola UID is required. Honest fit: the video format suits this creator and the long window to Jan 15 removes time pressure, but the prizes are small, engagement is part of judging which favours bigger accounts, and entry needs a genuine CoinCola trade story and UID, so only enter with a real experience to tell. Hide private amounts and details in any screenshot. This is a time-boxed Campaign, not an ambassador program.",
+      "requirements": "Post publicly on TikTok, Instagram Reels, X or Facebook, tag the official CoinCola account, use #CoinCola10 and #MyCoinColaTrade, keep the post public until prizes are awarded, and register through the official Google Form with your CoinCola UID, post link, platform and handle. Video tier: 15 to 60 seconds with CoinCola visible or mentioned. Screenshot tier: a recent successful trade screenshot with private details hidden plus a short review. No entry fee is stated. Campaign ends Jan 15, 2027 with no time published.",
+      "published_at": "2026-12-01",
+      "url": "https://www.coincola.com/landing/10th-anniversary/stories",
+      "manual": true
+    },
+    {
+      "id": "terminal3-build-scale-agent-micro-grant-2026",
+      "title": "Terminal 3 Build+Scale Agent Micro Grant, $1,800 cash pool for the top 2 privacy agent builders, to Dec 24",
+      "type": "Bounty",
+      "project": "Terminal 3 (via DoraHacks)",
+      "deadline": "2026-12-24T15:59:00Z",
+      "effort": "High",
+      "fit_score": 28,
+      "reward_text": "Cash micro-grant pool of US$1,800 shared by the top 2 builders; the per-builder split is not stated on the listing. All T3 credits consumed during the period are covered by Terminal 3, and top teams are referred to Google Cloud to qualify for over $100,000 in GCP credits, which is a referral, not a guaranteed award",
+      "reward_usd_est": null,
+      "source": "DoraHacks official hackathon listing, checked 2026-12-06: submissions Nov 10 to Dec 24, 2026 at 15:59 UTC (16:59 WAT), $1,800 pool for top 2, traction 80% and visibility 20% scoring",
+      "summary": "Terminal 3 is running a Build+Scale micro grant on DoraHacks for AI agents that work with sensitive and private information without exposing it, using the Terminal 3 Developer Platform. The top 2 builders share a US$1,800 cash pool, T3 credits are covered, and builds join a curated Agent Directory. Scoring is 80% traction, measured by credits consumed across unique DIDs and user analytics, and 20% visibility from social content and engagement. Existing builds can enter if they integrate the T3 SDK, and building with AI is allowed, though the listing warns against simply submitting AI generated code without real user adoption and says bounty hunters spamming shell products are not the audience. Honest fit is low: this rewards an adopted product with real users, not a content piece, so it only makes sense attached to a working privacy agent people actually use. This is a builder Bounty, not an ambassador program.",
+      "requirements": "Build or integrate an agent on the Terminal 3 Developer Platform and submit through DoraHacks by Dec 24, 2026 at 15:59 UTC (16:59 WAT), with a code repository link and demo video per the listing requirements. Traction evidence matters most: unique users and analytics, plus social visibility tagging @terminal3io. No entry fee is stated; T3 credits consumed are covered.",
+      "published_at": "2026-11-10",
+      "url": "https://dorahacks.io/hackathon/t3-build-scale-grant/detail",
+      "manual": true
+    },
+    {
       "id": "metamorph-tapnow-winter-activation-2026",
       "title": "MetaMorph x TapNow Winter Activation, £500 cash plus 20,000 credits for a short AI film, closes Dec 30",
       "type": "Campaign",
@@ -137,23 +171,6 @@
       "manual": true
     },
     {
-      "id": "ai-film-award-2027-1-billion-summit",
-      "title": "AI Film Award 2027, $1,000,000 grand prize for a 5 to 7 minute Seedance film, submissions close Dec 5",
-      "type": "Campaign",
-      "project": "1 Billion Followers Summit (with TikTok and Seedance)",
-      "deadline": "2026-12-05",
-      "effort": "High",
-      "fit_score": 38,
-      "reward_text": "$1,000,000 Grand Prize to one winner, paid by bank transfer subject to eligibility and identity verification; the winner is responsible for any applicable taxes. The Top 5 films premiere at the Summit, Jan 8 to 10, 2027",
-      "reward_usd_est": 1000000,
-      "source": "Official AI Film Award page, checked 2026-12-03: submissions are open now and close 5 December 2026 (no closing time or timezone stated), Top 10 and public voting from Dec 15, Top 5 announced Dec 25, winner announced Jan 10, 2027",
-      "summary": "The 1 Billion Followers Summit runs a global AI film contest with a $1,000,000 grand prize for one original 5 to 7 minute film generated at least 70% with Dreamina Seedance. Theme fit is excellent for this creator: Climate, Nature and Our Changing Planet can carry the Barnawa flood early warning story, and Humans and AI or Truth, Fake News and Misinformation sit close to the Privacy x AI writing, with a working video studio workflow already in place. Honest fit: this is a long shot. A finished 5 to 7 minute horizontal film with English subtitles, at least 70% Seedance generated, inside about two days, against a global field for a single winner, and Seedance generation access or credit costs are not stated as free on the official page, so production cost must be checked before committing. Board value is the headline and the theme match, not a likely payout.",
-      "requirements": "One original film of 5 to 7 minutes telling one connected story, horizontal 16:9 at 1080p, MOV or MP4, English subtitles included, at least 70% generated with Seedance as the primary video tool (other AI and post-production tools may support; Seedance access costs are not stated as free, check before committing). Pick one of five themes: Society and Community, Truth and Misinformation, Humans and AI, Climate and Nature, Human Relationships. Open worldwide to creators aged 18 or older. Submit through the form on the official site with a private or unlisted film link and an AI tools disclosure. No entry fee is stated on the official page. Applicants retain ownership and grant the organizer a non-exclusive license for judging, screening and promotion. Submissions close Dec 5, 2026 with no time stated, so submit well before end of day WAT.",
-      "published_at": "2026-09-30",
-      "url": "https://1billionsummit.com/ai-film-award",
-      "manual": true
-    },
-    {
       "id": "gate-square-new-creator-rewards-2026",
       "title": "Gate Square New Creator Rewards, 10 USDT voucher for a first post plus a weekly cash leaderboard to Dec 15",
       "type": "Campaign",
@@ -185,23 +202,6 @@
       "requirements": "Follow @solbitglobal on X, reply directly to the Let's Talk Crypto post with an original answer, and include your SOLBIT UID in the same reply (a SOLBIT account is needed for a UID; no deposit or fee is stated in the rules). One X account and one UID per participant. For the lucky draw, also respond under a featured reply with your UID. Winners are picked on content quality and authentic engagement; duplicate entries, fake accounts and manipulated engagement are disqualified. Entries close Dec 8, 2026 at 18:00 UTC+8, which is 11:00 WAT.",
       "published_at": "2026-12-02",
       "url": "https://medium.com/@solbit888/solbit-lets-talk-crypto-share-your-perspective-d486b432829d",
-      "manual": true
-    },
-    {
-      "id": "superteam-aqevu-x-thread-bounty",
-      "title": "Aqevu X thread bounty, 450 USDC for an original thread introducing Aqevu, closes Dec 5",
-      "type": "Bounty",
-      "project": "Aqevu (via Superteam Earn)",
-      "deadline": "2026-12-05T22:59:00Z",
-      "effort": "Low",
-      "fit_score": 40,
-      "reward_text": "450 USDC total: 1st 200 USDC, 2nd 150 USDC, 3rd 100 USDC. Contest, only placed entries are paid. Winner announcement by Dec 12, 2026",
-      "reward_usd_est": 200,
-      "source": "Superteam Earn listing, live-checked 2026-12-05 about 17:42 WAT: Submissions Open with an active Submit Now button, 416 submissions, 6h 17m remaining at check time (closes Dec 5, 2026 23:59 WAT), rewards 200 / 150 / 100 USDC, winner announcement by Dec 12, 2026",
-      "summary": "Aqevu is paying 450 USDC for an original X thread introducing Aqevu, its 1-minute price-level prediction boards on Solana (BTC, SOL, FARTCOIN, PNUT, MOODENG), where users predict from their own wallet in USDC and Aqevu covers network fees. The angle that fits this page is the product's Ask your AI flow, where an AI suggests a pick and the user confirms, a small live example of agent assistance with a human approval step. Honest fit: a prediction product sits off the Privacy and AI core beat, and the window is short (closes about Dec 5, 23:59 WAT), but the listing says judging is not based on follower counts, which suits a focused 2,500 follower page. The listing warns that real money can be lost on the product and bans profit promises and betting or gambling wording in entries.",
-      "requirements": "Publish an original X thread of at least 3 posts introducing Aqevu, with at least one original visual, in English. Follow @aqevu1 on X and Instagram. One submission per participant. Add a Paid Partnership disclosure if the thread is promotional. No profit promises and no betting or gambling wording. Submit on the Superteam Earn listing before the deadline (about Dec 5, 2026 22:59 UTC, 23:59 WAT, from the listing countdown at check time; confirm the countdown on the listing before posting). No fee, deposit or purchase to enter.",
-      "published_at": "2026-12-01",
-      "url": "https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-aqevu/",
       "manual": true
     },
     {
@@ -559,23 +559,6 @@
       "requirements": "Follow @annaos_ai, @notinvariant and @causisresearch on X. Publish an original X thread of at least 3 posts introducing Anna, in English, with at least one original visual, tagging @annaos_ai where relevant. Submit the thread URL through Superteam Earn with your X username, a short description of your approach and any visuals. Disclose the paid partnership on X. One submission per participant. No fee, deposit or purchase to enter.",
       "published_at": "2026-11-09",
       "url": "https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1",
-      "manual": true
-    },
-    {
-      "id": "monica-creator-challenge-season-1",
-      "title": "Monica Creator Challenge Season 1, 15,000,000 naira for storytelling about money in Nigeria",
-      "type": "Campaign",
-      "project": "Monica",
-      "deadline": "2026-12-05T23:59:00+01:00",
-      "effort": "Medium",
-      "fit_score": 80,
-      "reward_text": "1st 2,000,000 naira, 2nd 1,500,000 naira, 3rd 1,000,000 naira, 4th 750,000 naira, 5th 500,000 naira, 6th to 10th 350,000 naira each; 5 special category awards 500,000 naira each; 10 finalists 250,000 naira each; plus 1,000 naira per qualified referral, up to 50. 15,000,000 naira total, paid in naira to winners Monica accounts. Contest, only placed entries are paid",
-      "reward_usd_est": null,
-      "source": "Monica official creator challenge page, checked 2026-11-27, submissions open, closes Dec 5 11:59 PM WAT",
-      "summary": "Monica, a Nigerian crypto-to-naira app, is paying 15,000,000 naira for Season 1 of its Creator Challenge, themed The Art of the Unexpected: original work in any format, video, film, photography, writing, design, animation, music or comedy, that says something true about money moving in Nigeria today and references the Monica experience, crypto becoming naira in a bank account within 60 seconds at 0 percent conversion fee. Judging is on idea and craft, not follower count, and 25 creators are paid plus 10 finalists. Honest fit: this is the strongest market fit on the board, a Nigeria story, your formats, judged on craft, but you must download the app and try the crypto-to-naira conversion yourself before creating, so budget the network fee on a small test amount, and prizes land in naira, not USDC.",
-      "requirements": "18 or older. Make one original piece of work in any format that references the Monica crypto-to-naira experience naturally. Publish it on your own channel, include #Monica50MChallenge and tag Monica accounts where possible. Download the Monica app and try the crypto-to-naira feature yourself first. Submit the published link through the Monica creator dashboard by Dec 5, 2026, 11:59 pm WAT. Up to 2 entries per creator. No submission fee; converting crypto to try the feature costs the blockchain network fee.",
-      "published_at": "2026-11-16",
-      "url": "https://monica.cash/creator-challenge/seasons/the-art-of-the-unexpected",
       "manual": true
     },
     {
