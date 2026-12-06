@@ -1,8 +1,5 @@
 {
-  "updated_at": "2026-12-06 05:38 WAT",
-  "auto_count": 46,
-  "total": 121,
-  "last_update": "2026-12-06T05:38:00+01:00",
-  "note": "Sweep 2026-12-06 morning (about 05:38 WAT). Merged onto fresh remote state re-read at build time (120 signals, 47 money entries). Expired 4 signals dated Nov 28, 2026, more than 7 days old. No pinned entries exist. Added 5 signals, each verified on its original source with the original date confirmed: Anthropic and OpenAI joint statement confirming unreleased models found cryptography weaknesses and pulling their own post-quantum migration to H1 2027 (Anthropic, Dec 5, Project Watch Privacy), Horizen ZenIP vote on a post-quantum shielded pool on Base plus Vela private computing (Horizen X post Dec 3, read via Tree News mirror because X blocked automated access, Project Watch Privacy), nine Bitcoin developers make post-quantum signatures top priority with proposals by end of January 2027 (Delving Bitcoin, Dec 3, Privacy), Ethereum targets Dec 8 for pq-devnet-2 with 65,536 validators (Cointelegraph, Dec 4, Project Watch Privacy), OpenAI rolls Dots agents to ChatGPT Plus with US Wallet purchases (TechCrunch, Dec 2, Agentic Wallet). New watched projects added to rules: Horizen and Bitcoin (Privacy), OpenAI (Agentic Wallet). Money: added 2 opportunities, CoinCola 10th Anniversary Story Contest, $30 USDT top tier, to Jan 15 (Campaign, fit 45) and Terminal 3 Build+Scale Agent Micro Grant, $1,800 pool for top 2, to Dec 24 (Bounty, fit 28). Retired 3 closed entries: AI Film Award (closed Dec 5), Aqevu Superteam bounty (closed Dec 5 23:59 WAT) and Monica Creator Challenge (closed Dec 5). Status check: TokenPocket and CapsGame Superteam listings re-opened Dec 6 with briefs live and Dec 7 deadlines ahead; other dated entries carry future deadlines, Funs.AI and GMADAO close today Dec 6. Rejected or held: Midnight final NIGHT thaw (no official Midnight announcement found since Nov 14 confirming the closing date, held rather than listing a guessed date), Trust Wallet Agent Kit (original launch March 2026, stale), Binance Alpha mystery box Dec 3 to 4 (claim window passed), ONYX Stones (paid share sale, self-promo sources).",
-  "signals": 121
+  "updated_at": "2026-12-06 04:47 UTC",
+  "auto_count": 53,
+  "total": 120
 }
