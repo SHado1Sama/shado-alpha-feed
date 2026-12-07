@@ -156,7 +156,9 @@
     "Horizen",
     "Bitcoin",
     "OpenAI",
-    "OKX"
+    "OKX",
+    "Privacy Pools",
+    "Salesforce"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -382,6 +384,8 @@
     "Horizen": "Privacy",
     "Bitcoin": "Privacy",
     "OpenAI": "Agentic Wallet",
-    "OKX": "Privacy"
+    "OKX": "Privacy",
+    "Privacy Pools": "Privacy",
+    "Salesforce": "AI"
   }
 }
