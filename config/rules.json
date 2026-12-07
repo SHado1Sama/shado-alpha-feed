@@ -158,7 +158,10 @@
     "OpenAI",
     "OKX",
     "Privacy Pools",
-    "Salesforce"
+    "Salesforce",
+    "Saviynt",
+    "Tornado Cash",
+    "Gensyn"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -386,6 +389,8 @@
     "OpenAI": "Agentic Wallet",
     "OKX": "Privacy",
     "Privacy Pools": "Privacy",
-    "Salesforce": "AI"
+    "Salesforce": "AI",
+    "Saviynt": "AI",
+    "Tornado Cash": "Privacy"
   }
 }
