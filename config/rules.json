@@ -162,7 +162,11 @@
     "Saviynt",
     "Tornado Cash",
     "Gensyn",
-    "Opal Security"
+    "Opal Security",
+    "Lithic",
+    "GoCardless",
+    "helloBill",
+    "Yuga Labs"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -393,6 +397,10 @@
     "Salesforce": "AI",
     "Saviynt": "AI",
     "Tornado Cash": "Privacy",
-    "Opal Security": "AI"
+    "Opal Security": "AI",
+    "Lithic": "Agentic Wallet",
+    "GoCardless": "Agentic Wallet",
+    "helloBill": "Agentic Wallet",
+    "Yuga Labs": "NFTs"
   }
 }

@@ -256,23 +256,6 @@
       "manual": true
     },
     {
-      "id": "solbit-lets-talk-crypto-campaign-2026",
-      "title": "SOLBIT Let's Talk Crypto campaign, 200 USDT pool for one X reply on what people should understand about crypto, closes today Dec 8, 11:00 WAT",
-      "type": "Campaign",
-      "project": "SOLBIT",
-      "deadline": "2026-12-08T10:00:00Z",
-      "effort": "Low",
-      "fit_score": 50,
-      "reward_text": "200 USDT total: Top 10 Voices 100 USDT (10 winners x 10 USDT) plus Community Lucky Rewards 100 USDT (100 winners x 1 USDT). Contest, only selected entries are paid",
-      "reward_usd_est": 10,
-      "source": "SOLBIT official Medium rules, rechecked 2026-12-08: entries close Dec 8, 2026 at 18:00 UTC+8 (11:00 WAT today); 200 USDT pool split 100 USDT across 10 selected replies and 100 USDT across 100 lucky draw winners; one X account and one SOLBIT UID per participant. Still open at the Dec 8 morning check; retire on the next run.",
-      "summary": "SOLBIT is paying a 200 USDT pool for original answers to one question, what is one thing you wish more people understood about crypto, posted as a reply on X. Honest fit: the effort is one strong reply and a privacy answer fits this page directly, for example the difference between holding your own keys and keeping privacy at the exchange doorway, judged on content quality rather than follower count. Against that, the top prize is 10 USDT, it is exchange promotion, and entry requires a SOLBIT account UID in the reply. Keep effort to one good post. This is a time-boxed Campaign, not an ambassador program.",
-      "requirements": "Follow @solbitglobal on X, reply directly to the Let's Talk Crypto post with an original answer, and include your SOLBIT UID in the same reply (a SOLBIT account is needed for a UID; no deposit or fee is stated in the rules). One X account and one UID per participant. For the lucky draw, also respond under a featured reply with your UID. Winners are picked on content quality and authentic engagement; duplicate entries, fake accounts and manipulated engagement are disqualified. Entries close Dec 8, 2026 at 18:00 UTC+8, which is 11:00 WAT.",
-      "published_at": "2026-12-02",
-      "url": "https://medium.com/@solbit888/solbit-lets-talk-crypto-share-your-perspective-d486b432829d",
-      "manual": true
-    },
-    {
       "deadline": "2027-01-12T15:59:00Z",
       "effort": "High",
       "fit_score": 50,

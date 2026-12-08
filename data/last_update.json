@@ -1,5 +1,8 @@
 {
-  "updated_at": "2026-12-08 05:23 UTC",
-  "auto_count": 57,
-  "total": 120
+  "updated_at": "2026-12-08 17:38 WAT",
+  "last_update": "2026-12-08T17:38:07+01:00",
+  "signals": 126,
+  "total": 126,
+  "auto_count": 48,
+  "note": "Sweep 2026-12-08 evening (17:38 WAT run). Built on remote state re-read before building (120 signals, 45 money entries, auto updater committed 05:23 UTC). Expired 0 signals: the oldest board entries are dated Dec 1, 2026, exactly 7 days old, and they cross to 8 days on the Dec 9 run. No pinned entries exist. Added 6 signals, each verified on its original source with the original date confirmed: Zcash coinholder poll results, over 99 percent backing for all three post-quantum measures on 1.63 million ZEC (Dec 8, Project Watch Privacy), Ethereum pq-devnet-2 live with 65,536 leanXMSS validators finalising epoch 18 after a rough first 160 slots (Dec 8, Project Watch Privacy), Lithic Strata single-use Visa credentials for AI agents (Dec 8, Project Watch Agentic Wallet, new watched project Lithic), GoCardless and helloBill agentic UK bill payments with bank approval (Dec 8, Project Watch Agentic Wallet, new watched projects GoCardless and helloBill), ApeChain Tuesday restart plan after the $9.9M exploit with OpenAI code scanning (Dec 8, NFTs, new watched project Yuga Labs), Binance Alpha Saturn STRN listing on Dec 9 with Alpha Points claim (Dec 8, Listings and Markets). Money: added 0 opportunities. Rejected: Aqevu Superteam Earn X thread bounty (live listing check Dec 8 shows In Review with 446 submissions and the countdown at zero, submissions closed), DAG Army Ambassador Program (referral points and GasCoin only, no stated cash reward), PIVX Ambassador Program (referrals only, no pay stated). Retired 1 closed entry: SOLBIT Let's Talk Crypto Campaign (entries closed Dec 8, 2026 at 11:00 WAT, deadline passed). Mantle Voices closes Dec 8 at 23:59 and was still in its final hours at this run, retire on the Dec 9 run; BiFu (Dec 9) and the Binance Agent ID promo (Dec 9, 09:00 WAT) remain open. Gaps: Binance had not published the Saturn points threshold, airdrop amount or trading start time as of this sweep; the ApeChain restart was planned, not confirmed complete, at build time."
 }
