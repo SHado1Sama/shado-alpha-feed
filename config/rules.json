@@ -161,7 +161,8 @@
     "Salesforce",
     "Saviynt",
     "Tornado Cash",
-    "Gensyn"
+    "Gensyn",
+    "Opal Security"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -391,6 +392,7 @@
     "Privacy Pools": "Privacy",
     "Salesforce": "AI",
     "Saviynt": "AI",
-    "Tornado Cash": "Privacy"
+    "Tornado Cash": "Privacy",
+    "Opal Security": "AI"
   }
 }
