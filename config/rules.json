@@ -166,7 +166,8 @@
     "Lithic",
     "GoCardless",
     "helloBill",
-    "Yuga Labs"
+    "Yuga Labs",
+    "SmartBank"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -401,6 +402,7 @@
     "Lithic": "Agentic Wallet",
     "GoCardless": "Agentic Wallet",
     "helloBill": "Agentic Wallet",
-    "Yuga Labs": "NFTs"
+    "Yuga Labs": "NFTs",
+    "SmartBank": "Agentic Wallet"
   }
 }

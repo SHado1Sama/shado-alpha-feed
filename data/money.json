@@ -1,6 +1,23 @@
 {
   "opportunities": [
     {
+      "id": "ugcmatch-december-creator-contest-2026",
+      "title": "UGC MATCH December creator contest, $100 cash for the best video promoting the platform, closes Dec 31",
+      "project": "UGC MATCH",
+      "type": "Campaign",
+      "url": "https://www.ugcmatch.io/contest",
+      "reward_text": "$100 cash for the single winning video. The winner is picked by total score: votes on the contest page plus likes and comments on the UGC MATCH Instagram and TikTok posts of the entry. No runner-up prizes are stated",
+      "reward_usd_est": 100,
+      "deadline": "2026-12-31",
+      "effort": "Low",
+      "fit_score": 38,
+      "manual": true,
+      "published_at": "2026-12-09",
+      "requirements": "Film one video promoting UGC MATCH, any language, any length, phone filmed, no brief. Send it through the contest page with your email, or paste a WeTransfer or Drive link for a larger file; no account is needed. UGC MATCH reviews within a day, publishes approved entries on its page, Instagram and TikTok with your name, and the highest combined score at the end of December wins. No entry fee. Entering grants UGC MATCH the right to use your video in its advertising for 6 months, and the winning video stays theirs permanently, so only enter work you are content to license on those terms. The page gives no closing time or timezone, so submit well before Dec 31 WAT",
+      "summary": "UGC MATCH, a marketplace matching creators with brands, is running a December contest: one video promoting the platform, judged by audience votes and social engagement, wins $100 cash. Honest fit is low and the rights terms are the reason to pause: the prize is a single $100 award decided by votes, which favours creators who can mobilise a bigger audience, and entering grants the platform 6 months of advertising use of your video with the winning video kept permanently. The counterweight is effort: one short phone video, no account, no fee, and a long window to Dec 31, so it works as a quick portfolio piece about creator payment problems, a topic this page can speak to from experience, rather than as expected income. This is a time-boxed Campaign, not an ambassador program.",
+      "source": "UGC MATCH official contest page, checked 2026-12-09: December 2026 creator contest open, $100 cash for the winner, closes Dec 31 with no time or timezone stated, free entry with no account needed, winner by votes plus Instagram and TikTok likes and comments, 6 month advertising rights on entry and permanent rights on the winning video"
+    },
+    {
       "id": "ledger-holiday-bundle-contest-2026",
       "title": "Ledger Holiday Bundle Contest, two random winners get two Nano Gen5 devices plus $160 in BTC vouchers, closes Dec 10, 16:00 WAT",
       "project": "Ledger",
@@ -457,23 +474,6 @@
       "requirements": "Make an original AI-generated video of at least 20 seconds centred on a BiFu Wealth product. Post it publicly on X, Douyin or Xiaohongshu with the required hashtags. Complete the official registration form with the video links and contact details, and comment under the official announcement post. No fee to enter. Referrals earn $5 USDT each.",
       "published_at": "2026-11-25",
       "url": "https://www.bifu.co/blog/how-to-claim-your-bifu-ai-video-contest-prize-grand-prize-18888",
-      "manual": true
-    },
-    {
-      "id": "mantle-voices-creator-campaign",
-      "title": "Mantle Voices creator campaign, share of $4,000 in MNT for quoting a Mantle post with your own take, final day Dec 8",
-      "type": "Campaign",
-      "project": "Mantle (Mantle Squad)",
-      "deadline": "2026-12-08",
-      "effort": "Low",
-      "fit_score": 55,
-      "reward_text": "1st $800, 2nd to 5th $300 each, Most Views 2 x $300, Most Active 2 x $200, Random Draw 10 x $100. $4,000 in MNT shared by 19 winners. Contest, only placed entries are paid",
-      "reward_usd_est": 800,
-      "source": "Mantle Voices official Google Form, rechecked live 2026-12-08: form accepting submissions, campaign dates Nov 9 to Dec 8, 2026, prize pool $4,000 in MNT for 19 winners, no closing time stated on the form. Final day; retire on the next run.",
-      "summary": "Mantle is paying $4,000 in MNT across 19 winners in its Mantle Voices campaign: pick any 2026 post from @Mantle_Official, quote it on X with your own original take, and submit the link through the official form. Threads, articles, explainers, videos and infographics all qualify, posts must go live between Nov 9 and Dec 8, 2026, and each creator can win only one prize. Judging weights clarity 40 percent, depth 30 percent, accuracy 20 percent and creativity 10 percent. Honest fit: the quote-post with original analysis is exactly your format and 10 of the 19 prizes are a random draw, so a smaller page has a real shot, but Mantle is an L2, not your Privacy x AI core, and prizes are paid in MNT at the price on distribution, not in cash.",
-      "requirements": "Pick any 2026 post from @Mantle_Official, quote it on X with your own original take, and submit the post link through the official Mantle Voices form. Public X account. No fee to enter. One prize per creator, multiple entries allowed.",
-      "published_at": "2026-11-09",
-      "url": "https://forms.gle/1stWcJzaRpfdVN778",
       "manual": true
     },
     {
