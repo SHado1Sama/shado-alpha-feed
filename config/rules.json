@@ -168,7 +168,8 @@
     "helloBill",
     "Yuga Labs",
     "SmartBank",
-    "Prime Intellect"
+    "Prime Intellect",
+    "Google"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -404,6 +405,7 @@
     "GoCardless": "Agentic Wallet",
     "helloBill": "Agentic Wallet",
     "Yuga Labs": "NFTs",
-    "SmartBank": "Agentic Wallet"
+    "SmartBank": "Agentic Wallet",
+    "Google": "AI"
   }
 }
