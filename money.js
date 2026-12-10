@@ -92,7 +92,7 @@ function render() {
       '<div class="card-meta">' +
       (est ? "<span>Top value " + est + "</span>" : "<span>Value varies</span>") +
       (o.effort ? "<span>Effort: " + esc(o.effort) + "</span>" : "") +
-      (o.deadline ? "<span>⏰ " + esc(o.deadline) + "</span>" : "<span>Rolling / no fixed deadline</span>") +
+      (o.deadline ? "<span>Deadline: " + esc(o.deadline) + "</span>" : "<span>Rolling / no fixed deadline</span>") +
       "</div>" +
       '<div class="card-meta"><a class="src-link" href="' + esc(o.url) + '" target="_blank" rel="noopener">Source: ' + esc(o.source) + " ↗</a></div>" +
       '<div class="card-actions">' +

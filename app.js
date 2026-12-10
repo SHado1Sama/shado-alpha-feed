@@ -22,13 +22,13 @@ function statusOf(id){ const s = loadStore(); return s[id] || null; }
 
 function cardHTML(sig, inSaved){
   const st = statusOf(sig.id);
-  const badge = st && st !== "saved" ? '<span class="status-badge ' + esc(st) + '">' + (st === "drafted" ? "✍️ Drafted" : "✅ Posted") + "</span>" : "";
+  const badge = st && st !== "saved" ? '<span class="status-badge ' + esc(st) + '">' + (st === "drafted" ? "Drafted" : "Posted") + "</span>" : "";
   const statusBtns = st ? '<div class="status-btns">' +
     ["saved","drafted","posted"].map(s => '<button type="button" aria-pressed="' + (st === s ? "true" : "false") + '" data-status="' + s + '" data-id="' + esc(sig.id) + '" class="status-btn' + (st === s ? " on" : "") + '">' + s[0].toUpperCase() + s.slice(1) + "</button>").join("") + "</div>" : "";
   return '<article class="sig">' +
     '<div class="sig-meta"><a class="src-link" href="' + esc(sig.url) + '" target="_blank" rel="noopener">' + esc(sig.source || "Source") + " ↗</a>" +
       (sig.published_at ? "<span>· " + esc(timeLabel(sig.published_at)) + "</span>" : "") +
-      '<span class="score">⚡ ' + esc(sig.score != null ? sig.score : "") + "</span></div>" +
+      '<span class="score">Score ' + esc(sig.score != null ? sig.score : "") + "</span></div>" +
     '<h3><a href="' + esc(sig.url) + '" target="_blank" rel="noopener">' + esc(sig.title) + "</a></h3>" +
     "<p>" + esc(sig.summary) + "</p>" +
     (sig.angle ? '<div class="angle"><strong>Post angle:</strong> ' + esc(sig.angle) + "</div>" : "") +
@@ -175,9 +175,9 @@ function init(){
   const watch = $("watch-chips");
   if(watch){
     const groups = [
-      ["🔒 Privacy", ["Zama", "Arcium", "Miden", "Aztec", "Midnight", "Nillion", "Aleo", "Fhenix", "Inco", "Secret Network", "Oasis", "Railgun", "Penumbra", "Namada", "Zcash", "Mina", "Light Protocol"]],
-      ["🤖 AI", ["Sentient", "Gensyn", "Prime Intellect", "ElizaOS", "Bittensor", "Virtuals", "Venice AI", "NEAR AI", "Fetch.ai", "Ritual", "Sahara AI"]],
-      ["👛 Agentic Wallet", ["Binance Agentic Wallet", "Agent ID", "Coinbase AgentKit", "Solana Agent Kit", "Crossmint", "Skyfire", "Wayfinder", "Giza"]]
+      ["Privacy", ["Zama", "Arcium", "Miden", "Aztec", "Midnight", "Nillion", "Aleo", "Fhenix", "Inco", "Secret Network", "Oasis", "Railgun", "Penumbra", "Namada", "Zcash", "Mina", "Light Protocol"]],
+      ["AI", ["Sentient", "Gensyn", "Prime Intellect", "ElizaOS", "Bittensor", "Virtuals", "Venice AI", "NEAR AI", "Fetch.ai", "Ritual", "Sahara AI"]],
+      ["Agentic Wallet", ["Binance Agentic Wallet", "Agent ID", "Coinbase AgentKit", "Solana Agent Kit", "Crossmint", "Skyfire", "Wayfinder", "Giza"]]
     ];
     watch.innerHTML = groups.map(g =>
       '<div class="watch-group"><span class="watch-label">' + esc(g[0]) + '</span><span class="chips">' +

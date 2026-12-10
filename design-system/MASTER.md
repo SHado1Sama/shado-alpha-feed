@@ -54,3 +54,14 @@ Transitions run 180ms ease-out on transform, opacity, background, border-color a
 | Polish values (wrap, tabular-nums, press scale, 150 to 250ms ease-out, concentric radii, layered shadows) | Partial | Pass |
 | SEO (title, meta, OG, Twitter, canonical, robots, sitemap, JSON-LD) | Partial (title and meta only) | Pass |
 | Data shapes and handlers preserved | n/a | Pass (verified by render check) |
+
+## Sloplint audit (Hallmark, 2026-12-10)
+
+Command: `node ~/workspace/custom-skills/hallmark/scripts/sloplint.mjs index.html --tier floor`. Before fixes: 33 FAIL, 0 WARN. After fixes: clean, 0 FAIL, 0 REFLEX, 0 WARN on index.html, and clean on money.html, saved.html and sources.html as well.
+
+Fixed: Hallmark stamp added as CSS line 1 (rule 20); overflow-x: clip on html and body (rule 34); focus rings moved from border to 3px outline (rule 39a); all colour literals lifted into :root tokens, including shadows, badges, hovers and the backdrop (rule 48); tag and pill labels changed from tracked capitals to sentence case, untracked (rule 67); emoji icons replaced, brand mark is now an inline SVG umbrella mark in purple and cream, nav and section headings use words alone (rule 30a); footer middle-dot string split into two lines with one dot at most (rule 63). JS-generated emoji (score bolt, track pin, deadline clock, drafted and posted badges, watch group icons) were also replaced with words.
+
+Deliberate keeps, with reasons:
+- The ↗ glyph on source and Original links stays. It marks an external destination, a standard affordance readers rely on to know a tap leaves the board. It is a typographic arrow, not an emoji icon.
+- Single middle dots inside card meta lines (source, then time) stay. One dot per meta line sits inside the rule's own allowance and keeps the row scannable.
+- Emoji inside signal and opportunity data (titles and summaries written by sources and sweeps) are data content, not interface icons. This polish task does not edit data.
