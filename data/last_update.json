@@ -1,5 +1,7 @@
 {
   "updated_at": "2026-12-10 09:31 UTC",
   "auto_count": 53,
-  "total": 120
+  "total": 121,
+  "signals": 121,
+  "note": " Correction Dec 10 13:00 WAT: Miden post-quantum roadmap added after primary verification. The morning sweep had held it as no primary source; the @0xMiden post dated Dec 9 3:41 PM WAT and Miden PQAI roadmap article verify hash-based proofs since launch, guarded Bread accounts switching to Falcon-512, Q1 2027 inventory target, validators still on ECDSA, private-note encryption later, bridges aligned to Ethereum mid-2028 target."
 }
