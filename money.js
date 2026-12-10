@@ -37,6 +37,8 @@ function renderChips() {
   TYPES.forEach(function (t) {
     if (t !== "All" && !OPPS.some(function (o) { return o.type === t; })) return;
     var b = document.createElement("button");
+    b.type = "button";
+    b.setAttribute("aria-pressed", activeType === t ? "true" : "false");
     b.className = "chip" + (activeType === t ? " active" : "");
     b.textContent = chipLabel(t);
     b.addEventListener("click", function () { activeType = t; render(); });
@@ -61,14 +63,14 @@ function filtered() {
 function statusButtons(o) {
   var cur = tracked[o.id] ? tracked[o.id].status : null;
   if (!cur) {
-    return '<button data-act="track" data-id="' + esc(o.id) + '">📌 Track this</button>';
+    return '<button type="button" data-act="track" data-id="' + esc(o.id) + '" aria-label="Track: ' + esc(o.title) + '">📌 Track this</button>';
   }
   var html = '<span class="status-badge">' + esc(cur) + "</span>";
   html += '<span class="status-btns">';
   STATUSES.forEach(function (s) {
-    html += '<button data-act="status" data-id="' + esc(o.id) + '" data-status="' + esc(s) + '"' + (s === cur ? ' class="on"' : "") + ">" + esc(s) + "</button>";
+    html += '<button type="button" aria-pressed="' + (s === cur ? "true" : "false") + '" data-act="status" data-id="' + esc(o.id) + '" data-status="' + esc(s) + '"' + (s === cur ? ' class="on"' : "") + ">" + esc(s) + "</button>";
   });
-  html += '<button data-act="untrack" data-id="' + esc(o.id) + '">Remove</button></span>';
+  html += '<button type="button" data-act="untrack" data-id="' + esc(o.id) + '" aria-label="Remove from pipeline: ' + esc(o.title) + '">Remove</button></span>';
   return html;
 }
 
@@ -126,9 +128,9 @@ function renderPipeline() {
       html += '<div class="pipe-row"><span>' + esc(o.title) + (est ? ' <span class="score">' + est + " est.</span>" : "") +
         '</span><span class="status-btns">' +
         STATUSES.map(function (st) {
-          return '<button data-act="status" data-id="' + esc(o.id) + '" data-status="' + esc(st) + '"' + (st === s ? ' class="on"' : "") + ">" + esc(st) + "</button>";
+          return '<button type="button" aria-pressed="' + (st === s ? "true" : "false") + '" data-act="status" data-id="' + esc(o.id) + '" data-status="' + esc(st) + '"' + (st === s ? ' class="on"' : "") + ">" + esc(st) + "</button>";
         }).join("") +
-        '<button data-act="untrack" data-id="' + esc(o.id) + '">Remove</button></span></div>';
+        '<button type="button" data-act="untrack" data-id="' + esc(o.id) + '" aria-label="Remove from pipeline: ' + esc(o.title) + '">Remove</button></span></div>';
     });
   });
   wrap.innerHTML = html;

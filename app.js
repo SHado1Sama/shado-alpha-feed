@@ -24,7 +24,7 @@ function cardHTML(sig, inSaved){
   const st = statusOf(sig.id);
   const badge = st && st !== "saved" ? '<span class="status-badge ' + esc(st) + '">' + (st === "drafted" ? "✍️ Drafted" : "✅ Posted") + "</span>" : "";
   const statusBtns = st ? '<div class="status-btns">' +
-    ["saved","drafted","posted"].map(s => '<button data-status="' + s + '" data-id="' + esc(sig.id) + '" class="status-btn' + (st === s ? " on" : "") + '">' + s[0].toUpperCase() + s.slice(1) + "</button>").join("") + "</div>" : "";
+    ["saved","drafted","posted"].map(s => '<button type="button" aria-pressed="' + (st === s ? "true" : "false") + '" data-status="' + s + '" data-id="' + esc(sig.id) + '" class="status-btn' + (st === s ? " on" : "") + '">' + s[0].toUpperCase() + s.slice(1) + "</button>").join("") + "</div>" : "";
   return '<article class="sig">' +
     '<div class="sig-meta"><a class="src-link" href="' + esc(sig.url) + '" target="_blank" rel="noopener">' + esc(sig.source || "Source") + " ↗</a>" +
       (sig.published_at ? "<span>· " + esc(timeLabel(sig.published_at)) + "</span>" : "") +
@@ -35,8 +35,8 @@ function cardHTML(sig, inSaved){
     '<div class="sig-foot"><span class="tag ' + esc((sig.category || "").split(" ")[0]) + '">' + esc(sig.category || "Web3") + " · " + esc(sig.type || "Update") + "</span>" +
       (sig.project ? '<span class="sig-meta">' + esc(sig.project) + "</span>" : "") + badge +
       '<span class="card-actions">' +
-      '<button class="draft-btn primary" data-id="' + esc(sig.id) + '">Draft with Muse</button>' +
-      '<button class="save-btn" data-id="' + esc(sig.id) + '">' + (st ? "Saved ✓" : "Save") + "</button>" +
+      '<button type="button" class="draft-btn primary" data-id="' + esc(sig.id) + '" aria-label="Draft with Muse: ' + esc(sig.title) + '">Draft with Muse</button>' +
+      '<button type="button" class="save-btn" aria-pressed="' + (st ? "true" : "false") + '" data-id="' + esc(sig.id) + '" aria-label="' + (st ? "Saved: " : "Save: ") + esc(sig.title) + '">' + (st ? "Saved ✓" : "Save") + "</button>" +
       '<a class="button-link" href="' + esc(sig.url) + '" target="_blank" rel="noopener">Original ↗</a>' +
       "</span></div>" + statusBtns + "</article>";
 }
@@ -68,7 +68,7 @@ function render(){
   const filtering = activeCategory !== "All" || !!(($("type-filter") && $("type-filter").value)) || !!((($("search") && $("search").value) || "").trim()) || !!(($("saved-only") && $("saved-only").checked));
   const cfBtn = $("clear-filters"); if(cfBtn) cfBtn.hidden = !filtering;
   const topSection = $("top-signals");
-  if(topSection) topSection.style.display = filtering ? "none" : "";
+  if(topSection) topSection.hidden = filtering;
   if(topEl){
     const tops = SIGNALS.filter(s => (s.score || 0) >= 88).slice(0, 6);
     topEl.innerHTML = tops.map(s => cardHTML(s, false)).join("") || '<p class="empty">No top signals right now.</p>';
@@ -135,7 +135,7 @@ function wireCards(){
     btn.onclick = () => {
       const sig = SIGNALS.find(s => s.id === btn.getAttribute("data-id"));
       const modal = $("draft-modal"), ta = $("draft-text");
-      if(sig && modal && ta){ ta.value = draftBrief(sig); modal.hidden = false; }
+      if(sig && modal && ta){ ta.value = draftBrief(sig); modal.hidden = false; modal._opener = btn; const c = $("draft-close"); if(c) c.focus(); }
     };
   });
 }
@@ -156,9 +156,9 @@ function loadSignals(){
 function init(){
   const chips = $("category-chips");
   if(chips){
-    chips.innerHTML = CATEGORIES.map(c => '<button class="chip' + (c === "All" ? " active" : "") + '" data-cat="' + esc(c) + '">' + esc(c) + "</button>").join("");
+    chips.innerHTML = CATEGORIES.map(c => '<button type="button" aria-pressed="' + (c === "All" ? "true" : "false") + '" class="chip' + (c === "All" ? " active" : "") + '" data-cat="' + esc(c) + '">' + esc(c) + "</button>").join("");
     chips.querySelectorAll(".chip").forEach(ch => {
-      ch.onclick = () => { activeCategory = ch.getAttribute("data-cat"); chips.querySelectorAll(".chip").forEach(x => x.classList.toggle("active", x === ch)); render(); };
+      ch.onclick = () => { activeCategory = ch.getAttribute("data-cat"); chips.querySelectorAll(".chip").forEach(x => { x.classList.toggle("active", x === ch); x.setAttribute("aria-pressed", x === ch ? "true" : "false"); }); render(); };
     });
   }
   ["search", "type-filter", "saved-only"].forEach(id => { const el = $(id); if(el){ el.addEventListener("input", render); el.addEventListener("change", render); } });
@@ -168,7 +168,7 @@ function init(){
     const s = $("search"); if(s) s.value = "";
     const tf = $("type-filter"); if(tf) tf.value = "";
     const so = $("saved-only"); if(so) so.checked = false;
-    const ch = $("category-chips"); if(ch) ch.querySelectorAll(".chip").forEach(x => x.classList.toggle("active", x.getAttribute("data-cat") === "All"));
+    const ch = $("category-chips"); if(ch) ch.querySelectorAll(".chip").forEach(x => { const on = x.getAttribute("data-cat") === "All"; x.classList.toggle("active", on); x.setAttribute("aria-pressed", on ? "true" : "false"); });
     render();
   };
   const sm = $("show-more"); if(sm) sm.addEventListener("click", () => { boardVisible += 18; render(); });
@@ -181,7 +181,7 @@ function init(){
     ];
     watch.innerHTML = groups.map(g =>
       '<div class="watch-group"><span class="watch-label">' + esc(g[0]) + '</span><span class="chips">' +
-      g[1].map(p => '<button class="chip" data-proj="' + esc(p) + '">' + esc(p) + "</button>").join("") +
+      g[1].map(p => '<button type="button" class="chip" data-proj="' + esc(p) + '" aria-label="Filter board to ' + esc(p) + '">' + esc(p) + "</button>").join("") +
       "</span></div>"
     ).join("");
     watch.querySelectorAll(".chip").forEach(ch => {
@@ -192,8 +192,9 @@ function init(){
       };
     });
   }
-  const close = $("draft-close"); if(close) close.onclick = () => { const m = $("draft-modal"); if(m) m.hidden = true; };
-  const modal = $("draft-modal"); if(modal) modal.addEventListener("click", e => { if(e.target === modal) modal.hidden = true; });
+  const closeModal = () => { const m = $("draft-modal"); if(m){ m.hidden = true; if(m._opener) m._opener.focus(); } };
+  const close = $("draft-close"); if(close) close.onclick = closeModal;
+  const modal = $("draft-modal"); if(modal){ modal.addEventListener("click", e => { if(e.target === modal) closeModal(); }); modal.addEventListener("keydown", e => { if(e.key === "Escape") closeModal(); if(e.key === "Tab"){ const f = modal.querySelectorAll("button, a[href], textarea"); if(!f.length) return; const first = f[0], last = f[f.length - 1]; if(e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); } else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); } } }); }
   const copy = $("draft-copy"); if(copy) copy.onclick = () => { const ta = $("draft-text"); if(ta){ ta.select(); try { navigator.clipboard.writeText(ta.value); } catch(e){ document.execCommand("copy"); } copy.textContent = "Copied ✓"; setTimeout(() => copy.textContent = "Copy brief", 1500); } };
 
   loadSignals();

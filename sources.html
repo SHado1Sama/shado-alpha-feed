@@ -5,9 +5,21 @@
 <meta name="description" content="Where SHado's Garden watches: the sources behind the alpha feed and the money tracker.">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sources, SHado's Garden</title>
-<link rel="stylesheet" href="styles.css?v=20261111-2">
+<link rel="canonical" href="https://shado1sama.github.io/shado-alpha-feed/sources.html">
+<meta name="theme-color" content="#5a3691">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SHado's Garden">
+<meta property="og:title" content="Sources, SHado's Garden">
+<meta property="og:description" content="Where SHado's Garden watches: the sources behind the alpha feed and the money tracker.">
+<meta property="og:url" content="https://shado1sama.github.io/shado-alpha-feed/sources.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Sources, SHado's Garden">
+<meta name="twitter:description" content="Where SHado's Garden watches: the sources behind the alpha feed and the money tracker.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%235a3691%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2736%27 text-anchor=%27middle%27 fill=%27%23f8f1e7%27 font-family=%27sans-serif%27 font-weight=%27bold%27%3ES%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css?v=20261210-1">
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="topbar">
   <div class="brand">
     <div class="brand-mark">☂️</div>
@@ -16,11 +28,11 @@
       <div class="brand-sub">Sources behind the feed for <a href="https://x.com/dak_shado" target="_blank" rel="noopener">@dak_shado</a></div>
     </div>
   </div>
-  <nav class="nav">
+  <nav class="nav" aria-label="Primary">
     <a href="index.html">📡 Alpha Board</a>
     <a href="money.html">💰 Money Tracker</a>
     <a href="saved.html">🔖 Saved</a>
-    <a href="sources.html" class="active">🌐 Sources</a>
+    <a href="sources.html" class="active" aria-current="page">🌐 Sources</a>
   </nav>
 </header>
 
@@ -29,14 +41,14 @@
   <p>Two layers keep the Garden fresh. An automatic layer fetches the sources with public feeds every 3 hours, and a Muse sweep covers the places with no feed, X, Binance Square, NFT marketplaces and project channels, twice a day. Every signal on the board links back to its original source.</p>
 </section>
 
-<main>
-  <section>
-    <h2>🌐 Watched sources</h2>
+<main id="main-content">
+  <section aria-labelledby="watched-title">
+    <h2 id="watched-title">🌐 Watched sources</h2>
     <div id="sources-list" class="sources-list"><div class="skeleton"></div><div class="skeleton"></div></div>
   </section>
 
-  <section>
-    <h2>⚙️ How it stays fresh</h2>
+  <section aria-labelledby="fresh-title">
+    <h2 id="fresh-title">⚙️ How it stays fresh</h2>
     <div class="sources-list">
       <div class="source-card"><h4>Automatic layer <span class="pill">every 3 hours</span></h4><p>CoinGecko trending, CoinMarketCap keyless data, GitHub search for privacy and AI agent projects, and RSS from CoinTelegraph, CoinDesk, Decrypt and The Block. Word-boundary keyword rules score and sort everything, and stale auto items expire after 14 days.</p></div>
       <div class="source-card"><h4>Muse sweep <span class="pill">twice daily</span></h4><p>X and Twitter, Binance announcements, Alpha and Square, CoinMarketCap community, NFT mints and sales, project blogs and governance forums. The sweep also hunts the Money Tracker: Superteam Earn bounties, Zealy creator quests, ambassador intakes and paid campaigns.</p></div>
@@ -50,6 +62,6 @@
   <p class="fine">Signals link to their original sources. Always check the original before posting. Nothing here is financial advice.</p>
 </footer>
 
-<script src="app.js?v=20261116-1"></script>
+<script src="app.js?v=20261210-1"></script>
 </body>
 </html>

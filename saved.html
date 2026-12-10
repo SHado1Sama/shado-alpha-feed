@@ -5,9 +5,21 @@
 <meta name="description" content="Saved signals and content tracker for @dak_shado: Saved, Drafted, Posted.">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Saved &amp; Content Tracker, SHado's Garden</title>
-<link rel="stylesheet" href="styles.css?v=20261111-2">
+<link rel="canonical" href="https://shado1sama.github.io/shado-alpha-feed/saved.html">
+<meta name="theme-color" content="#5a3691">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SHado's Garden">
+<meta property="og:title" content="Saved & Content Tracker, SHado's Garden">
+<meta property="og:description" content="Saved signals and content tracker for @dak_shado: Saved, Drafted, Posted.">
+<meta property="og:url" content="https://shado1sama.github.io/shado-alpha-feed/saved.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Saved & Content Tracker, SHado's Garden">
+<meta name="twitter:description" content="Saved signals and content tracker for @dak_shado: Saved, Drafted, Posted.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%235a3691%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2736%27 text-anchor=%27middle%27 fill=%27%23f8f1e7%27 font-family=%27sans-serif%27 font-weight=%27bold%27%3ES%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css?v=20261210-1">
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="topbar">
   <div class="brand">
     <div class="brand-mark">☂️</div>
@@ -16,10 +28,10 @@
       <div class="brand-sub">Content tracker for <a href="https://x.com/dak_shado" target="_blank" rel="noopener">@dak_shado</a></div>
     </div>
   </div>
-  <nav class="nav">
+  <nav class="nav" aria-label="Primary">
     <a href="index.html">📡 Alpha Board</a>
     <a href="money.html">💰 Money Tracker</a>
-    <a href="saved.html" class="active">🔖 Saved</a>
+    <a href="saved.html" class="active" aria-current="page">🔖 Saved</a>
     <a href="sources.html">🌐 Sources</a>
   </nav>
 </header>
@@ -29,9 +41,9 @@
   <p>Every signal you saved from the board lives here. Move each one along: Saved, Drafted, Posted. It is stored in your browser only, and the board cards show the same status while you browse.</p>
 </section>
 
-<main>
-  <section>
-    <h2>🔖 Saved &amp; Content Tracker</h2>
+<main id="main-content">
+  <section aria-labelledby="saved-title">
+    <h2 id="saved-title">🔖 Saved &amp; Content Tracker</h2>
     <div class="grid" id="saved-grid"><div class="skeleton"></div><div class="skeleton"></div></div>
     <p class="empty" id="saved-empty">Nothing saved yet. Tap the bookmark on any signal on the board to keep it here.</p>
   </section>
@@ -43,11 +55,11 @@
 </footer>
 
 <div class="modal-backdrop" id="draft-modal" hidden>
-  <div class="modal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="draft-title">
     <button class="modal-close" id="draft-close" aria-label="Close">×</button>
-    <h3>Draft with Muse</h3>
+    <h3 id="draft-title">Draft with Muse</h3>
     <p class="section-sub">Copy this brief into your own Muse agent. It will verify the original source first, then draft your post and a thread version in the SHadō style, no hype, no financial advice.</p>
-    <textarea id="draft-text" rows="14" readonly></textarea>
+    <label class="visually-hidden" for="draft-text">Draft brief text</label><textarea id="draft-text" rows="14" readonly></textarea>
     <div class="modal-actions">
       <button id="draft-copy">Copy brief</button>
       <a class="button-link" href="https://muse.ai" target="_blank" rel="noopener">Open Muse</a>
@@ -55,6 +67,6 @@
   </div>
 </div>
 
-<script src="app.js?v=20261116-1"></script>
+<script src="app.js?v=20261210-1"></script>
 </body>
 </html>

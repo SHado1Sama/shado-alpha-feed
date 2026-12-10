@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shado1sama.github.io/shado-alpha-feed/sitemap.xml

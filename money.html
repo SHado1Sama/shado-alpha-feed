@@ -5,9 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Money Tracker, SHado's Garden</title>
 <meta name="description" content="Campaigns, ambassador programs, creator bounties and paid content opportunities for the @dak_shado page, with a pipeline tracker from interested to paid.">
-<link rel="stylesheet" href="styles.css?v=20261111-2">
+<link rel="canonical" href="https://shado1sama.github.io/shado-alpha-feed/money.html">
+<meta name="theme-color" content="#5a3691">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SHado's Garden">
+<meta property="og:title" content="Money Tracker, SHado's Garden">
+<meta property="og:description" content="Campaigns, ambassador programs, creator bounties and paid content opportunities for the @dak_shado page, with a pipeline tracker from interested to paid.">
+<meta property="og:url" content="https://shado1sama.github.io/shado-alpha-feed/money.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Money Tracker, SHado's Garden">
+<meta name="twitter:description" content="Campaigns, ambassador programs, creator bounties and paid content opportunities for the @dak_shado page, with a pipeline tracker from interested to paid.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%235a3691%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2736%27 text-anchor=%27middle%27 fill=%27%23f8f1e7%27 font-family=%27sans-serif%27 font-weight=%27bold%27%3ES%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css?v=20261210-1">
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="topbar">
   <div class="brand">
     <span class="brand-mark">☂️</span>
@@ -16,9 +28,9 @@
       <div class="brand-sub">Money Tracker for <a href="https://x.com/dak_shado" target="_blank" rel="noopener">@dak_shado</a></div>
     </div>
   </div>
-  <nav class="nav">
+  <nav class="nav" aria-label="Primary">
     <a href="index.html">📡 Alpha Board</a>
-    <a href="money.html" class="active">💰 Money Tracker</a>
+    <a href="money.html" class="active" aria-current="page">💰 Money Tracker</a>
     <a href="saved.html">🔖 Saved</a>
     <a href="sources.html">🌐 Sources</a>
   </nav>
@@ -33,29 +45,29 @@
     <div class="stat"><span class="stat-num" id="stat-earned">$0</span><span class="stat-label">Earned (est.)</span></div>
   </div>
   <div class="search-row">
-    <input type="search" id="q" placeholder="Search opportunities, projects, rewards...">
+    <input type="search" id="q" placeholder="Search opportunities, projects, rewards..." aria-label="Search opportunities">
     <label class="saved-toggle"><input type="checkbox" id="tracked-only"> Tracked only</label>
   </div>
-  <div class="chips" id="type-chips"></div>
+  <div class="chips" id="type-chips" role="group" aria-label="Filter by type"></div>
 </section>
 
-<main>
-  <section>
-    <h2>💰 Open Opportunities</h2>
+<main id="main-content">
+  <section aria-labelledby="opps-title">
+    <h2 id="opps-title">💰 Open Opportunities</h2>
     <p class="section-sub">Fit scores are honest for a focused page of about 2,500 followers: niche ambassador programs and content bounties outrank giant programs you are unlikely to land yet. Always confirm the reward and deadline on the official page before doing any work.</p>
     <div class="grid" id="money-grid"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
-    <p class="empty" id="money-empty" hidden>Nothing matches. Clear the search or pick another type.</p>
+    <p class="empty" id="money-empty" role="status" hidden>Nothing matches. Clear the search or pick another type.</p>
   </section>
 
-  <section>
-    <h2>📈 My Pipeline</h2>
+  <section aria-labelledby="pipeline-title">
+    <h2 id="pipeline-title">📈 My Pipeline</h2>
     <p class="section-sub">Stored in your browser only. Move each opportunity along: Interested, Applied, Doing the work, Submitted, Paid. Pipeline and earned totals use the listed estimate, contests pay only if you place, so treat the numbers as targets, not promises.</p>
     <div id="pipeline-list"></div>
     <p class="empty" id="pipeline-empty">Nothing tracked yet. Tap Track on any opportunity to start your pipeline.</p>
   </section>
 
-  <section>
-    <h2>🛡️ Money rules</h2>
+  <section aria-labelledby="rules-title">
+    <h2 id="rules-title">🛡️ Money rules</h2>
     <div class="sources-list">
       <div class="source-card"><h4>Never pay to apply</h4><p>Any program asking for an entry fee, a deposit, or a token purchase before you can earn is rejected from this board on sight.</p></div>
       <div class="source-card"><h4>Verify on the official page</h4><p>Rewards and deadlines here come from the listing or program page at check time. Programs change terms quietly, confirm before you invest hours.</p></div>
@@ -70,6 +82,6 @@
   <p class="fine">Money board is curated by Muse sweeps from Superteam Earn, Zealy, Galxe, Layer3, ambassador program pages and X campaign announcements.</p>
 </footer>
 
-<script src="money.js?v=20261116-1"></script>
+<script src="money.js?v=20261210-1"></script>
 </body>
 </html>

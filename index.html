@@ -5,9 +5,22 @@
 <meta name="description" content="SHado's Garden alpha feed: early Privacy, AI and Web3 signals for @dak_shado, gathered from X, GitHub, CoinMarketCap, Binance and project sources everywhere.">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SHado's Garden, Alpha Feed for @dak_shado</title>
-<link rel="stylesheet" href="styles.css?v=20261111-2">
+<link rel="canonical" href="https://shado1sama.github.io/shado-alpha-feed/">
+<meta name="theme-color" content="#5a3691">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SHado's Garden">
+<meta property="og:title" content="SHado's Garden, Alpha Feed for @dak_shado">
+<meta property="og:description" content="SHado's Garden alpha feed: early Privacy, AI and Web3 signals for @dak_shado, gathered from X, GitHub, CoinMarketCap, Binance and project sources everywhere.">
+<meta property="og:url" content="https://shado1sama.github.io/shado-alpha-feed/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="SHado's Garden, Alpha Feed for @dak_shado">
+<meta name="twitter:description" content="SHado's Garden alpha feed: early Privacy, AI and Web3 signals for @dak_shado, gathered from X, GitHub, CoinMarketCap, Binance and project sources everywhere.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%235a3691%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2736%27 text-anchor=%27middle%27 fill=%27%23f8f1e7%27 font-family=%27sans-serif%27 font-weight=%27bold%27%3ES%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"SHado's Garden Alpha Feed","url":"https://shado1sama.github.io/shado-alpha-feed/","description":"Early Privacy, AI and Web3 signals for @dak_shado, gathered from X, GitHub, CoinMarketCap, Binance and project sources.","author":{"@type":"Person","name":"SHado","url":"https://x.com/dak_shado"}}</script>
+<link rel="stylesheet" href="styles.css?v=20261210-1">
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="topbar">
   <div class="brand">
     <div class="brand-mark">☂️</div>
@@ -16,8 +29,8 @@
       <div class="brand-sub">Alpha feed for <a href="https://x.com/dak_shado" target="_blank" rel="noopener">@dak_shado</a> · Privacy × AI × Web3</div>
     </div>
   </div>
-  <nav class="nav">
-    <a href="index.html" class="active">📡 Alpha Board</a>
+  <nav class="nav" aria-label="Primary">
+    <a href="index.html" class="active" aria-current="page">📡 Alpha Board</a>
     <a href="money.html">💰 Money Tracker</a>
     <a href="saved.html">🔖 Saved</a>
     <a href="sources.html">🌐 Sources</a>
@@ -28,7 +41,7 @@
   <h1>Early signals, before they are everywhere.</h1>
   <p>One board that watches X, GitHub, CoinMarketCap, Binance, news wires and project channels for Privacy, AI, agentic wallet, NFT and launch updates, ranked for content. Every card carries a post angle, so a signal becomes a post in minutes.</p>
   <div class="hero-meta">
-    <span id="stat-count">Loading signals…</span>
+    <span id="stat-count" aria-live="polite">Loading signals…</span>
     <span id="stat-updated"></span>
   </div>
   <div class="toolbar">
@@ -51,27 +64,27 @@
     <label class="saved-toggle"><input type="checkbox" id="saved-only"> Saved only</label>
     <button id="clear-filters" class="clear-btn" type="button" hidden>Clear filters ✕</button>
   </div>
-  <div class="chips" id="category-chips"></div>
+  <div class="chips" id="category-chips" role="group" aria-label="Filter by category"></div>
   </div>
 </section>
 
-<main>
-  <section id="privacy-watch">
-    <h2>🎯 Project Watch, every niche</h2>
+<main id="main-content">
+  <section id="privacy-watch" aria-labelledby="privacy-watch-title">
+    <h2 id="privacy-watch-title">🎯 Project Watch, every niche</h2>
     <p class="section-sub">Not just news. The builders in every Garden niche, Privacy, AI and Agentic Wallet, are tracked directly: releases, dev activity, testnet and mainnet milestones, integrations. Tap a project to filter the board to everything about it.</p>
     <div id="watch-chips"></div>
   </section>
 
-  <section id="top-signals">
-    <h2>🔥 Top Signals</h2>
+  <section id="top-signals" aria-labelledby="top-signals-title">
+    <h2 id="top-signals-title">🔥 Top Signals</h2>
     <div class="grid" id="top-grid"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
   </section>
 
-  <section id="board">
-    <h2>📡 The Board</h2>
+  <section id="board" aria-labelledby="board-title">
+    <h2 id="board-title">📡 The Board</h2>
     <p class="section-sub">Everything fresh, ranked. Eighteen at a time, tap Show more when you are ready for the next batch.</p>
     <div class="grid" id="board-grid"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
-    <p class="empty" id="board-empty" hidden>No signals match that yet. Clear the search or pick another category.</p>
+    <p class="empty" id="board-empty" role="status" hidden>No signals match that yet. Clear the search or pick another category.</p>
     <div class="show-more-wrap"><button id="show-more" hidden>Show more signals</button></div>
   </section>
 </main>
@@ -82,11 +95,11 @@
 </footer>
 
 <div class="modal-backdrop" id="draft-modal" hidden>
-  <div class="modal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="draft-title">
     <button class="modal-close" id="draft-close" aria-label="Close">×</button>
-    <h3>Draft with Muse</h3>
+    <h3 id="draft-title">Draft with Muse</h3>
     <p class="section-sub">Copy this brief into your own Muse agent. It will verify the original source first, then draft your post and a thread version in the SHadō style, no hype, no financial advice.</p>
-    <textarea id="draft-text" rows="14" readonly></textarea>
+    <label class="visually-hidden" for="draft-text">Draft brief text</label><textarea id="draft-text" rows="14" readonly></textarea>
     <div class="modal-actions">
       <button id="draft-copy">Copy brief</button>
       <a class="button-link" href="https://muse.ai" target="_blank" rel="noopener">Open Muse</a>
@@ -94,6 +107,6 @@
   </div>
 </div>
 
-<script src="app.js?v=20261116-1"></script>
+<script src="app.js?v=20261210-1"></script>
 </body>
 </html>
