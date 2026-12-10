@@ -2024,6 +2024,23 @@
       "tags": []
     },
     {
+      "id": "auto-trending-on-coingecko-pudgy-penguins-pengu",
+      "title": "Trending on CoinGecko: Pudgy Penguins (PENGU)",
+      "project": "",
+      "source": "CoinGecko Trending",
+      "source_type": "api",
+      "url": "https://www.coingecko.com/en/coins/pudgy-penguins",
+      "category": "Web3",
+      "type": "News",
+      "summary": "Pudgy Penguins is in CoinGecko's top trending searches in the last 24 hours, rank #136.",
+      "angle": "",
+      "score": 40,
+      "published_at": "2026-12-10",
+      "discovered_at": "2026-12-10",
+      "manual": false,
+      "tags": []
+    },
+    {
       "id": "auto-trending-on-coingecko-bitcoin-btc",
       "title": "Trending on CoinGecko: Bitcoin (BTC)",
       "project": "",
@@ -2041,40 +2058,6 @@
       "tags": []
     },
     {
-      "id": "auto-trending-on-coingecko-saturn-strn",
-      "title": "Trending on CoinGecko: Saturn (STRN)",
-      "project": "",
-      "source": "CoinGecko Trending",
-      "source_type": "api",
-      "url": "https://www.coingecko.com/en/coins/saturn",
-      "category": "Web3",
-      "type": "News",
-      "summary": "Saturn is in CoinGecko's top trending searches in the last 24 hours, rank #712.",
-      "angle": "",
-      "score": 40,
-      "published_at": "2026-12-10",
-      "discovered_at": "2026-12-10",
-      "manual": false,
-      "tags": []
-    },
-    {
-      "id": "auto-trending-on-coingecko-pudgy-penguins-pengu",
-      "title": "Trending on CoinGecko: Pudgy Penguins (PENGU)",
-      "project": "",
-      "source": "CoinGecko Trending",
-      "source_type": "api",
-      "url": "https://www.coingecko.com/en/coins/pudgy-penguins",
-      "category": "Web3",
-      "type": "News",
-      "summary": "Pudgy Penguins is in CoinGecko's top trending searches in the last 24 hours, rank #139.",
-      "angle": "",
-      "score": 40,
-      "published_at": "2026-12-10",
-      "discovered_at": "2026-12-10",
-      "manual": false,
-      "tags": []
-    },
-    {
       "id": "auto-trending-on-coingecko-iotex-iotx",
       "title": "Trending on CoinGecko: IoTeX (IOTX)",
       "project": "",
@@ -2083,7 +2066,7 @@
       "url": "https://www.coingecko.com/en/coins/iotex",
       "category": "Web3",
       "type": "News",
-      "summary": "IoTeX is in CoinGecko's top trending searches in the last 24 hours, rank #423.",
+      "summary": "IoTeX is in CoinGecko's top trending searches in the last 24 hours, rank #432.",
       "angle": "",
       "score": 40,
       "published_at": "2026-12-10",
@@ -2092,15 +2075,15 @@
       "tags": []
     },
     {
-      "id": "auto-trending-on-coingecko-openeden-eden",
-      "title": "Trending on CoinGecko: OpenEden (EDEN)",
+      "id": "auto-trending-on-coingecko-lighter-lit",
+      "title": "Trending on CoinGecko: Lighter (LIT)",
       "project": "",
       "source": "CoinGecko Trending",
       "source_type": "api",
-      "url": "https://www.coingecko.com/en/coins/openeden",
+      "url": "https://www.coingecko.com/en/coins/lighter",
       "category": "Web3",
       "type": "News",
-      "summary": "OpenEden is in CoinGecko's top trending searches in the last 24 hours, rank #354.",
+      "summary": "Lighter is in CoinGecko's top trending searches in the last 24 hours, rank #95.",
       "angle": "",
       "score": 40,
       "published_at": "2026-12-10",
@@ -2137,6 +2120,23 @@
       "summary": "Pi Network is in CoinGecko's top trending searches in the last 24 hours, rank #87.",
       "angle": "",
       "score": 58,
+      "published_at": "2026-12-10",
+      "discovered_at": "2026-12-10",
+      "manual": false,
+      "tags": []
+    },
+    {
+      "id": "auto-trending-on-coingecko-openeden-eden",
+      "title": "Trending on CoinGecko: OpenEden (EDEN)",
+      "project": "",
+      "source": "CoinGecko Trending",
+      "source_type": "api",
+      "url": "https://www.coingecko.com/en/coins/openeden",
+      "category": "Web3",
+      "type": "News",
+      "summary": "OpenEden is in CoinGecko's top trending searches in the last 24 hours, rank #350.",
+      "angle": "",
+      "score": 40,
       "published_at": "2026-12-10",
       "discovered_at": "2026-12-10",
       "manual": false,
@@ -2194,23 +2194,6 @@
       "tags": []
     },
     {
-      "id": "auto-trending-nft-collection-milady-maker",
-      "title": "Trending NFT collection: Milady Maker",
-      "project": "",
-      "source": "CoinGecko Trending",
-      "source_type": "api",
-      "url": "https://www.coingecko.com/en/nft",
-      "category": "NFTs",
-      "type": "News",
-      "summary": "Milady Maker is trending among NFT collections on CoinGecko.",
-      "angle": "",
-      "score": 46,
-      "published_at": "2026-12-10",
-      "discovered_at": "2026-12-10",
-      "manual": false,
-      "tags": []
-    },
-    {
       "id": "auto-trending-nft-collection-bored-ape-yacht-club",
       "title": "Trending NFT collection: Bored Ape Yacht Club",
       "project": "",
@@ -2220,6 +2203,23 @@
       "category": "NFTs",
       "type": "News",
       "summary": "Bored Ape Yacht Club is trending among NFT collections on CoinGecko.",
+      "angle": "",
+      "score": 46,
+      "published_at": "2026-12-10",
+      "discovered_at": "2026-12-10",
+      "manual": false,
+      "tags": []
+    },
+    {
+      "id": "auto-trending-nft-collection-ordinal-maxi-biz-omb",
+      "title": "Trending NFT collection: Ordinal Maxi Biz (OMB)",
+      "project": "",
+      "source": "CoinGecko Trending",
+      "source_type": "api",
+      "url": "https://www.coingecko.com/en/nft",
+      "category": "NFTs",
+      "type": "News",
+      "summary": "Ordinal Maxi Biz (OMB) is trending among NFT collections on CoinGecko.",
       "angle": "",
       "score": 46,
       "published_at": "2026-12-10",
@@ -2313,6 +2313,40 @@
       "tags": []
     },
     {
+      "id": "auto-github-activity-zamboloq-pargal",
+      "title": "GitHub activity: Zamboloq/Pargal",
+      "project": "Zamboloq/Pargal",
+      "source": "GitHub Search",
+      "source_type": "api",
+      "url": "https://github.com/Zamboloq/Pargal",
+      "category": "Privacy",
+      "type": "Release",
+      "summary": "Pargal - Network Core Engine: A privacy-preserving Layer-1 blockchain protocol utilizing exact integer-based Fully Homomorphic Encryption (BGV/BFV FHE) and zero-knowledge proofs (ZK-SNARKs) for decentralized, high-throughput cancer genomic screening and oncology processing via Proof of Useful Work (PoUW). Fully HIPAA/GDPR compliant.",
+      "angle": "",
+      "score": 77,
+      "published_at": "2026-12-09",
+      "discovered_at": "2026-12-10",
+      "manual": false,
+      "tags": []
+    },
+    {
+      "id": "auto-github-activity-djshellshoxxx-cipherrep",
+      "title": "GitHub activity: djshellshoxxx/CipherRep",
+      "project": "djshellshoxxx/CipherRep",
+      "source": "GitHub Search",
+      "source_type": "api",
+      "url": "https://github.com/djshellshoxxx/CipherRep",
+      "category": "Privacy",
+      "type": "Release",
+      "summary": "A portable, privacy-preserving reputation protocol using homomorphic encryption and zero-knowledge proofs to aggregate encrypted ratings and verify reputation thresholds without revealing transaction histories, individual ratings, or identities.",
+      "angle": "",
+      "score": 67,
+      "published_at": "2026-12-09",
+      "discovered_at": "2026-12-10",
+      "manual": false,
+      "tags": []
+    },
+    {
       "id": "auto-zama-release-fhevm-mocks-v0-14-0",
       "title": "Zama release: fhevm-mocks v0.14.0",
       "project": "Zama",
@@ -2389,6 +2423,26 @@
       "manual": false,
       "tags": [
         "aztec",
+        "release"
+      ]
+    },
+    {
+      "id": "auto-midnight-release-midnight-node-node-3-0-0-alpha-1",
+      "title": "Midnight release: midnight-node node-3.0.0-alpha.1",
+      "project": "Midnight",
+      "source": "GitHub Project Watch",
+      "source_type": "github",
+      "url": "https://github.com/midnightntwrk/midnight-node/releases/tag/node-3.0.0-alpha.1",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "summary": "node-3.0.0-alpha.1. # node 3.0.0-alpha.1\n\n## Metadata\n\n- **Release type**: major\n\n  Semver delta from node 2.1.101, the previous published release this tag descends from (commit 6395b44).\n- **Date**: 2026-12-03 (owner-confirmed 2026-12-03)\n- **Sister-line note**: — No parallel line: the `3.0.x` line succeeds `2.1.x` (owner-confirmed 2026-12-03).\n- **Environment**: Devnet and Pr",
+      "angle": "",
+      "score": 78,
+      "published_at": "2026-12-03",
+      "discovered_at": "2026-12-10",
+      "manual": false,
+      "tags": [
+        "midnight",
         "release"
       ]
     },
@@ -2473,23 +2527,23 @@
       ]
     },
     {
-      "id": "auto-near-ai-dev-activity-cvm-compose-files",
-      "title": "NEAR AI dev activity: cvm-compose-files",
+      "id": "auto-near-ai-release-cloud-api-prod-20261210-9c09655",
+      "title": "NEAR AI release: cloud-api prod-20261210-9c09655",
       "project": "NEAR AI",
       "source": "GitHub Project Watch",
       "source_type": "github",
-      "url": "https://github.com/nearai/cvm-compose-files",
+      "url": "https://github.com/nearai/cloud-api/releases/tag/prod-20261210-9c09655",
       "category": "AI",
       "type": "Project Watch",
-      "summary": "Active development from NEAR AI.",
+      "summary": "Production Release prod-20261210-9c09655. ## Production Promotion\n\n- **Image**: `docker.io/nearaidev/cloud-api:prod`\n- **Stamped image**: `docker.io/nearaidev/cloud-api:prod-20261210-9c09655`\n- **Digest**: `sha256:3f4853c320f1f383f01bea76c9fef27ba43e6fb82a791e250d2ecc49eba2e623`\n- **Promoted from**: `docker.io/nearaidev/cloud-api:staging`\n- **Source short-sha**: `9c09655`\n- **S",
       "angle": "",
-      "score": 70,
+      "score": 78,
       "published_at": "2026-12-10",
       "discovered_at": "2026-12-10",
       "manual": false,
       "tags": [
         "near ai",
-        "development"
+        "release"
       ]
     },
     {
@@ -2529,26 +2583,6 @@
       "manual": false,
       "tags": [
         "coinbase agentkit",
-        "development"
-      ]
-    },
-    {
-      "id": "auto-crossmint-dev-activity-crossmint-sdk",
-      "title": "Crossmint dev activity: crossmint-sdk",
-      "project": "Crossmint",
-      "source": "GitHub Project Watch",
-      "source_type": "github",
-      "url": "https://github.com/Crossmint/crossmint-sdk",
-      "category": "Agentic Wallet",
-      "type": "Project Watch",
-      "summary": "Crossmint SDK for client and server integrations",
-      "angle": "",
-      "score": 70,
-      "published_at": "2026-12-10",
-      "discovered_at": "2026-12-10",
-      "manual": false,
-      "tags": [
-        "crossmint",
         "development"
       ]
     }
