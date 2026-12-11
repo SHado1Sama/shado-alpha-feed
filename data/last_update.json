@@ -1,7 +1,5 @@
 {
- "updated_at": "2026-12-11 04:50 UTC",
- "auto_count": 44,
- "total": 103,
- "signals": 103,
- "note": "Morning sweep Dec 11, 2026: added 6 manual signals (Fhenix CoFHE exploit disclosure, Zodl NU8 wallet preparation, Orbinum private staking testnet, Polkadot app Android launch, Bittensor runtime 501 post-quantum binding, Cardano x402 facilitator mainnet), expired 20 signals published Dec 3, 2026 under the 7-day rule, corrected the Binance PREDICT entry against the Dec 10 notice (USDT and USDC pairs, TRY removed, Alpha debut and Season 1 claims Dec 11 09:00 UTC, selection lock 07:00 UTC). Money: added BiFu AI Video Contest Season 2 campaign and Transit Create and Earn bounty, corrected Cascade Greenlight deadline to Jan 19, 2027, confirmed Anna AI Messenger deadline Dec 14 and Injective apply route via Zealy; Burnie bounty rejected as completed with winners announced, PayXra held because apply routes to account signup. OKX Africa P2P, Gensyn Delphi and MagicBlock Quest Sprint close later on Dec 11 and retire next run. Zcash NU8 public testnet activation at block 4,726,000 not confirmed at run time."
+  "updated_at": "2026-12-11 06:34 UTC",
+  "auto_count": 42,
+  "total": 101
 }
