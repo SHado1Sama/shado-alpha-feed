@@ -171,7 +171,11 @@
     "Prime Intellect",
     "Google",
     "ZetaChain",
-    "Speakeasy"
+    "Speakeasy",
+    "A1 Research",
+    "Minds by Animoca Brands",
+    "AriaAI",
+    "Amazon Bedrock AgentCore"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -410,6 +414,10 @@
     "SmartBank": "Agentic Wallet",
     "Google": "AI",
     "ZetaChain": "Privacy",
-    "Speakeasy": "AI"
+    "Speakeasy": "AI",
+    "A1 Research": "Privacy",
+    "Minds by Animoca Brands": "Agentic Wallet",
+    "AriaAI": "AI",
+    "Amazon Bedrock AgentCore": "Agentic Wallet"
   }
 }
