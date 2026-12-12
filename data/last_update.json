@@ -1,5 +1,7 @@
 {
-  "updated_at": "2026-12-12 14:44 UTC",
+  "updated_at": "2026-12-12 16:44 UTC",
   "auto_count": 56,
-  "total": 119
+  "total": 125,
+  "signals": 125,
+  "note": "Evening sweep Dec 12, 2026: added 6 manual signals (X Layer post-quantum testnet, Miden wallet private swap orders merged unannounced, Nillion Covenants committee correction, Binance wallet reorganisation batch, OpenAI GPT-6.3 Astra persistent mode, Meta PSIVal benchmark), expired 0 signals. Money: added Explore SOLBIT and NEXT Bay content campaigns, corrected SpaceTrade winner date to Dec 25, Bitget campaign in its final day Dec 12 and AirdropBuzz live to Dec 26 both re-read on official pages."
 }

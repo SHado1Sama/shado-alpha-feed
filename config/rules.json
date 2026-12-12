@@ -177,7 +177,9 @@
     "AriaAI",
     "Amazon Bedrock AgentCore",
     "Lighter",
-    "Stripe"
+    "Stripe",
+    "X Layer",
+    "Meta"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -422,6 +424,8 @@
     "AriaAI": "AI",
     "Amazon Bedrock AgentCore": "Agentic Wallet",
     "Lighter": "Privacy",
-    "Stripe": "Agentic Wallet"
+    "Stripe": "Agentic Wallet",
+    "X Layer": "Privacy",
+    "Meta": "AI"
   }
 }
