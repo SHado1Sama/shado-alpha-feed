@@ -1,5 +1,7 @@
 {
-  "updated_at": "2026-12-11 23:22 UTC",
-  "auto_count": 56,
-  "total": 120
+  "updated_at": "2026-12-12 04:45 UTC",
+  "auto_count": 53,
+  "total": 116,
+  "signals": 116,
+  "note": "Morning sweep Dec 12, 2026: added 5 manual signals (Ethereum PQAI devnet-3 WOOF, Lighter BN254 to BLS12-381 migration, Vitalik EIP-8288 formal verification, Google UCP YouTube Ads checkout, Stripe Vault for agents with original Dec 8 date), expired 9 signals dated Dec 4, 2026. Money: added Emergent Video Fest campaign, retired OKX Africa P2P (period ended Dec 11) and Gensyn Delphi (mining closed Dec 11 17:00 UTC), Corium and Raenest Superteam listings re-read live and still open ahead of Dec 14 and Dec 13 deadlines."
 }

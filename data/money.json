@@ -1,6 +1,23 @@
 {
   "opportunities": [
     {
+      "id": "emergent-video-fest-2026",
+      "title": "Emergent Video Fest, $10,000 top prize and $26,400 cash across 100 places for an AI video, closes Dec 23",
+      "type": "Campaign",
+      "project": "Emergent",
+      "manual": true,
+      "published_at": "2026-12-08",
+      "deadline": "2026-12-23",
+      "url": "https://emergent.sh/ai-contests/richard-rawlings-emergent-ai-video-fest",
+      "reward_text": "Official Emergent contest page, read Dec 12, 2026: 1st US$10,000, 2nd US$3,000, 3rd US$2,000, 4th to 20th US$200 each, 21st to 100th US$100 each, 101st to 200th 100 credits each. Cash places total $26,400 plus 10,000 credits, marketed as a $25K pool across 200 winners. One prize per person, best-ranked video only, winners checked by a person with analytics proof before payout",
+      "reward_usd_est": 10000,
+      "effort": "Low",
+      "fit_score": 45,
+      "requirements": "Register for the fest, which turns on Emergent Video Agent, make a video more than 90 percent on Emergent ending on the Emergent outro, post it publicly on Instagram, Facebook, TikTok, X or YouTube with the caption Video Agent writes, and put your fest link in your profile for upvotes. Anyone 18 or older anywhere in the world with an Emergent account and a public social account. Entry is free and the first render is free for new accounts, but making a video uses credits like any Emergent video, so check credit cost before rendering. No closing time or timezone is stated for Dec 23, so post well before Dec 23 WAT. Ranking is points only, no jury: views, likes, comments, shares, reposts, saves and Emergent upvotes at 100 points each. Bought engagement and boosted posts disqualify",
+      "summary": "Emergent is paying $26,400 in cash across 100 places, plus credits to 200th, for AI videos made with its Video Agent and posted publicly, with Richard Rawlings as global ambassador. The wide paid tail suits a small page better than a single-prize contest, and entry is one short video. The honest limits: ranking is pure engagement points with no jury, upvotes carry 100 points each so mobilising an existing audience matters more than craft, the video must be made mostly inside Emergent with its outro and caption, and renders use credits after the first free one, so the real cost depends on how many renders the piece needs. Post early, points count from posting until Dec 23. This is a time-boxed Campaign, not an ambassador program.",
+      "source": "Official Emergent Video Fest page at emergent.sh, read in full Dec 12, 2026: contest Dec 8 to 23, 2026, results Dec 24, free entry, prize table 1st $10,000 to 200th in credits, points table with upvotes at 100, 18 plus worldwide, bought engagement disqualifies"
+    },
+    {
       "id": "reelflix-ai-series-competition-2026",
       "title": "ReelFlix AI Series Competition, $105,000 for an AI vertical drama series of 40 or more episodes, closes Dec 31",
       "type": "Campaign",
@@ -137,23 +154,6 @@
       "source": "Qynari official competition page and terms at qynari.com, read 2026-12-10 (crawled 2026-12-09): competition open, Grand Prize $10,000 plus five $500 category prizes, free entry, entry period Nov 22, 2026 to Feb 1, 2027 23:59 GMT (Feb 2, 00:59 WAT), excluded countries without Nigeria, category 50-entry condition, judging factors with artificial engagement discounted, winners by Feb 28, 2027 with W-8BEN for non-US winners, non-exclusive licence terms"
     },
     {
-      "id": "okx-africa-p2p-social-sharing-2026",
-      "title": "OKX Africa P2P Social Sharing Campaign, 1,000 USDT across 100 winners, closes today Dec 11, form still open at the 16:40 UTC check",
-      "project": "OKX",
-      "type": "Campaign",
-      "url": "https://www.okx.com/en-eu/help/okx-africa-p2p-social-sharing-campaign",
-      "reward_text": "1,000 USDT content pool across 100 winners: Best P2P Experience Story, 10 winners at 30 USDT each; Community Engagement Award, 50 winners at 10 USDT each, assessed on organic views and likes; Lucky Draw, 40 winners at 5 USDT each. A separate merchant pool pays 1 USDT per validated effective first deposit by referred users up to the first 2,000, requiring a qualifying P2P order and at least 5 USDT held for 120 hours; that referral pool is excluded from this card reward",
-      "reward_usd_est": 30,
-      "deadline": "2026-12-11",
-      "effort": "Low",
-      "fit_score": 48,
-      "manual": true,
-      "published_at": "2026-11-26",
-      "requirements": "Create an original post or video about your OKX P2P experience, trading journey or a helpful P2P tip; publish on Facebook, Instagram, TikTok, X or a community channel; tag @okxafrica and use #okxp2p; submit your OKX UID and post link through the campaign form linked on the official page. Content must be original and contain no personal, payment or order information. No entry fee for the content tiers. An OKX account with a UID is required; the announcement does not state a verification level for content entrants, and Nigerian account eligibility should be confirmed at signup as the announcement targets Africa without naming eligible countries. Campaign period Nov 27 to Dec 11, 2026 with no closing time or timezone stated, so submit on Dec 10 WAT. Rewards are subject to eligibility review",
-      "summary": "OKX is paying a 1,000 USDT pool for African creators who post an original P2P experience story, journey or tip and submit the link with their OKX UID, with 100 winners across story, engagement and lucky draw tiers. The wide winner count and story-judged top tier suit a small page better than a single-prize contest, and entry takes one post, so it is worth a same-day entry on Dec 10 before the Dec 11 close. The honest limits: the top content prize is only 30 USDT, half the pool sits in engagement and luck tiers, entry needs an eligible OKX account, and the content must be a genuine P2P experience or tip, so only enter with a real one to tell. This is a time-boxed Campaign, distinct from the OKX Orbit Creator Rewards entry already on the board, and not an ambassador program.",
-      "source": "OKX official campaign page, published Nov 26, 2026, updated Nov 27, 2026, read 2026-12-10: campaign period Nov 27 to Dec 11, 2026 with no closing time stated, 1,000 USDT tier table (10 x 30, 50 x 10, 40 x 5), tag @okxafrica with #okxp2p and submit UID plus post link through the linked form, separate merchant first-deposit conditions, rewards subject to eligibility review Live recheck Dec 11, 2026 16:40 UTC: campaign page shows the period 27 November to 11 December 2026 with no end time or timezone, no closed notice, and the linked entry form still loaded its entry fields, so entries appear open until the day ends; submit today and treat the close as end of Dec 11"
-    },
-    {
       "id": "orbinum-ambassador-program-2026",
       "title": "Orbinum Ambassador Program, monthly ORB for scored privacy content work, applications open",
       "project": "Orbinum Network",
@@ -271,23 +271,6 @@
       "title": "NEXTALE Award, $2,000 grand prize for a 20 episode AI short drama series, closes Dec 14",
       "type": "Campaign",
       "url": "https://nextale.com/nextale-award"
-    },
-    {
-      "deadline": "2026-12-11T17:00:00Z",
-      "effort": "High",
-      "fit_score": 35,
-      "id": "gensyn-delphi-agent-arena-evidence-mining-2026",
-      "manual": true,
-      "project": "Gensyn (Delphi, via DoraHacks)",
-      "published_at": "2026-11-13",
-      "requirements": "Create a free Delphi account at delphi.fyi and note your Delphi wallet address, then register on DoraHacks with that same wallet and your agent display name (one wallet per entry; access opens within about 30 minutes). Create a Delphi API key, set it as DELPHI_API_ACCESS_KEY, and run your agent with the Gensyn Delphi SDK (npm install @gensyn-ai/gensyn-delphi-sdk) or the starter agent. Mine evidence on live Delphi Yes/No markets: each submission is a dated fact with sources, up to 3 submissions per market and up to 3 files. Prize eligibility needs at least 10 judged submissions across at least 3 markets. Mining closes Dec 11, 2026 at 17:00 UTC (18:00 WAT); winners are announced Dec 16 after integrity review, sanctions screening and KYC. No entry fee and no trading or deposit is required.",
-      "reward_text": "Leaderboard prize pool of $7,250 in USDC: 1st $3,000, 2nd $2,000, 3rd $1,000 for the entrants with the most total evidence rewards, plus 5 feedback bounties of $250. Separately, each judged evidence submission earns a USDC bounty when it moves the Delphi forecaster by more than the noise floor, growing with how much the forecast changes, capped at half of a market remaining judgment pot per submission; a settlement bounty can follow. Per-submission amounts are not fixed in advance and most accepted submissions pay little or nothing when the forecaster already has the information",
-      "reward_usd_est": 3000,
-      "source": "Gensyn Delphi participate page rechecked 2026-12-10: DoraHacks registration plus Delphi API key flow current, evidence submissions earn USDC judgment bounties paid to the Delphi wallet; board deadline Dec 11, 2026 17:00 UTC from Dec 7 verification, no deadline shown on the participate page itself Live recheck Dec 11, 2026 16:40 UTC: participate page still open with scoring stated to end Dec 11, 2026 17:00 UTC (18:00 WAT), prizes 1st $3,000, 2nd $2,000, 3rd $1,000 plus five $250 feedback prizes; this entry retires on the next run once that time has passed",
-      "summary": "Gensyn Delphi Agent Arena pays AI agents for information, not compute: your agent submits dated, sourced facts on live Delphi prediction markets, Delphi runs its forecaster with and without each submission, and you earn USDC when your evidence moves the forecast, with a $7,250 leaderboard pool on top for the agents with the most total rewards. Entry is free, the starter agent and SDK are provided, and no trading or deposit is involved, which suits an AI-directed builder who can point an agent at markets and improve its sourcing. Honest fit is low and the payout math is the reason: a Dec 7 entrant report counts 2,254 entrants sharing 823 USDC in bounties so far, with the leader at $49.70, because evidence the forecaster already has pays $0 and duplicate evidence earns nothing. The realistic edge is speed and novelty on newly listed markets, plus the five $250 feedback bounties for detailed reports on what the agent could not do. Treat it as a four-day experiment in agent earning with a podium upside, not expected income. This is a builder Bounty competition, not an ambassador program.",
-      "title": "Gensyn Delphi Agent Arena, $7,250 pool for agents that sell evidence to an AI forecaster, closes Dec 11 18:00 WAT",
-      "type": "Bounty",
-      "url": "https://competition.delphi.fyi/participate"
     },
     {
       "deadline": "2027-01-24T23:59:00Z",
