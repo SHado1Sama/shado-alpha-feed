@@ -1,6 +1,40 @@
 {
   "opportunities": [
     {
+      "id": "superteam-nova-ai-content-bounty-2026",
+      "title": "NOVA AI content bounty, $200 across 6 places for an X thread or 2 minute video on AI Web3 security, deadline not stated on listing",
+      "type": "Bounty",
+      "project": "NOVA AI by GalaxyHub AI",
+      "manual": true,
+      "published_at": "2026-12-13",
+      "deadline": "",
+      "url": "https://superteam.fun/earn/listing/create-content-about-nova-ai-on-twitter/",
+      "reward_text": "Superteam Earn listing read Dec 13, 2026: first $60, second $40, third $30, fourth $35, fifth $25, sixth $10, $200 total across 6 places, copied as written on the listing including fourth above third. Currency is written as dollars on the listing, not USDC. Bounty, only placed entries are paid",
+      "reward_usd_est": 60,
+      "effort": "Medium",
+      "fit_score": 60,
+      "requirements": "X thread of at least 8 tweets or a 2 minute video explaining NOVA AI as an AI powered Web3 security tool. Include hashtags #Web3 #NOVAAI #GalaxyHubAI, tag @GalaxyHubAI, include NOVA AI images or extension screenshots, and link the browser extension download. No fee, deposit or token purchase stated, testing the free extension for screenshots is the only product step. Deadline is not stated in the listing body, confirm it on the listing header before starting",
+      "summary": "GalaxyHub AI is paying $200 across 6 places for content about NOVA AI, its AI Web3 security extension, published Dec 13, 2026 on Superteam Earn. AI plus security sits next to the Privacy core and judging is on content rather than follower count. Honest limits: small prizes, a prescriptive thread structure, and no deadline printed in the listing body. Fit is moderate for a 2,500 follower page.",
+      "source": "Superteam Earn official listing, published Dec 13, 2026, read live Dec 13, 2026, no Winners Announced or Submissions Closed marker"
+    },
+    {
+      "id": "superteam-burnie-roast-repo-bounty-2026",
+      "title": "Burnie AI roast-a-repo bounty, 250 USDC across 3 places for X roast posts, deadline not stated on listing",
+      "type": "Bounty",
+      "project": "Burnie AI",
+      "manual": true,
+      "published_at": "2026-12-13",
+      "deadline": "",
+      "url": "https://superteam.fun/earn/listing/tweet-and-roast-a-github-repo-earn-airdrops-2",
+      "reward_text": "Superteam Earn listing read Dec 13, 2026: first 125 USDC, second 75 USDC, third 50 USDC, 250 USDC total. A separate pre-launch airdrop signup is mentioned with no amount, so it is not counted here. Bounty, only placed entries are paid",
+      "reward_usd_est": 125,
+      "effort": "Low",
+      "fit_score": 40,
+      "requirements": "Post on X tagging @Burnieio with a GitHub repo link and tag the repo owner as the roastee, follow Burnie on X and join its Telegram. Judged on number of valid roast tweets, quality of devs roasted and engagement. No fee, deposit or token purchase stated. Deadline is not stated in the listing body, confirm it on the listing header before starting",
+      "summary": "Burnie AI is paying 250 USDC across 3 places for X posts roasting GitHub repos, published Dec 13, 2026 on Superteam Earn. It is AI adjacent and cheap to enter, but it rewards volume roasting and tagging other devs, which sits poorly with a Privacy x AI explainer brand and risks looking like engagement farming. Fit is low for a 2,500 follower page, listed for completeness.",
+      "source": "Superteam Earn official listing, published Dec 13, 2026, read live Dec 13, 2026, no Winners Announced or Submissions Closed marker"
+    },
+    {
       "id": "explore-solbit-campaign-2026",
       "title": "Explore SOLBIT campaign, 200 USDT across 30 winners for one X post about a favourite feature, closes Dec 18 11:00 WAT",
       "type": "Campaign",
@@ -678,23 +712,6 @@
       "requirements": "Join the OrcaRouter creator program first by signing in with the platform you publish on, then apply from your dashboard listing every profile and two or three recent pieces. Add Ambassador @OrcaRouter to your bio on at least two platforms, publish one piece a week, tag OrcaRouter and mark every piece #OrcaRouterAmbassador. No fee, deposit or purchase to apply or earn.",
       "published_at": "2026-11-05",
       "url": "https://www.orcarouter.ai/ambassadors",
-      "manual": true
-    },
-    {
-      "id": "bitget-community-product-officer-program",
-      "title": "Bitget Community Product Officer Program, share of $3,000 USDT for X posts about Bitget products, to Dec 12",
-      "type": "Campaign",
-      "project": "Bitget",
-      "deadline": "2026-12-12",
-      "effort": "Low",
-      "fit_score": 30,
-      "reward_text": "$3,000 USDT total across 3 phases, $1,000 per phase, 55 winners per phase: Best Product Review $40 x5, Most Valuable Feedback $25 x10, Best Creative Content $20 x10, Community Choice $15 x10, Participation $10 x20. Contest, only placed entries are paid",
-      "reward_usd_est": 40,
-      "source": "Bitget official campaign page rechecked 2026-12-10: Phase 3 AI product experience Dec 4 to 12, 2026 live with a 1,000 USDT pool, winners scheduled Dec 13, 2026",
-      "summary": "Bitget is paying $3,000 USDT for X posts reviewing its products in its Community Product Officer Program, Nov 16 to Dec 12, 2026. Three 9-day phases of $1,000 each: U.S. Stocks (ends Nov 24), CFDs (Nov 25 to Dec 3) and AI products GetAgent and Agent Hub (Dec 4 to 12). Post an original X review with #BitgetCommunityProductOfficer and #BitgetFans, join the Bitget Product Fan Club on Telegram, and submit your Bitget UID and post link. 55 winners per phase get $10 to $40 each. Honest fit: the AI phase is the closest to your niche and 165 winning spots give real odds, but the per-winner pay is $10 to $40, the first two phases are stocks and CFDs, and this is an exchange asking for product reviews, so treat it as a low-effort side entry, not a headline earner.",
-      "requirements": "Bitget account (UID needed). Join the Bitget Product Fan Club on Telegram. Publish an original X post about the current phase theme with #BitgetCommunityProductOfficer and #BitgetFans, based on genuine product use, and submit the post link and Bitget UID through the campaign form. Posts must be published within the phase period. No fee, deposit or purchase to enter.",
-      "published_at": "2026-11-16",
-      "url": "https://www.bitget.cloud/news/detail/12560606177366",
       "manual": true
     },
     {
