@@ -1,7 +1,5 @@
 {
-  "updated_at": "2026-12-13 16:45 UTC",
-  "auto_count": 52,
-  "total": 126,
-  "signals": 126,
-  "note": "Evening sweep Dec 13, 2026: added 6 manual signals (Gloam short post-quantum addresses merged, XRPL confidential transfers vote, Midnight Passport rollout, BNB Chain New L1 Devnet-3, Vayu encrypted LLM generation, Stripe Provisioning in Claude Duet), expired 0 signals older than 7 days. Money: added Aqevu Superteam bounty; Dec 14 to 16 listings rechecked still open, none retired."
+  "updated_at": "2026-12-13 16:42 UTC",
+  "auto_count": 58,
+  "total": 120
 }
