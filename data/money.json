@@ -1,6 +1,23 @@
 {
   "opportunities": [
     {
+      "id": "superteam-aqevu-x-thread-bounty-2026",
+      "title": "Aqevu X thread bounty, 450 USDC across 3 places, judging ignores follower count, deadline not stated on listing",
+      "type": "Bounty",
+      "project": "Aqevu",
+      "manual": true,
+      "published_at": "2026-12-01",
+      "deadline": "",
+      "url": "https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-aqevu",
+      "reward_text": "Superteam Earn listing read Dec 13, 2026: first 200 USDC, second 150 USDC, third 100 USDC, 450 USDC total across 3 places. Bounty, only placed entries are paid",
+      "reward_usd_est": 200,
+      "effort": "Medium",
+      "fit_score": 62,
+      "requirements": "Follow Aqevu on X and Instagram, publish an original English X thread of at least 3 posts with at least one original visual, tag @aqevu1, submit thread URL plus X and Instagram usernames on Superteam Earn, disclose the paid partnership, one submission per person. No fee, deposit or token purchase to enter. Judging is accuracy 30, originality 25, clarity 20, visuals 15, hook 10, explicitly not follower counts or engagement. Deadline is not stated in the listing body, confirm it on the listing header before starting; published Dec 1, 2026 with no closed or winners marker on Dec 13",
+      "summary": "Aqevu is paying 450 USDC across 3 places for an X thread introducing its 1-minute crypto price prediction boards on Solana, including the Ask your AI prompt where the AI suggests and the user confirms in their own wallet. Judging explicitly ignores follower count, which suits a focused 2,500 follower page, and the AI angle fits the brand. Honest limits: only 3 paid places, a prediction product outside the privacy core, and no deadline printed in the listing body.",
+      "source": "Superteam Earn official listing, published Dec 1, 2026, read live Dec 13, 2026, no Winners Announced or Submissions Closed marker"
+    },
+    {
       "id": "superteam-nova-ai-content-bounty-2026",
       "title": "NOVA AI content bounty, $200 across 6 places for an X thread or 2 minute video on AI Web3 security, deadline not stated on listing",
       "type": "Bounty",

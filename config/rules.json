@@ -179,7 +179,8 @@
     "Lighter",
     "Stripe",
     "X Layer",
-    "Meta"
+    "Meta",
+    "Vayu"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -426,6 +427,7 @@
     "Lighter": "Privacy",
     "Stripe": "Agentic Wallet",
     "X Layer": "Privacy",
-    "Meta": "AI"
+    "Meta": "AI",
+    "Vayu": "AI"
   }
 }
