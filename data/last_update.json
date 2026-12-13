@@ -1,7 +1,5 @@
 {
-  "updated_at": "2026-12-13 04:50 UTC",
-  "auto_count": 51,
-  "total": 119,
-  "signals": 119,
-  "note": "Morning sweep Dec 13, 2026: added 6 manual signals (Mina post-quantum roadmap, Gloam post-quantum swap routers, NEAR AI E2EE v4, Monero FCMP++ March 2027, Abstract shutdown warning, 0G USDZ compute stablecoin), expired 7 signals older than 7 days. Money: added NOVA AI and Burnie AI Superteam bounties, retired Bitget Community Product Officer after its Dec 12 close."
+  "updated_at": "2026-12-13 05:00 UTC",
+  "auto_count": 58,
+  "total": 120
 }
