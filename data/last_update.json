@@ -1,7 +1,5 @@
 {
-  "updated_at": "2026-12-14 04:50 UTC",
-  "auto_count": 46,
-  "total": 123,
-  "signals": 123,
-  "note": "Morning sweep Dec 14, 2026: added 6 manual signals (BN254 exodus net minus $91.1M, Gloam wallet note recovery merged, Solana PQ key registry mandatory ML-DSA-44, Zcash PQ P2SH receiver payments merged, X Pay $3M x402 round, Wayfinder Simple Mode default), expired 3 signals older than 7 days. Money: added Qwen Ambassador Program and RollerCoin Creator Arena, retired Raenest Global Bounty closed Dec 13; Cascade Jan 19 deadline re-verified on official rules, Dec 14 to 16 listings still open at last capture."
+  "updated_at": "2026-12-14 06:33 UTC",
+  "auto_count": 55,
+  "total": 120
 }
