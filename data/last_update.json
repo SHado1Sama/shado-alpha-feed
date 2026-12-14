@@ -1,7 +1,5 @@
 {
-  "updated_at": "2026-12-14 16:45 UTC",
-  "auto_count": 43,
-  "total": 126,
-  "signals": 126,
-  "note": "Evening sweep Dec 14, 2026: added 6 manual signals (Zcash NU8 mainnet height Dec 17, BNB Chain privacy whitepaper, MoonPay PayBox PancakeSwap on BNB Chain, MoneyHash a-stream, Emirates NBD Agentic Control Centre, AgentPay402 Lightning in Claude and Muse), expired 0 signals older than 7 days. Aztec Tierra V6 Dec 14 reports rejected as a republish of the Nov 3, 2026 announcement. Money: nothing new passed the rules; Dec 14 deadline listings still open at sweep time, no retirements."
+  "updated_at": "2026-12-14 16:40 UTC",
+  "auto_count": 53,
+  "total": 120
 }
