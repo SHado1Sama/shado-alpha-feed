@@ -180,7 +180,8 @@
     "Stripe",
     "X Layer",
     "Meta",
-    "Vayu"
+    "Vayu",
+    "X Pay"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -428,6 +429,7 @@
     "Stripe": "Agentic Wallet",
     "X Layer": "Privacy",
     "Meta": "AI",
-    "Vayu": "AI"
+    "Vayu": "AI",
+    "X Pay": "Agentic Wallet"
   }
 }

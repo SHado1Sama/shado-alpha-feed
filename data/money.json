@@ -1,6 +1,40 @@
 {
   "opportunities": [
     {
+      "id": "qwen-ambassador-program-2026",
+      "title": "Qwen Ambassador Program, $50 to $100 a month in API credits for AI content or events, top ambassadors may upgrade to paid partners",
+      "type": "Ambassador Program",
+      "project": "Qwen",
+      "manual": true,
+      "published_at": "2026-12-14",
+      "deadline": null,
+      "url": "https://qwen.ai/ambassador",
+      "reward_text": "Official Qwen ambassador page read live Dec 14, 2026: $50 to $100 a month in Qwen API credits for personal projects, early access, badge, private chats, annual merchandise, event funding for Event Ambassadors, and top ambassadors may be upgraded to paid partners with no amount, criteria or timeline stated. Credits, not cash, until any paid upgrade",
+      "reward_usd_est": 100,
+      "effort": "Medium",
+      "fit_score": 45,
+      "requirements": "Apply on the official page as Dev Ambassador or Event Ambassador, Apply Now route shown open Dec 14, no fee stated, global program with no country limits stated on the page. The $100 a month tier needs at least 4 content outputs a month for Dev Ambassadors, or 1 event plus 2 social posts for Event Ambassadors. No onboarding email within 15 business days means not selected this round. No contributions for 2 consecutive months counts as automatic withdrawal, reapply after 6 months. Read the fine print before applying: the page disclaimer says content created during ambassador activities is Qwen exclusive property with unrestricted use rights, and holding ambassador roles at other AI labs at the same time is generally not recommended",
+      "summary": "A genuine ongoing Ambassador Program from a major AI lab, and AI content is on brand for @dak_shado. Honest limits: pay is API credits, not cash, the paid partner upgrade is discretionary with no stated amount, 4 content outputs a month is a real commitment for $100 in credits, and the content ownership clause needs a careful read before signing. Worth an application for AI access and credibility, not for income.",
+      "source": "Official Qwen ambassador page, read live Dec 14, 2026, Apply Now shown, form destination not clicked"
+    },
+    {
+      "id": "rollercoin-creator-arena-2026",
+      "title": "RollerCoin Creator Arena, weekly USDT for top 5 per board plus RLT for qualifiers, Week 51 live Dec 14 to 20",
+      "type": "Creator Platform",
+      "project": "RollerCoin",
+      "manual": true,
+      "published_at": "2026-12-14",
+      "deadline": "2026-12-20T21:59:00Z",
+      "url": "https://creators.rollercoin.com/?board=x",
+      "reward_text": "Official Creator Arena page read Dec 14, 2026: on each board the top 5 take the USDT, every qualifier earns RLT, and 5 RLT goes to anyone who posts. Week 49 paid 1,250 USDT plus 8,066 RLT across 84 creators. The per winner USDT split for Week 51 is not published, so no per winner amount is stated. RLT is in game currency",
+      "reward_usd_est": null,
+      "effort": "Low",
+      "fit_score": 35,
+      "requirements": "Apply with the Google Form linked from the official page, the team adds you to the board, post about RollerCoin on YouTube, X or TikTok, 200 views in a week qualifies. No fee, deposit or token purchase stated. Nigeria eligibility is not stated on the page, confirm at application. Week 51 runs Dec 14 to 20, 2026, then weekly rounds continue",
+      "summary": "A weekly creator leaderboard for a crypto mining game, live now with a fresh week starting Dec 14, which gives a small page a clean board to enter. Honest limits: only the top 5 per board take USDT, the rest is RLT in game currency, the weekly USDT split is unpublished, and mining game content sits off the Privacy x AI core. Low fit, listed because it is live, weekly and free to enter.",
+      "source": "Official RollerCoin Creator Arena page, read Dec 14, 2026: Week 51 live Dec 14 to 20, 131 creators, 200 views qualifies"
+    },
+    {
       "id": "superteam-aqevu-x-thread-bounty-2026",
       "title": "Aqevu X thread bounty, 450 USDC across 3 places, judging ignores follower count, deadline not stated on listing",
       "type": "Bounty",
@@ -815,23 +849,6 @@
       "published_at": "2026-11-16",
       "url": "https://creators.roninchain.com/",
       "manual": true
-    },
-    {
-      "deadline": "2026-12-13T22:59:00Z",
-      "effort": "Medium",
-      "fit_score": 70,
-      "id": "superteam-raenest-global-bounty",
-      "manual": true,
-      "project": "Raenest (via Superteam Earn)",
-      "published_at": "2026-11-12",
-      "requirements": "One track only: a long-form article on Medium or Substack plus an X thread, or one original video published on X, TikTok, Instagram and YouTube, or one animated explainer. Sign up free on Raenest with code community, use #StablecoinsonRaenest and #RaenestBounty, tag @RaenestApp and your Superteam region, include your Raenest referral link and show genuine product use with a screenshot or a short note. No purchase, deposit or trade required to enter.",
-      "reward_text": "1st $1,500, 2nd $1,400, 3rd $1,300, 4th $1,200, 5th $1,000; 20 additional eligible participants $330 each at random. $13,000 USDC total. Contest, only placed entries are paid",
-      "reward_usd_est": 1500,
-      "source": "Superteam Earn listing live-checked 2026-12-10 05:40 WAT: Submissions Open, 577 submissions, 3d 18h remaining, winners Dec 21, 2026; listing page read in full the same morning ($13,000 USDC pool, three tracks)",
-      "summary": "Raenest, a global financial platform for borderless money with crypto wallets, USDT and USDC deposits, Vaults paying up to 7% APY on eligible stablecoin balances and virtual and physical cards, is paying $13,000 USDC for content that shows its crypto and stablecoin features in real use. Nigeria is named as a target market alongside Brazil, Argentina and the Philippines, which is the strongest market fit on the board for a Nigeria-based creator. Three tracks: written, video or animation, one track per creator. Honest caveat: top 5 judging is 50% content quality and 50% verified referrals with referred users completing onboarding and a first transaction, so a 2,500 follower page should treat the 20 random $330 spots as the realistic lane. Entries opened Nov 16 and close Dec 13, 2026, winners announced by Dec 21, per Raenest's own blog; checked Nov 18 and still open.",
-      "title": "Raenest Global Bounty, $13,000 USDC for writing, video or animation on stablecoin money",
-      "type": "Bounty",
-      "url": "https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation/"
     },
     {
       "deadline": "",
