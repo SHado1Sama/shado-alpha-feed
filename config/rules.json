@@ -181,7 +181,11 @@
     "X Layer",
     "Meta",
     "Vayu",
-    "X Pay"
+    "X Pay",
+    "MoonPay",
+    "MoneyHash",
+    "Emirates NBD",
+    "AgentPay402"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -430,6 +434,10 @@
     "X Layer": "Privacy",
     "Meta": "AI",
     "Vayu": "AI",
-    "X Pay": "Agentic Wallet"
+    "X Pay": "Agentic Wallet",
+    "MoonPay": "Agentic Wallet",
+    "MoneyHash": "Agentic Wallet",
+    "Emirates NBD": "Agentic Wallet",
+    "AgentPay402": "Agentic Wallet"
   }
 }
