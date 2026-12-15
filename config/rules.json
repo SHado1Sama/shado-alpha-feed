@@ -188,7 +188,10 @@
     "AgentPay402",
     "Hush Your Money",
     "Nubank",
-    "Visa CLI"
+    "Visa CLI",
+    "Canton Network",
+    "Prava",
+    "Roundhouse AI"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -444,6 +447,9 @@
     "AgentPay402": "Agentic Wallet",
     "Hush Your Money": "Privacy",
     "Nubank": "Agentic Wallet",
-    "Visa CLI": "Agentic Wallet"
+    "Visa CLI": "Agentic Wallet",
+    "Canton Network": "Privacy",
+    "Prava": "Agentic Wallet",
+    "Roundhouse AI": "Agentic Wallet"
   }
 }

@@ -1,5 +1,7 @@
 {
-  "updated_at": "2026-12-15 11:59 UTC",
+  "updated_at": "2026-12-15 16:45 UTC",
   "auto_count": 52,
-  "total": 120
+  "total": 126,
+  "signals": 126,
+  "note": "Evening sweep Dec 15, 2026: added 6 manual signals (BNB Chain $65,000 Privacy Hackathon, Canton ML-DSA-65 TestNet today and MainNet Dec 19, zk.money ETH Invest merged unannounced, Prava Mastercard Agent Pay, Roundhouse x402 marketplace, Google Gemini agent checkout) and upgraded the auto Zama BNB card to a manual primary source card. Expired 0 signals older than 7 days. Money: added 3 (Monica Creator Challenge Season 2 opens Dec 16, BNB Chain Privacy Hackathon, Zama Season 6), retired 1 (Zama Season 5 closed Dec 15 12:59 WAT). Long Tail closes Dec 15 23:59 UTC, Canborsa submissions close Dec 16, both still open at run time."
 }
