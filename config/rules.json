@@ -185,7 +185,10 @@
     "MoonPay",
     "MoneyHash",
     "Emirates NBD",
-    "AgentPay402"
+    "AgentPay402",
+    "Hush Your Money",
+    "Nubank",
+    "Visa CLI"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -438,6 +441,9 @@
     "MoonPay": "Agentic Wallet",
     "MoneyHash": "Agentic Wallet",
     "Emirates NBD": "Agentic Wallet",
-    "AgentPay402": "Agentic Wallet"
+    "AgentPay402": "Agentic Wallet",
+    "Hush Your Money": "Privacy",
+    "Nubank": "Agentic Wallet",
+    "Visa CLI": "Agentic Wallet"
   }
 }

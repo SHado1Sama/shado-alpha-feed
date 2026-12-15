@@ -1,5 +1,7 @@
 {
-  "updated_at": "2026-12-14 16:40 UTC",
-  "auto_count": 53,
-  "total": 120
+  "updated_at": "2026-12-15 04:44 UTC",
+  "auto_count": 37,
+  "total": 115,
+  "signals": 115,
+  "note": "Morning sweep Dec 15, 2026: added 6 manual signals (Hush Your Money BCH privacy pools live, Midnight Nightmode Sig and Abyss, Zcash shielded pool emergency stop merged off, Nubank for Agents, Visa CLI invite removed, Bittensor post-quantum consensus Dec 17), corrected the Abstract cutoff to 17:00 UTC Dec 15, expired 11 signals older than 7 days. Aztec Tierra V6 Dec 14 reports re-verified as a republish of the Nov 3, 2026 announcement. Money: added 4 (Pollo Ambassador Program, BLOOM AI video contest, Sparkling Christmas Creator Campaign, Build Station Race Updates bounty), retired 4 closed listings (Corium, Anna AI Messenger, NEXTALE Award, Gate Square). Zama Season 5 and Long Tail close later Dec 15, retire next sweep."
 }
