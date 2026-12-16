@@ -1,7 +1,5 @@
 {
-  "updated_at": "2026-12-16 04:45 UTC",
-  "auto_count": 34,
-  "total": 112,
-  "signals": 112,
-  "note": "Morning sweep Dec 16, 2026: added 6 manual signals (Zcash Zebra 8.0.0 NU8 Dec 17, Miden wallet v1.19.5 private swap payback notes, zk.money split bill PostHog telemetry merged unannounced, GraceX private AI memory pre-seed, Binance bStocks BYD Pop Mart GigaDevice listing, SuperRare Primitive Pauses Dec 17). Expired 13 signals older than 7 days (all Dec 8) and removed 1 auto duplicate of the manual Zama BNB card. Money: added 1 (YeNo Creator Campaign $1,200 USDC top 10, closes Dec 25 23:59 UTC), retired 1 (Long Tail hackathon, build window ended Dec 15). Canborsa closes Dec 16, still listed. GraceX added to watched projects."
+  "updated_at": "2026-12-16 06:01 UTC",
+  "auto_count": 47,
+  "total": 120
 }
