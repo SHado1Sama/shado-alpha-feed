@@ -192,7 +192,9 @@
     "Canton Network",
     "Prava",
     "Roundhouse AI",
-    "GraceX"
+    "GraceX",
+    "Paygent",
+    "Shibarium"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -452,6 +454,8 @@
     "Canton Network": "Privacy",
     "Prava": "Agentic Wallet",
     "Roundhouse AI": "Agentic Wallet",
-    "GraceX": "Privacy"
+    "GraceX": "Privacy",
+    "Paygent": "Agentic Wallet",
+    "Shibarium": "Agentic Wallet"
   }
 }

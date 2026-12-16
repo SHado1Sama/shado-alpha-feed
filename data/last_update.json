@@ -1,5 +1,7 @@
 {
-  "updated_at": "2026-12-16 06:01 UTC",
-  "auto_count": 47,
-  "total": 120
+ "updated_at": "2026-12-16 16:45 UTC",
+ "auto_count": 47,
+ "total": 125,
+ "signals": 125,
+ "note": "Evening sweep Dec 16, 2026: added 6 manual signals (Ethereum Foundation OpenAC+ private credentials, zk.money Across Optimism and Polygon merged unannounced, Zcash shielding post-quantum coins merged, Miden NFT freeze and confiscation standards merged, Paygent Nigeria AI wallet launch, Shibarium first x402 payment). Expired 0 signals, removed 1 auto duplicate of the manual Zama BNB card. Money: added 0, retired 1 (Canborsa Road to 1 Million, submissions closed on the official page Dec 16). Paygent and Shibarium added to watched projects."
 }
