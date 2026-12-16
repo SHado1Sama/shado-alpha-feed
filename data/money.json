@@ -1,6 +1,23 @@
 {
   "opportunities": [
     {
+      "id": "yeno-creator-campaign-2026",
+      "title": "YeNo Creator Campaign, $1,200 USDC across the top 10 creators for up to three pieces, closes Dec 25 23:59 UTC",
+      "type": "Campaign",
+      "project": "YeNo",
+      "manual": true,
+      "published_at": "2026-12-16",
+      "deadline": "2026-12-25T23:59:00Z",
+      "url": "https://yeno.market/creators",
+      "reward_text": "Official YeNo creators page read live Dec 16, 2026: $1,200 USDC prize pool among the top 10 creators. Per rank split is not published on that page, so treat any split seen elsewhere as unverified",
+      "reward_usd_est": 1200,
+      "effort": "Medium",
+      "fit_score": 40,
+      "requirements": "Submit up to three pieces of original YeNo content, X posts, threads, videos, memes, education, market analysis or product walkthroughs, through the official creators page. YeNo official X posts say the campaign closes Dec 25, 2026 at 23:59 UTC (Dec 26, 00:59 WAT) and that bots, bought likes and AI generated posts are disqualified. No entry fee stated on the official page. YeNo is a Solana prediction market, so content must centre on that product",
+      "summary": "A real but crowded and off niche Campaign: 112 creators and 217 submissions were already reported on Nov 30, 2026, only the top 10 share the pool, and prediction market content sits outside the Privacy x AI core, so fit is scored low. Worth it only with a genuinely strong explainer angle, not as a volume play. This is a Campaign, never an ambassador program, whatever the separate ambassador mention in campaign posts suggests.",
+      "source": "Official YeNo creators page read live Dec 16, 2026 for pool and entry route, official @YeNoMarkets posts for the Dec 25, 2026 23:59 UTC close"
+    },
+    {
       "id": "monica-creator-challenge-season2-2026",
       "title": "Monica Creator Challenge Season 2, ₦30,000,000 pool for one short video on USDT to naira or bill payments, opens Dec 16, closes Jan 5",
       "type": "Campaign",
@@ -678,23 +695,6 @@
       "requirements": "Apply on the official GhostLabs partners page; applications are reviewed within 48 hours and approved partners get a unique code active at Stripe checkout. Share the free contract read and your code in your content. Attribution runs 30 days from first click or code use. Do not bid on GhostLabs brand terms in Google or X ads. No fee, deposit or purchase to apply or earn.",
       "published_at": "2026-12-02",
       "url": "https://ghostlabs.asia/partners.html",
-      "manual": true
-    },
-    {
-      "id": "superteam-coingecko-long-tail-hackathon",
-      "title": "Long Tail hackathon, $31,250 USDC plus CoinGecko API plans and Seeker phones for a Solana product in five tracks, to Dec 15",
-      "type": "Bounty",
-      "project": "CoinGecko API and Superteam (via Superteam Earn)",
-      "deadline": "2026-12-15T23:59:00Z",
-      "effort": "High",
-      "fit_score": 45,
-      "reward_text": "$31,250 in USDC plus CoinGecko API plans valued by CoinGecko at $90,432 and 8 Seeker phones, across five tracks and 25 winners, 5 per track. The Seeker Mobile Apps track pays $6,250 in USDC plus phones and plans: 1st $3,000 USDC plus 3 Seekers and a 1-year Analyst plan, 2nd $2,000 USDC plus 2 Seekers and a 1-year plan, 3rd $1,250 USDC plus 1 Seeker and a 1-year plan, 4th and 5th 1 Seeker plus a 6-month plan with no cash. Per-winner USDC split on the other four tracks is not stated on the listing. Contest, only placed entries are paid",
-      "reward_usd_est": null,
-      "source": "Superteam Earn hackathon page live-checked 2026-12-10 05:40 WAT: Submissions close in 5d 19h, build window 1 to 15 Dec, results 22 Dec",
-      "summary": "CoinGecko API and Superteam are running Long Tail, a two-week Solana hackathon from Dec 1 to Dec 15, 2026, now paying $31,250 in USDC plus CoinGecko API plans and 8 Seeker phones across five tracks with 5 winners each: analytics, data and media; AI agents that research, monitor, decide and act on live CoinGecko data; consumer apps, wallets and payment flows; trading and financial markets tools; and a Seeker Mobile Apps track for the Solana dApp Store added during the build window. Entries must be a working product that uses Solana, submitted on Superteam Earn with a public GitHub repository and a demo video of at most three minutes, and any screen showing the data must carry a Data by CoinGecko API credit. Every registered builder gets free CoinGecko Analyst plan access until Dec 31. Honest fit: the AI agents and analytics tracks match his beat and his way of building, directing AI tools to produce working products, and a Nigeria chapter exists on Superteam, but this is a builder contest, not a content bounty: a working Solana product against 25 paid places is a heavy lift, the API plan and phone values are stated values, not cash, Seeker identity checks apply before phone payouts, and a reskinned starter recipe is explicitly excluded from prizes.",
-      "requirements": "Register on the Superteam Earn Long Tail page and claim the free Analyst API access. Build a working product that uses Solana and CoinGecko API data in one of the five tracks. Submit on Superteam Earn before Dec 15, 2026, 23:59 UTC (Dec 16, 00:59 WAT) with a public GitHub repository, a demo video of at most three minutes, the role of the CoinGecko API and how the project uses Solana. Credit Data by CoinGecko API on data screens and never leak API keys. No fee, deposit or purchase to enter.",
-      "published_at": "2026-12-01",
-      "url": "https://superteam.fun/earn/hackathon/long-tail",
       "manual": true
     },
     {

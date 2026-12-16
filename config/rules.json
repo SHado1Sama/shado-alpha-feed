@@ -191,7 +191,8 @@
     "Visa CLI",
     "Canton Network",
     "Prava",
-    "Roundhouse AI"
+    "Roundhouse AI",
+    "GraceX"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -450,6 +451,7 @@
     "Visa CLI": "Agentic Wallet",
     "Canton Network": "Privacy",
     "Prava": "Agentic Wallet",
-    "Roundhouse AI": "Agentic Wallet"
+    "Roundhouse AI": "Agentic Wallet",
+    "GraceX": "Privacy"
   }
 }
