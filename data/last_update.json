@@ -1,7 +1,5 @@
 {
- "updated_at": "2026-12-17 04:45 UTC",
- "auto_count": 52,
- "total": 113,
- "signals": 113,
- "note": "Morning sweep Dec 17, 2026: added 6 manual signals (Zcash NU8 live on mainnet, Aztec hash-based rebuild, Flare Confidential Compute mainnet, MEGA Gray and Graphite, LayerZero Zero post-quantum roadmap, zk.money Card and app waitlist merged unannounced). Expired 13 signals older than 7 days. Money: added 1 (mySubwallet Creator Challenge Campaign, closes Dec 19), retired 0, Superteam listings checked still OPEN. Flare, Gray and LayerZero added to watched projects."
+  "updated_at": "2026-12-17 05:59 UTC",
+  "auto_count": 51,
+  "total": 120
 }
