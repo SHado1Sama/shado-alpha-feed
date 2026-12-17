@@ -1,6 +1,23 @@
 {
  "opportunities": [
   {
+   "id": "mysubwallet-creator-challenge-2026",
+   "title": "mySubwallet Creator Challenge, 3,000,000 naira across 23 creators for a 30 to 60 second video, closes Dec 19",
+   "type": "Campaign",
+   "project": "mySubwallet",
+   "manual": true,
+   "published_at": "2026-12-17",
+   "deadline": "2026-12-19",
+   "url": "https://x.com/MySubwallet_ng",
+   "reward_text": "Official @MySubwallet_ng challenge post: 3,000,000 naira to 23 creators, 1,000,000 for 1st, 600,000 for 2nd, 400,000 for 3rd and 50,000 each to 20 others, winners announced Dec 22, 2026",
+   "reward_usd_est": null,
+   "effort": "Low",
+   "fit_score": 65,
+   "requirements": "Follow mySubwallet on Facebook, Instagram, TikTok and X, create a 30 to 60 second video about mySubwallet, post it publicly, tag the official account and use #MySubWalletChallenge, with genuine engagement. Window Nov 19 to Dec 19, 2026, fake engagement means disqualification. No entry fee stated in the official post",
+   "summary": "A Nigeria-first Campaign with a short runway: two days left at listing, 23 paid places and a low production bar, but engagement counts, so a 2,500 follower page is chasing reach against bigger Nigerian creators and the product sits outside the Privacy x AI core. Worth one quick honest video only if it does not displace the Monica entry. This is a Campaign, not an ambassador program.",
+   "source": "Official @MySubwallet_ng challenge post read via mirror Dec 17, 2026: pool, split, Nov 19 to Dec 19 window, winners Dec 22"
+  },
+  {
    "id": "yeno-creator-campaign-2026",
    "title": "YeNo Creator Campaign, $1,200 USDC across the top 10 creators for up to three pieces, closes Dec 25 23:59 UTC",
    "type": "Campaign",

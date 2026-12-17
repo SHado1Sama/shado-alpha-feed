@@ -194,7 +194,10 @@
     "Roundhouse AI",
     "GraceX",
     "Paygent",
-    "Shibarium"
+    "Shibarium",
+    "Flare",
+    "Gray",
+    "LayerZero"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -456,6 +459,9 @@
     "Roundhouse AI": "Agentic Wallet",
     "GraceX": "Privacy",
     "Paygent": "Agentic Wallet",
-    "Shibarium": "Agentic Wallet"
+    "Shibarium": "Agentic Wallet",
+    "Flare": "Privacy",
+    "Gray": "AI",
+    "LayerZero": "Privacy"
   }
 }
