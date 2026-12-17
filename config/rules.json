@@ -197,7 +197,11 @@
     "Shibarium",
     "Flare",
     "Gray",
-    "LayerZero"
+    "LayerZero",
+    "Tresor AI",
+    "IoTeX",
+    "PayRam",
+    "Pine Labs"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -462,6 +466,10 @@
     "Shibarium": "Agentic Wallet",
     "Flare": "Privacy",
     "Gray": "AI",
-    "LayerZero": "Privacy"
+    "LayerZero": "Privacy",
+    "Tresor AI": "Privacy",
+    "IoTeX": "Privacy",
+    "PayRam": "Agentic Wallet",
+    "Pine Labs": "Agentic Wallet"
   }
 }

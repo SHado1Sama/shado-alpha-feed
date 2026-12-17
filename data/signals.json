@@ -1,6 +1,141 @@
 {
   "signals": [
     {
+      "id": "zkmoney-landing-attribution-analytics-merged-2026-12-17",
+      "title": "zk.money merges campaign attribution through signup, unannounced: approved labels and referring domain only, no person identifier",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "project": "Aztec",
+      "score": 82,
+      "manual": true,
+      "published_at": "2026-12-17",
+      "discovered_at": "2026-12-17",
+      "url": "https://github.com/aztec-labs-eng/zkmoney/pull/5498",
+      "source": "aztec-labs-eng/zkmoney PR #5498 body read Dec 17, 2026, merged Dec 17 12:00 UTC, no public announcement found",
+      "source_type": "github",
+      "summary": "zk.money merged richer acquisition analytics on Dec 17, 2026, unannounced. Approved utm_medium, utm_campaign and utm_content labels plus the referring domain now travel with source and channel on landing, signup and login events, so the team can tell which campaign or ad brought a signup. The guardrails are the story: wallet and API both check an approved list, unknown and first-party domains are omitted, no session or person identifier is added, timestamps stay hour-rounded, and there is no autocapture or session tracking. Honest state: merged code, not confirmed live for users, and the PR notes a rival source-category proposal exists in PR #5327.",
+      "angle": "Privacy products still need growth data, the question is how little they can collect. Teach the approved-list design in plain words, then ask what a private wallet should never measure, even in aggregate.",
+      "tags": [
+        "privacy",
+        "aztec",
+        "zk-money",
+        "analytics",
+        "unannounced"
+      ]
+    },
+    {
+      "id": "tresor-ai-confidential-inference-luxembourg-2026-12-17",
+      "title": "Tresor AI switches on its own confidential inference hardware in Luxembourg: enclaves plus a cryptographic receipt per request",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "project": "Tresor AI",
+      "score": 88,
+      "manual": true,
+      "published_at": "2026-12-17",
+      "discovered_at": "2026-12-17",
+      "url": "https://tresor.co/blog/tresor-confidential-ai-infrastructure-luxembourg",
+      "source": "Tresor AI press release read Dec 17, 2026, published Dec 17, 2026",
+      "source_type": "project blog",
+      "summary": "Tresor AI said its own confidential AI inference capacity in Luxembourg is live on Dec 17, 2026, available immediately in Tresor Chat and the Tresor Router API for applications and agents. Requests run in hardware-protected enclaves designed so even Tresor and its operators cannot see customer data, and each request gets a cryptographic receipt as evidence it ran in the expected environment. Partner-operated capacity in Europe and the US stays available beside the new own hardware. Honest state: live per the company, first-in-Luxembourg is its own belief from its market research, and enclaves do not protect a compromised laptop or a misused answer.",
+      "angle": "Use their own line as the lesson: we will not look is a policy, we cannot look is architecture. Then ask readers what proof they would want before sending a contract or client file to an AI.",
+      "tags": [
+        "privacy",
+        "confidential-ai",
+        "inference",
+        "enclave",
+        "tresor"
+      ]
+    },
+    {
+      "id": "iotex-post-quantum-proposals-merged-2026-12-17",
+      "title": "IoTeX merges all five post-quantum proposals IIP-63 to IIP-67: pure-hash block signing and an opt-in vault, mainnet target March 2027",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "project": "IoTeX",
+      "score": 86,
+      "manual": true,
+      "published_at": "2026-12-17",
+      "discovered_at": "2026-12-17",
+      "url": "https://en.theblockbeats.news/flash/383296",
+      "source": "BlockBeats flash read Dec 17, 2026, published Dec 17 01:37 UTC, reporting the official IoTeX announcement; IoTeX blog roadmap Dec 4, 2026 gives the proposal detail",
+      "source_type": "news",
+      "summary": "IoTeX announced on Dec 17, 2026 that its five post-quantum and post-AI proposals, IIP-63 through IIP-67, have all been merged, targeting end-to-end post-quantum infrastructure on mainnet by the end of March 2027. The four paths are quantum-safe node connections already underway with no hard fork, pure-hash block signing under IIP-66, an opt-in quantum-safe vault for staked IOTX plus one-click wallet upgrades keeping the same 0x address under IIP-64 and IIP-65, and BunkerNet, a zero-value testnet where cryptographers and AI red teams try to break new algorithms before mainnet. Honest state: specifications merged and public, protections not yet live, holders need take no action and every user upgrade is opt-in.",
+      "angle": "Contrast with Zcash the same day: one chain switched protection on, another merged the full blueprint. Teach the three laws, especially never let one broken algorithm take down the whole chain, then ask which approach readers trust more.",
+      "tags": [
+        "privacy",
+        "iotex",
+        "post-quantum",
+        "governance"
+      ]
+    },
+    {
+      "id": "payram-x402-agent-payments-3-14-2026-12-17",
+      "title": "PayRam 3.14 lets AI agents pay any payment link over x402 in USDC on Base, straight to the merchant with no facilitator",
+      "category": "Agentic Wallet",
+      "type": "Project Watch",
+      "project": "PayRam",
+      "score": 84,
+      "manual": true,
+      "published_at": "2026-12-17",
+      "discovered_at": "2026-12-17",
+      "url": "https://payram.com/releases",
+      "source": "PayRam release notes read Dec 17, 2026, PayRam 3.14 dated Dec 17, 2026",
+      "source_type": "project blog",
+      "summary": "PayRam Core v3.14.0 shipped Dec 17, 2026 and every payment link on the self-hosted gateway now answers x402, so an AI agent pays by itself in USDC on Base directly to the merchant deposit addresses with no facilitator in the middle. The same release adds a built-in MCP server so Claude Code, Claude Desktop, Cursor or VS Code can ask who paid today or create a payment link, with no agent key able to move money, plus sealed secrets and payout checks before signing. Honest state: released software merchants must install and update to, and the release itself warns to back up the database and keys and let pending payouts finish first.",
+      "angle": "The checkout is becoming an API an agent can settle alone. Teach x402 in one line, then ask who should hold the keys when the buyer is software, the merchant, the agent, or nobody in the middle at all.",
+      "tags": [
+        "agentic-wallet",
+        "x402",
+        "payments",
+        "payram",
+        "mcp"
+      ]
+    },
+    {
+      "id": "pine-labs-staq-wallet-agent-payments-2026-12-15",
+      "title": "Pine Labs opens Staq Wallet waitlist in India: prepaid agent wallet, one-time exact-amount credential, user approves every payment",
+      "category": "Agentic Wallet",
+      "type": "Project Watch",
+      "project": "Pine Labs",
+      "score": 85,
+      "manual": true,
+      "published_at": "2026-12-15",
+      "discovered_at": "2026-12-17",
+      "url": "https://www.pinelabs.com/blog/introducing-pine-labs-staq-wallet-ai-agent-payments",
+      "source": "Pine Labs blog read Dec 17, 2026; announcement dated Dec 15, 2026 in same-week reporting of the launch",
+      "source_type": "project blog",
+      "summary": "Pine Labs introduced Staq Wallet, a prepaid wallet an AI agent can pay from at online stores across India, with early access opening through a phased waitlist. The user loads funds by UPI first, connects each agent with its own spending limit, and the agent receives a one-time credential for the exact checkout amount that expires in minutes and never sees the bank account, UPI ID or card. Every payment still needs user approval in the app, merchants change nothing, and agent integrations with leading platforms are planned from early 2027. Honest state: waitlist and phased access, no named agent partners or fees published yet.",
+      "angle": "A budget, never the bank details, is the cleanest agent-wallet rule yet. Compare it with the Nigeria Paygent launch on the board, then ask whether approval on every payment kills the convenience agents promise.",
+      "tags": [
+        "agentic-wallet",
+        "pine-labs",
+        "india",
+        "payments"
+      ]
+    },
+    {
+      "id": "binance-alpha-ethgas-gwei-airdrop-wave3-2026-12-17",
+      "title": "Binance Alpha opens third ETHGas GWEI airdrop wave: 241 Alpha Points to claim 3,100 GWEI, threshold drops 5 points every 5 minutes",
+      "category": "Launches & Airdrops",
+      "type": "Launch",
+      "project": "Binance",
+      "score": 76,
+      "manual": true,
+      "published_at": "2026-12-17",
+      "discovered_at": "2026-12-17",
+      "url": "https://www.feixiaohao.com/en/news/15971028.html",
+      "source": "Feixiaohao report read Dec 17, 2026, published Dec 17 10:05 UTC, citing the official Binance announcement; Binance Wallet X post the same morning set the 241 point threshold for the 10:00 UTC claim opening",
+      "source_type": "news",
+      "summary": "Binance Alpha launched the third wave of its ETHGas (GWEI) airdrop on Dec 17, 2026. Users holding at least 241 Binance Alpha Points can claim 3,100 GWEI on the Alpha event page, claiming costs 15 Alpha Points, and if rewards remain the threshold drops automatically by 5 points every 5 minutes. Claims must be confirmed on the event page within 24 hours or the entitlement is forfeited. Honest state: points-gated and first come, meeting the threshold does not guarantee an allocation, and no token value is stated in the announcement.",
+      "angle": "Points are becoming a currency you spend to claim. Teach the falling threshold mechanic simply, then ask whether 15 points for an unpriced claim is a fair trade or a trap for farmers.",
+      "tags": [
+        "binance",
+        "alpha",
+        "airdrop",
+        "gwei"
+      ]
+    },
+    {
       "id": "zcash-nu8-live-mainnet-2026-12-17",
       "title": "Zcash NU8 is live on mainnet at block 3,685,000: post-quantum transparent addresses switch on, Sapling closes to new deposits",
       "category": "Privacy",
