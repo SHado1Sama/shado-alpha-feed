@@ -201,7 +201,10 @@
     "Tresor AI",
     "IoTeX",
     "PayRam",
-    "Pine Labs"
+    "Pine Labs",
+    "Darkbloom",
+    "MoneyGram",
+    "Stellar"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -470,6 +473,9 @@
     "Tresor AI": "Privacy",
     "IoTeX": "Privacy",
     "PayRam": "Agentic Wallet",
-    "Pine Labs": "Agentic Wallet"
+    "Pine Labs": "Agentic Wallet",
+    "Darkbloom": "Privacy",
+    "MoneyGram": "Privacy",
+    "Stellar": "Privacy"
   }
 }
