@@ -2393,6 +2393,106 @@
       "discovered_at": "2026-12-19",
       "manual": false,
       "tags": []
+    },
+    {
+      "id": "auto-zama-release-sdk-v4-0-0-alpha-18",
+      "title": "Zama release: sdk v4.0.0-alpha.18",
+      "project": "Zama",
+      "source": "GitHub Project Watch",
+      "source_type": "github",
+      "url": "https://github.com/zama-ai/sdk/releases/tag/v4.0.0-alpha.18",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "summary": "v4.0.0-alpha.18. ## [4.0.0-alpha.18](https://github.com/zama-ai/sdk/compare/v4.0.0-alpha.17...v4.0.0-alpha.18) (2026-12-18)\n\n### Features\n\n- **sdk:** list confidential tokens from the token list and read upgraded registries ([#1110](https://github.com/zama-ai/sdk/issues/1110)) ([1571b07]())\n",
+      "angle": "",
+      "score": 78,
+      "published_at": "2026-12-18",
+      "discovered_at": "2026-12-19",
+      "manual": false,
+      "tags": [
+        "zama",
+        "release"
+      ]
+    },
+    {
+      "id": "auto-arcium-dev-activity-blackthorn-transparency",
+      "title": "Arcium dev activity: blackthorn-transparency",
+      "project": "Arcium",
+      "source": "GitHub Project Watch",
+      "source_type": "github",
+      "url": "https://github.com/arcium-hq/blackthorn-transparency",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "summary": "Blackthorn's public log: every gateway policy and party roster the hosted API runs, signed into Sigstore's transparency log",
+      "angle": "",
+      "score": 70,
+      "published_at": "2026-12-12",
+      "discovered_at": "2026-12-19",
+      "manual": false,
+      "tags": [
+        "arcium",
+        "development"
+      ]
+    },
+    {
+      "id": "auto-miden-release-wallet-v1-19-5",
+      "title": "Miden release: wallet v1.19.5",
+      "project": "Miden",
+      "source": "GitHub Project Watch",
+      "source_type": "github",
+      "url": "https://github.com/0xMiden/wallet/releases/tag/v1.19.5",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "summary": "v1.19.5. - [FIX][all] Keep the Unlock button stationary when an incorrect password message is shown.\n- [FEAT][all] Show the number of previous sends and a \"Last sent\" badge on Send's recent recipients.\n- [FIX][all] Show the Earn deposit's quoted credit, minimum and route fee on the review, and refuse a deposit that the market would credit below that minimum (#1350).\n- [CHANGE][",
+      "angle": "",
+      "score": 78,
+      "published_at": "2026-12-15",
+      "discovered_at": "2026-12-19",
+      "manual": false,
+      "tags": [
+        "miden",
+        "release"
+      ]
+    },
+    {
+      "id": "auto-aztec-release-barretenberg-v7-0-0-nightly-20261219",
+      "title": "Aztec release: barretenberg v7.0.0-nightly.20261219",
+      "project": "Aztec",
+      "source": "GitHub Project Watch",
+      "source_type": "github",
+      "url": "https://github.com/AztecProtocol/barretenberg/releases/tag/v7.0.0-nightly.20261219",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "summary": "v7.0.0-nightly.20261219. Release v7.0.0-nightly.20261219 — see https://github.com/AztecProtocol/aztec-packages/commits/e999dfc7ded7591a8778c03c6b2dd10a165d28b9",
+      "angle": "",
+      "score": 78,
+      "published_at": "2026-12-19",
+      "discovered_at": "2026-12-19",
+      "manual": false,
+      "tags": [
+        "aztec",
+        "release"
+      ]
+    },
+    {
+      "id": "auto-midnight-release-midnight-reserve-contracts-prototype-decent",
+      "title": "Midnight release: midnight-reserve-contracts prototype.decentralization.1",
+      "project": "Midnight",
+      "source": "GitHub Project Watch",
+      "source_type": "github",
+      "url": "https://github.com/midnightntwrk/midnight-reserve-contracts/releases/tag/prototype.decentralization.1",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "summary": "Q4 Decentralization Prototype. This release captures prototype contracts for decentralization that were used for demo.",
+      "angle": "",
+      "score": 78,
+      "published_at": "2026-12-18",
+      "discovered_at": "2026-12-19",
+      "manual": false,
+      "tags": [
+        "midnight",
+        "release"
+      ]
     }
   ]
 }
