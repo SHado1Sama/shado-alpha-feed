@@ -1,5 +1,7 @@
 {
-  "updated_at": "2026-12-19 16:58 UTC",
-  "auto_count": 53,
-  "total": 120
+  "updated_at": "2026-12-19 16:45 UTC",
+  "auto_count": 42,
+  "total": 122,
+  "signals": 122,
+  "note": "Evening sweep Dec 19, 2026: added 6 manual signals (Shielded CSV mainnet demo, Base Post-Quantum Working Group, Fhenix CoFHE exploit report, Arcium Blackthorn tiers, Anthropic FlashProve update, NEAR AI uncensored DeepSeek). Expired 0, removed 4 auto duplicates of manual cards, Canton card updated to confirmed live Dec 19. Money: added TermiX x Kaito Katalyst Campaign and Nylum Video Contest, retired none, mySubwallet closes Dec 19 with winners Dec 22 so retire next run. Held: Railgun BLS12 and HeyElsa and Binary Jolt still no captured primary post URL after direct hunt, Prime Intellect INTELLECT-4 Dec 18 and Binance sanctions restriction Dec 18 and PrePunks naming Dec 18 held for next run, o1.exchange claim window closed. Shielded CSV, Base and NEAR AI added to watched projects."
 }

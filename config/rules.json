@@ -209,7 +209,10 @@
     "Tether",
     "Bittensor",
     "Blockstream",
-    "Ledger"
+    "Ledger",
+    "Shielded CSV",
+    "Base",
+    "NEAR AI"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -485,6 +488,8 @@
     "Circle": "Privacy",
     "Tether": "AI",
     "Blockstream": "Privacy",
-    "Ledger": "Privacy"
+    "Ledger": "Privacy",
+    "Shielded CSV": "Privacy",
+    "Base": "Privacy"
   }
 }

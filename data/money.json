@@ -1,6 +1,40 @@
 {
   "opportunities": [
     {
+      "id": "termix-kaito-katalyst-creator-campaign-2026",
+      "title": "TermiX x Kaito Katalyst Creator Campaign, 0.24% of token supply for top 450 creators, paid at TGE",
+      "type": "Campaign",
+      "project": "TermiX",
+      "manual": true,
+      "published_at": "2026-12-19",
+      "deadline": null,
+      "url": "https://www.agent.family/campaigns/kaito-katalyst",
+      "reward_text": "Official TermiX campaign page read Dec 19, 2026: 0.30% of total token supply set aside, 0.24% to creators who rank and 0.06% to Kaito stakers, 450 creators paid, English bracket top 150 for 40% of the creator pool. Rewards are 100% unlocked at TGE and paid in a single payout after the campaign ends, not epoch by epoch. Token is unlaunched with no TGE date on the page, so dollar value is speculative and unstated",
+      "reward_usd_est": 0,
+      "effort": "Medium",
+      "fit_score": 48,
+      "requirements": "Publish original TermiX content on X only, join the campaign on Kaito Katalyst and submit post links to the current epoch, up to 10 submissions per epoch with the best 6 counted. Long-form posts, hands-on reviews, tutorials, demo videos and honest critical content score. Page schedule is stale, it still lists winners announced Nov 23, 2026, while the header says Live and cadence is 30-day epochs until TGE, so confirm the current epoch on Kaito before posting. No entry fee, deposit or token purchase stated on the official page. Caution from reports: TermiX had a Dec 6, 2026 security incident in its Quant skills distribution, content posting needs no wallet interaction with the product",
+      "summary": "A Campaign, not an ambassador program. AI agents hiring agents fits the Privacy x AI page and everyone is re-ranked at the end, so a late start is not fatal. Honest limits: pay is an unlaunched token with no date or dollar value, ranking rewards measured performance against larger accounts, and the official schedule needs reconfirming on Kaito.",
+      "source": "Official TermiX campaign page live and read Dec 19, 2026: 0.30% of supply, 450 paid creators, 30-day epochs until TGE, single payout after campaign ends"
+    },
+    {
+      "id": "nylum-video-contest-2026",
+      "title": "Nylum Video Contest, 2,500 USDC across 5 creators for an original video, results Dec 22",
+      "type": "Campaign",
+      "project": "Nylum",
+      "manual": true,
+      "published_at": "2026-12-14",
+      "deadline": "2026-12-22",
+      "url": "https://x.com/Nylum_xyz/status/2132601062108369384",
+      "reward_text": "Official @Nylum_xyz post Dec 14, 2026, read via mirror Dec 19, 2026: 2,500 USDC total, 5 best creators get 500 USDC each, paid before mint, results announced Dec 22, 2026. No entry deadline stated, so entries effectively close before results",
+      "reward_usd_est": 2500,
+      "effort": "Medium",
+      "fit_score": 38,
+      "requirements": "Create any original video about Nylum, edits, memes, AI or explainers, post it on X, tag @Nylum_xyz and add #NYLUMcreators. Original content only, unlimited entries with the best one counting, winners picked by the Nylum team on creativity, quality and reach. No entry fee, deposit or token purchase stated in the post",
+      "summary": "A time-boxed video Campaign, not an ambassador program. Video craft suits a 2,500 follower page, but only 5 winners and reach in the judging hurt, and Nylum is a pre-mint AI agents project with a thin public footprint, so payment credibility is unproven. Three days left at sweep time.",
+      "source": "Official @Nylum_xyz post Dec 14, 2026 22:18 UTC, read via X mirror Dec 19, 2026: 5 winners, 500 USDC each, results Dec 22, 2026"
+    },
+    {
       "id": "binance-wallet-christmas-video-campaign-2026",
       "title": "Binance Wallet Christmas Video Creation Campaign, top 3 videos win 1 BNB each and 10 share 2 BNB, ends Dec 31",
       "type": "Campaign",
