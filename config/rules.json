@@ -207,7 +207,9 @@
     "Stellar",
     "Circle",
     "Tether",
-    "Bittensor"
+    "Bittensor",
+    "Blockstream",
+    "Ledger"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -426,7 +428,7 @@
     "Noah": "Agentic Wallet",
     "Catena": "Agentic Wallet",
     "Cloudflare": "Privacy",
-    "Coinbase": "Privacy",
+    "Coinbase": "Agentic Wallet",
     "BNB Chain": "Privacy",
     "Polygon": "Privacy",
     "Binance": "Privacy",
@@ -481,6 +483,8 @@
     "MoneyGram": "Privacy",
     "Stellar": "Privacy",
     "Circle": "Privacy",
-    "Tether": "AI"
+    "Tether": "AI",
+    "Blockstream": "Privacy",
+    "Ledger": "Privacy"
   }
 }
