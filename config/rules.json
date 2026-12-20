@@ -212,7 +212,9 @@
     "Ledger",
     "Shielded CSV",
     "Base",
-    "NEAR AI"
+    "NEAR AI",
+    "Scroll",
+    "Ginger Wallet"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -490,6 +492,8 @@
     "Blockstream": "Privacy",
     "Ledger": "Privacy",
     "Shielded CSV": "Privacy",
-    "Base": "Privacy"
+    "Base": "Privacy",
+    "Scroll": "Privacy",
+    "Ginger Wallet": "Privacy"
   }
 }
