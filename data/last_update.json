@@ -1,7 +1,5 @@
 {
-  "updated_at": "2026-12-20 16:45 UTC",
-  "auto_count": 41,
-  "total": 123,
-  "signals": 123,
-  "note": "Evening sweep Dec 20, 2026: added 3 manual signals (Solana edgenet post-quantum test cluster, Scroll SCR migration to Ethereum, zk.money backup passkey sign-in merged unannounced with search dock production flag). Expired 0 signals, earliest published Dec 13, 2026. Money: nothing new passed, sqrtDAO held because its form says applications closed Nov 30, 2026 against the X post Dec 31 date, Utorg held with no primary program page found, AKOOL closes Dec 20 and was still open when read. Held Anthropic zero data retention for lack of a primary announcement page."
+  "updated_at": "2026-12-20 17:40 UTC",
+  "auto_count": 50,
+  "total": 120
 }
