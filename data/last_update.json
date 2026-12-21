@@ -1,5 +1,7 @@
 {
-  "updated_at": "2026-12-20 21:31 UTC",
+  "updated_at": "2026-12-21 04:55 UTC",
   "auto_count": 51,
-  "total": 120
+  "total": 121,
+  "signals": 121,
+  "note": "Morning sweep Dec 21, 2026: added 6 manual signals (Midnight MIP-0036 X-Wing draft merged, OpenAI EIM1 goal drift preliminary report, Gemini Zcash PQ withdrawals, Virtuals Weekly private inference and MCP terminals, Tempo checkout-bench, ERC-8556 PQ privacy pool draft). Expired 5 Dec 13 signals. Money: added 4 (PicLumen Campaign, Gladia Creator Platform, Wizstar Campaign closing today, FlovaAI Campaign with like gates stated), retired AKOOL closed Dec 20, RollerCoin corrected to Week 52, Superteam Ukraine deadline field fixed to Dec 22 22:59 WAT. Held Railgun BLS12 and NEAR PEARL for lack of a primary source, HeyElsa Kaito held, Fish Audio closes Dec 21 18:00 WAT retire next run."
 }
