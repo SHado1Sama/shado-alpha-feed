@@ -216,7 +216,8 @@
     "Scroll",
     "Ginger Wallet",
     "Tempo",
-    "OpenGradient"
+    "OpenGradient",
+    "Samsung Wallet"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -498,6 +499,7 @@
     "Scroll": "Privacy",
     "Ginger Wallet": "Privacy",
     "Tempo": "Agentic Wallet",
-    "OpenGradient": "Privacy"
+    "OpenGradient": "Privacy",
+    "Samsung Wallet": "Agentic Wallet"
   }
 }

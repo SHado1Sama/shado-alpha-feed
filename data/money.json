@@ -1,6 +1,40 @@
 {
   "opportunities": [
     {
+      "id": "marcus-creator-program-2026",
+      "title": "Marcus Creator Program, $200 per approved post at 5,000 views in 7 days up to $10,000, no follower minimum, Nigeria payout via Dub unverified",
+      "type": "Creator Platform",
+      "project": "Marcus",
+      "manual": true,
+      "published_at": "2026-12-21",
+      "deadline": null,
+      "url": "https://www.heymarcus.ai/en_us/creators/",
+      "reward_text": "Official Marcus creators page read Dec 21, 2026: 5,000 to 19,999 views pays $200, 20,000 to 59,999 pays $600, 60,000 to 149,999 pays $1,500, 150,000 to 499,999 pays $5,000, 500,000 plus pays $10,000. Each approved post earns one cash payout on verified organic views after 7 days, paid through Dub. Free to join, no follower minimum, up to 8 eligible posts a month at least 3 days apart",
+      "reward_usd_est": 200,
+      "effort": "Medium",
+      "fit_score": 55,
+      "requirements": "Apply on the official creators page, no deadline stated. Posts must show real Marcus output from your own workspace, a free trial is offered on the page and whether a paid plan is needed is not confirmed, and paid partnership disclosure is required. The page says creators must be in a country where Dub supports payouts, and Nigeria eligibility could not be verified from the Dub help page read Dec 21, 2026, so confirm Dub onboarding accepts Nigeria before making content. No fee, deposit or token purchase to apply stated.",
+      "summary": "A Creator Platform paid per post by reach, not an ambassador program. Pay follows the post, not the audience size, so one strong AI agent demo only needs 5,000 impressions in 7 days for the first $200 tier, plausible but not guaranteed at 2,500 followers. Honest limits: real product output is required, the higher tiers need reach far beyond the page today, and Nigeria payout is the open question to settle first.",
+      "source": "Official Marcus creators page read Dec 21, 2026: $200 at 5,000 views in 7 days, up to $10,000, free to join, paid through Dub"
+    },
+    {
+      "id": "sqrtdao-ambassador-round1-2026",
+      "title": "sqrtDAO Ambassador Program Round 1, up to 1,000 USDT commission per introduced token launch project, apply by Dec 31",
+      "type": "Ambassador Program",
+      "project": "sqrtDAO",
+      "manual": true,
+      "published_at": "2026-11-27",
+      "deadline": "2026-12-31",
+      "url": "https://x.com/sqrtDAO/status/2126399044876673076",
+      "reward_text": "Official @sqrtDAO post Nov 27, 2026, read Dec 21, 2026: introduce sqrtDAO to projects planning a token launch, and when a project you bring in runs its distribution with sqrtDAO you earn a commission of up to 1,000 USDT. Round 1 budget is 5,000 USDT, paid in USDT when the first epoch of their distribution closes. The commission formula beyond up to 1,000 USDT is not stated",
+      "reward_usd_est": null,
+      "effort": "High",
+      "fit_score": 35,
+      "requirements": "Apply by Dec 31, 2026 through the form linked in the official post, no clock time stated, no KYC, open worldwide, no follower minimum, no fee. Program goes live Jan 1, 2027 and Round 1 runs to Feb 14, 2027. Pay depends entirely on introducing a token launch project that actually runs a distribution.",
+      "summary": "A genuine Ambassador Program, commission based, not a content bounty. Honest fit is low for a 2,500 follower creator page: there is no pay for posts, and the 1,000 USDT ceiling needs project side introductions that may not be in reach. Listed because it is official, free to apply, and the apply window closes Dec 31.",
+      "source": "Official @sqrtDAO post Nov 27, 2026 read Dec 21, 2026: up to 1,000 USDT per introduced project, 5,000 USDT Round 1 budget, apply by Dec 31"
+    },
+    {
       "id": "piclumen-happywan-video-contest-2026",
       "title": "PicLumen x HappyWan AI Video Contest Campaign, $2,250 cash across 4 cash places, closes Jan 14 16:59 WAT",
       "type": "Campaign",
@@ -237,23 +271,6 @@
       "requirements": "Make an original 15 to 60 second fictional Santa audition generated with Kling 4.0 inside Magnific, at least 720p in 9:16 or 16:9, post publicly on Instagram, X, TikTok, YouTube or LinkedIn with #SantaByMagnific tagging Magnific and Kling and stating it is a contest entry, then submit in Magnific before Dec 25, 2026. The rules give no cutoff hour, so enter by Dec 24. No contest fee is stated and no winner pays a fee to claim, but generating with Kling 4.0 inside Magnific may use plan credits, so confirm credit cost before starting. Judging is originality, storytelling, technical quality and brief fit at 25 percent each.",
       "summary": "A judged AI film Campaign where follower count does not count, which suits a small page with real video craft, and the prize is large. Honest limits: only three people get paid, the film must be made with Kling 4.0 inside Magnific and may consume paid credits, and a Santa audition sits outside the Privacy x AI core. A craft lottery worth one strong entry only if credits are already available. This is a Campaign, not an ambassador program.",
       "source": "Magnific official Santa Auditions rules read Dec 18, 2026: contest Dec 4 to 25, 2026, $50,000 across 3 cash prizes, judging excludes public engagement"
-    },
-    {
-      "id": "fish-audio-christmas-holiday-host-2026",
-      "title": "Fish Audio Christmas Holiday Host Campaign, $1,000 cash across 10 winners for a 15 to 30 second avatar video, closes Dec 21 18:00 WAT",
-      "type": "Campaign",
-      "project": "Fish Audio",
-      "manual": true,
-      "published_at": "2026-12-10",
-      "deadline": "2026-12-21T17:00:00Z",
-      "url": "https://fish.audio/contests/christmas-holiday-host/?tab=rules",
-      "reward_text": "Official Fish Audio rules read Dec 18, 2026: 10 prizes of $100 USD cash each, $1,000 total, 6 main category awards and 4 special awards, one prize per person. No purchase or payment is necessary to enter or win",
-      "reward_usd_est": 1000,
-      "effort": "Low",
-      "fit_score": 45,
-      "requirements": "Make a 15 to 30 second Christmas or holiday video presented by a Fish Avatar host using Fish Audio creative tools, share it on Fish Audio, publish on X or Instagram tagging @FishCreativeHQ on X, and open a post in the official Discord contest forum with the social link before Dec 21, 2026 12:00 PM ET (18:00 WAT). Trial credits can be applied for until Dec 19, 2026. Judging is creativity, originality and quality, with Best Influencer decided by most likes.",
-      "summary": "A short runway Campaign with ten paid places, no purchase necessary and trial credits available, so the entry cost can stay at zero. Honest limits: the prize is $100, the avatar holiday format is off brand for a Privacy x AI page, and one award rewards likes. Worth a quick entry only as a tool test, not as a content pillar. This is a Campaign, not an ambassador program.",
-      "source": "Fish Audio official contest rules read Dec 18, 2026: Dec 10 to 21, 2026, $1,000 across 10 winners, no purchase necessary, trial credits to Dec 19"
     },
     {
       "id": "tokenpocket-holiday-creator-challenge-2026",
