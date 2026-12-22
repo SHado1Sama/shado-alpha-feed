@@ -217,7 +217,9 @@
     "Ginger Wallet",
     "Tempo",
     "OpenGradient",
-    "Samsung Wallet"
+    "Samsung Wallet",
+    "x402 Foundation",
+    "Utorg"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -500,6 +502,8 @@
     "Ginger Wallet": "Privacy",
     "Tempo": "Agentic Wallet",
     "OpenGradient": "Privacy",
-    "Samsung Wallet": "Agentic Wallet"
+    "Samsung Wallet": "Agentic Wallet",
+    "x402 Foundation": "Agentic Wallet",
+    "Utorg": "Agentic Wallet"
   }
 }
