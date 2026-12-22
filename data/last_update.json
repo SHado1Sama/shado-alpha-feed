@@ -1,7 +1,5 @@
 {
-  "updated_at": "2026-12-22 04:45 UTC",
-  "auto_count": 28,
-  "total": 109,
-  "signals": 109,
-  "note": "Morning sweep Dec 22, 2026: added 6 manual signals (Aztec PQ WHIR demo live, zk.money one transaction exits and verified fixes merged, OtterSec Zcash consensus bugs disclosed fixed, Miden v1 rc.2 public logs, Anthropic Claude Opus and Sonnet 5.6 live, x402 NEAR Intents cross-chain spec). Expired 17 signals published Dec 14 or earlier. Money: added 3 (Utorg Ambassador Program fit 45 Nigeria eligibility unstated, AdaL Holiday Remix Campaign fit 42 closes Dec 23 17:59 WAT, PixAI Christmas Campaign fit 38 gift cards not cash), corrected Wizstar deadline conflict to recheck Dec 23, retired none. Shown not slotted: OpenAI Voyager GPT-Ada gated preview, Binance six USDC TradFi perpetuals Dec 23, zk.money Wrapped merged Dec 21. Held Railgun BLS12 (railgun.org, gov.railgun.org, GitHub checked, no primary), NEAR PEARL and Meituan Xiaomei for primary source. Nylum results due Dec 22, Superteam Ukraine closes Dec 22 22:59 WAT."
+  "updated_at": "2026-12-22 05:54 UTC",
+  "auto_count": 48,
+  "total": 120
 }
