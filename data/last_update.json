@@ -1,5 +1,7 @@
 {
-  "updated_at": "2026-12-22 16:42 UTC",
-  "auto_count": 47,
-  "total": 120
+  "updated_at": "2026-12-22 16:43 UTC",
+  "auto_count": 39,
+  "total": 126,
+  "signals": 126,
+  "note": "Evening sweep Dec 22, 2026: added 6 manual signals (Arcium devnet post-quantum mainnet Jan 11, Vitalik private account abstraction draft, Zama confidential tokens live in Utila, Meta Muse Network encrypted agent to agent Dec 21, DeepMind security oversight agent Dec 21, ZKsync Airbender Prime emergency upgrade). Expired 0 signals, oldest Dec 15 is 7 days not over. Money: added 2 (Topview HappyWan Campaign fit 42 closes Jan 11 00:59 WAT official page caveat, DevAssistant Earn Creator Platform fit 36 rates unpublished Wise Nigeria unconfirmed), retired Nylum Video Contest results day Dec 22 entry over, corrected AirdropBuzz new entrant verification and OKX Orbit auto synced X posts at reduced weight. Shown not slotted: Aragon PQ multisig, Litecoin MWEB exit plan, BAS Credit, Binance Alpha Unibase UB, Binance bStocks collateral, Checkout Twin, zk.money escrow fallback removal merged Dec 22. Held Railgun BLS12, NEAR PEARL, Meituan Xiaomei, Midnight CD audit, Privacy Pools v2 for primary source. Superteam Ukraine closes Dec 22 22:59 WAT retire next run, Wizstar and AdaL and Emergent recheck Dec 23."
 }
