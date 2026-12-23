@@ -219,7 +219,8 @@
     "OpenGradient",
     "Samsung Wallet",
     "x402 Foundation",
-    "Utorg"
+    "Utorg",
+    "Alloc Init"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -504,6 +505,7 @@
     "OpenGradient": "Privacy",
     "Samsung Wallet": "Agentic Wallet",
     "x402 Foundation": "Agentic Wallet",
-    "Utorg": "Agentic Wallet"
+    "Utorg": "Agentic Wallet",
+    "Alloc Init": "Privacy"
   }
 }
