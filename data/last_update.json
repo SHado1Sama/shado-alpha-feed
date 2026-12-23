@@ -1,5 +1,7 @@
 {
-  "updated_at": "2026-12-23 13:40 UTC",
-  "auto_count": 48,
-  "total": 120
+  "updated_at": "2026-12-23 16:43 UTC",
+  "auto_count": 41,
+  "total": 126,
+  "signals": 126,
+  "note": "Evening sweep Dec 23, 2026: added 6 manual signals (Zcash Sapling pause proposal Jan 12, polls Dec 23 to Jan 5, Dec 22; Privacy Pools second verifier on Aztec Oxide, primary blog by Dec 19; Gloam Stellar private accounts merged Dec 23, mainnet off; Fireblocks Duet post-quantum MPC Dec 21 added to watched; METR Anthropic agent control audit Dec 22; Robinhood agentic trading approval switch Dec 17 added to watched). Expired 0 signals, oldest Dec 16 is exactly 7 days. Money: added 3 (Bitrue AI UGC Campaign fit 46 no deadline stated, AdaL Ambassador Program fit 52, Superchat Creator Platform fit 35), retired AdaL Holiday Remix Campaign closed Dec 23 17:59 WAT. Emergent closes Dec 23 no hour stated, retire Dec 24. Terminal3 closes Dec 24 16:59 WAT. Shown not slotted: Virtuals Lighthouse encrypted memory Dec 23 announcement secondary only with undated primary docs, Stripe Vault Dec 18, Venice DeepSeek Dec 22 date conflict, Binance Alpha DGrid second wave Dec 23, Midnight typed signing draft Dec 22, Gloam lost-answer recovery merged Dec 23, Miden Guardian delegated proving merged Dec 23, Zcash Sapling to Ironwood migration code merged Dec 23. Held Railgun BLS12 and Privacy Pools v2 tag analysis for primary source, surfaces checked recorded in sweep checkpoint."
 }

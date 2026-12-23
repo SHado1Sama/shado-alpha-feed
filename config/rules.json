@@ -220,7 +220,9 @@
     "Samsung Wallet",
     "x402 Foundation",
     "Utorg",
-    "Alloc Init"
+    "Alloc Init",
+    "Fireblocks",
+    "Robinhood"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -506,6 +508,8 @@
     "Samsung Wallet": "Agentic Wallet",
     "x402 Foundation": "Agentic Wallet",
     "Utorg": "Agentic Wallet",
-    "Alloc Init": "Privacy"
+    "Alloc Init": "Privacy",
+    "Fireblocks": "Privacy",
+    "Robinhood": "Agentic Wallet"
   }
 }
