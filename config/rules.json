@@ -222,7 +222,8 @@
     "Utorg",
     "Alloc Init",
     "Fireblocks",
-    "Robinhood"
+    "Robinhood",
+    "Lighthouse"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -510,6 +511,7 @@
     "Utorg": "Agentic Wallet",
     "Alloc Init": "Privacy",
     "Fireblocks": "Privacy",
-    "Robinhood": "Agentic Wallet"
+    "Robinhood": "Agentic Wallet",
+    "Lighthouse": "AI"
   }
 }

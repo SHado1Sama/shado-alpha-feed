@@ -1,6 +1,23 @@
 {
   "opportunities": [
     {
+      "id": "alibaba-cloud-ai-action-film-competition-2026",
+      "manual": true,
+      "published_at": "2026-12-20",
+      "title": "AI Action Alibaba Cloud AI Film Competition Campaign, CNY 1.2 million cash pool for a 3 to 15 minute HappyWan short film, closes Jan 14",
+      "type": "Campaign",
+      "project": "Alibaba Cloud",
+      "fit_score": 28,
+      "deadline": "2027-01-14T15:59:59Z",
+      "effort": "High",
+      "url": "https://tapnow.ai/event/87",
+      "reward_text": "Official TapNow event page opened Dec 24, 2026, TapNow states it is an official creative platform collecting entries for the competition and Alibaba Cloud organizes judging and prizes: total prize pool CNY 1.2 million in cash plus 10 Mac minis and 5 smartphones. Short film track, 3 to under 15 minutes with HappyWan at least 75 percent of AI footage, pays CNY 200,000 Gold, CNY 100,000 Silver, CNY 50,000 Bronze, and 10 Excellence films get one Mac mini each. Five 4K Theme Awards pay CNY 40,000 each. No US dollar figure is stated by the official page, so none is claimed here.",
+      "reward_usd_est": null,
+      "summary": "A time-boxed Campaign, not an ambassador program. A short human story film made mostly with HappyWan reuses video craft and needs no follower count because judging is blind and scored on theme, originality, execution and completeness. Honest limits: fit is low because a 3 minute plus film at 75 percent HappyWan footage is a heavy build, generation credits on the entry platform may cost money and the official page does not state a free credit allowance, prizes are in CNY with payout route to Nigeria unstated, and only about 11 films take cash or a Mac mini in the short track.",
+      "requirements": "Register on TapNow and submit the finished film, production notes and supporting materials on the official event page before Jan 14, 2027, 15:59 UTC. Film must be original, 3 to under 15 minutes for the short track, HappyWan at least 75 percent of AI footage. No entry fee, deposit or token purchase is stated on the official page. Check HappyWan credit cost on TapNow and confirm CNY prize payout to Nigeria before spending on generation.",
+      "source": "Official TapNow AI Action event page opened Dec 24, 2026: submissions Dec 20, 2026 to Jan 14, 2027, CNY 1.2 million cash pool, short film prizes CNY 200,000, 100,000 and 50,000, winners announced Jan 21, 2027"
+    },
+    {
       "id": "bitrue-ai-ugc-creator-campaign-2026",
       "manual": true,
       "published_at": "2026-12-22",
@@ -645,23 +662,6 @@
       "requirements": "Sign up for NEXT Bay, follow @nextbay_games on X and stay followed through review and draw, quote the contest post with a comment or post about NEXT Bay tagging the account, submit post URLs in the official form, one entry per person, and have a Unifi USDT wallet address ready. No fee, deposit or token purchase is stated on the form. Contest runs Dec 1 to 31, 2026, closing Dec 31 at 23:59 UTC+9, which is 15:59 WAT.",
       "summary": "NEXT Bay, a Web3 gaming item marketplace, is running an X content contest with a 3,000 USDT pool across 210 winners to Dec 31, 2026. Entry cost is one post, and 210 paid places is a wide tail. Honest limits: the per winner split is unpublished so the average share is small and unknowable in advance, and gaming marketplace content is well outside Privacy x AI, so a post would be off brand and mainly a lottery ticket. Fit is low for a focused 2,500 follower page.",
       "source": "NEXT Bay official SurveyMonkey entry form, read live Dec 12, 2026, announcement via @nextbay_games Dec 4, 2026"
-    },
-    {
-      "id": "emergent-video-fest-2026",
-      "title": "Emergent Video Fest, $10,000 top prize and $26,400 cash across 100 places for an AI video, closes Dec 23",
-      "type": "Campaign",
-      "project": "Emergent",
-      "manual": true,
-      "published_at": "2026-12-08",
-      "deadline": "2026-12-23",
-      "url": "https://emergent.sh/ai-contests/richard-rawlings-emergent-ai-video-fest",
-      "reward_text": "Official Emergent contest page, read Dec 12, 2026: 1st US$10,000, 2nd US$3,000, 3rd US$2,000, 4th to 20th US$200 each, 21st to 100th US$100 each, 101st to 200th 100 credits each. Cash places total $26,400 plus 10,000 credits, marketed as a $25K pool across 200 winners. One prize per person, best-ranked video only, winners checked by a person with analytics proof before payout",
-      "reward_usd_est": 10000,
-      "effort": "Low",
-      "fit_score": 45,
-      "requirements": "Register for the fest, which turns on Emergent Video Agent, make a video more than 90 percent on Emergent ending on the Emergent outro, post it publicly on Instagram, Facebook, TikTok, X or YouTube with the caption Video Agent writes, and put your fest link in your profile for upvotes. Anyone 18 or older anywhere in the world with an Emergent account and a public social account. Entry is free and the first render is free for new accounts, but making a video uses credits like any Emergent video, so check credit cost before rendering. No closing time or timezone is stated for Dec 23, so post well before Dec 23 WAT. Ranking is points only, no jury: views, likes, comments, shares, reposts, saves and Emergent upvotes at 100 points each. Bought engagement and boosted posts disqualify",
-      "summary": "Emergent is paying $26,400 in cash across 100 places, plus credits to 200th, for AI videos made with its Video Agent and posted publicly, with Richard Rawlings as global ambassador. The wide paid tail suits a small page better than a single-prize contest, and entry is one short video. The honest limits: ranking is pure engagement points with no jury, upvotes carry 100 points each so mobilising an existing audience matters more than craft, the video must be made mostly inside Emergent with its outro and caption, and renders use credits after the first free one, so the real cost depends on how many renders the piece needs. Post early, points count from posting until Dec 23. This is a time-boxed Campaign, not an ambassador program.",
-      "source": "Official Emergent Video Fest page at emergent.sh, read in full Dec 12, 2026: contest Dec 8 to 23, 2026, results Dec 24, free entry, prize table 1st $10,000 to 200th in credits, points table with upvotes at 100, 18 plus worldwide, bought engagement disqualifies"
     },
     {
       "id": "reelflix-ai-series-competition-2026",
