@@ -223,7 +223,8 @@
     "Alloc Init",
     "Fireblocks",
     "Robinhood",
-    "Lighthouse"
+    "Lighthouse",
+    "Utexo"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -512,6 +513,7 @@
     "Alloc Init": "Privacy",
     "Fireblocks": "Privacy",
     "Robinhood": "Agentic Wallet",
-    "Lighthouse": "AI"
+    "Lighthouse": "AI",
+    "Utexo": "Privacy"
   }
 }

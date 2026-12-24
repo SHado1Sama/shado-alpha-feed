@@ -1,6 +1,40 @@
 {
   "opportunities": [
     {
+      "id": "binance-year-in-review-story-campaign-2026",
+      "manual": true,
+      "published_at": "2026-12-22",
+      "title": "Binance Year in Review Story Campaign, 1,000 USDC in token vouchers split equally by the 50 best X posts, closes Dec 31 23:59 UTC",
+      "type": "Campaign",
+      "project": "Binance",
+      "fit_score": 44,
+      "deadline": "2026-12-31T23:59:00Z",
+      "effort": "Low",
+      "url": "https://www.binance.com/en/support/announcement/detail/d35396f2e2cf421fa2ed9df443c695c3",
+      "reward_text": "Official Binance announcement dated Dec 22, 2026 and opened Dec 24: Binance picks the 50 best eligible posts and they share 1,000 USDC in token vouchers equally, so 20 USDC each if all 50 are picked. Voucher, not cash USDC, valid 30 days from distribution, rewards distributed by Jan 30, 2027.",
+      "reward_usd_est": 20,
+      "summary": "A time-boxed Campaign, not an ambassador program. Very easy entry and his 2026 recap material is already built, so near zero extra work for a small voucher prize. Honest limits: only 50 winners, payout is a token voucher with a 30 day validity window, and it needs a verified Binance account plus the in-app Evolution Card. Nigeria is not in the excluded list on the official page. No deposit or trade is stated.",
+      "requirements": "Verified Binance account, complete the 2026 Year in Review in the Binance app to get the Evolution Card, post it on X with top 3 highlights of 2026, include the campaign hashtag, tag the Binance Angels X account, and submit the post link in the official survey before Dec 31, 2026 23:59 UTC. No fee, deposit or token purchase to enter stated.",
+      "source": "Official Binance announcement opened Dec 24, 2026: activity Dec 22 to Dec 31, 2026 23:59 UTC, 1,000 USDC token vouchers shared by 50 best posts"
+    },
+    {
+      "id": "mexc-tradfi-opportunity-hub-campaign-2026",
+      "manual": true,
+      "published_at": "2026-12-24",
+      "title": "MEXC TradFi Opportunity Hub Campaign, 3,000 USDT pool for up to 35 winners for one original X post on a macro event, closes Dec 25",
+      "type": "Campaign",
+      "project": "MEXC",
+      "fit_score": 30,
+      "deadline": "2026-12-25",
+      "effort": "Low",
+      "url": "https://hub.apcollective.io/campaigns/mexc-tradfi-hub",
+      "reward_text": "Official campaign hub page opened Dec 24, 2026: reward pool 3,000 USDT, up to 35 winners, per-place split not stated on the page text read. Hub is run by AP Collective Limited, not MEXC itself.",
+      "reward_usd_est": null,
+      "summary": "A time-boxed Campaign, not an ambassador program. One original X post is cheap to make, but TradFi macro is off the Privacy x AI core, the operator is AP Collective rather than MEXC itself, the split is unstated, and it closes Dec 25 with no clock time stated, so it is urgent and easy to miss. No fee to enter stated on the hub page.",
+      "requirements": "Publish one original X post built around a macro event picked from the MEXC TradFi Opportunity Hub, show how you track it and what it could mean for TradFi, following the full brief on the hub page, before the Dec 25, 2026 deadline. Confirm the closing clock time and payout route in the brief before posting. No fee, deposit or token purchase to enter stated.",
+      "source": "Campaign hub page opened Dec 24, 2026: status open, 3,000 USDT pool, up to 35 winners, deadline Dec 25, 2026, run by AP Collective Limited"
+    },
+    {
       "id": "alibaba-cloud-ai-action-film-competition-2026",
       "manual": true,
       "published_at": "2026-12-20",
@@ -916,23 +950,6 @@
       "requirements": "Post publicly on TikTok, Instagram Reels, X or Facebook, tag the official CoinCola account, use #CoinCola10 and #MyCoinColaTrade, keep the post public until prizes are awarded, and register through the official Google Form with your CoinCola UID, post link, platform and handle. Video tier: 15 to 60 seconds with CoinCola visible or mentioned. Screenshot tier: a recent successful trade screenshot with private details hidden plus a short review. No entry fee is stated. Campaign ends Jan 15, 2027 with no time published.",
       "published_at": "2026-12-01",
       "url": "https://www.coincola.com/landing/10th-anniversary/stories",
-      "manual": true
-    },
-    {
-      "id": "terminal3-build-scale-agent-micro-grant-2026",
-      "title": "Terminal 3 Build+Scale Agent Micro Grant, $1,800 cash pool for the top 2 privacy agent builders, to Dec 24",
-      "type": "Bounty",
-      "project": "Terminal 3 (via DoraHacks)",
-      "deadline": "2026-12-24T15:59:00Z",
-      "effort": "High",
-      "fit_score": 28,
-      "reward_text": "Cash micro-grant pool of US$1,800 shared by the top 2 builders; the per-builder split is not stated on the listing. All T3 credits consumed during the period are covered by Terminal 3, and top teams are referred to Google Cloud to qualify for over $100,000 in GCP credits, which is a referral, not a guaranteed award",
-      "reward_usd_est": null,
-      "source": "DoraHacks Terminal 3 grant page, rechecked 2026-12-09: event window Nov 10, 2026 to Dec 24, 2026 15:59 UTC, top 2 builders share a $1,800 cash micro-grant pool with T3 credits covered; page crawl is 27 days old and unchanged, traction is 80 percent of judging",
-      "summary": "Terminal 3 is running a Build+Scale micro grant on DoraHacks for AI agents that work with sensitive and private information without exposing it, using the Terminal 3 Developer Platform. The top 2 builders share a US$1,800 cash pool, T3 credits are covered, and builds join a curated Agent Directory. Scoring is 80% traction, measured by credits consumed across unique DIDs and user analytics, and 20% visibility from social content and engagement. Existing builds can enter if they integrate the T3 SDK, and building with AI is allowed, though the listing warns against simply submitting AI generated code without real user adoption and says bounty hunters spamming shell products are not the audience. Honest fit is low: this rewards an adopted product with real users, not a content piece, so it only makes sense attached to a working privacy agent people actually use. This is a builder Bounty, not an ambassador program.",
-      "requirements": "Build or integrate an agent on the Terminal 3 Developer Platform and submit through DoraHacks by Dec 24, 2026 at 15:59 UTC (16:59 WAT), with a code repository link and demo video per the listing requirements. Traction evidence matters most: unique users and analytics, plus social visibility tagging @terminal3io. No entry fee is stated; T3 credits consumed are covered.",
-      "published_at": "2026-11-10",
-      "url": "https://dorahacks.io/hackathon/t3-build-scale-grant/detail",
       "manual": true
     },
     {
