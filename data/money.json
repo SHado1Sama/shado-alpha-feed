@@ -1,6 +1,40 @@
 {
   "opportunities": [
     {
+      "id": "swapspace-youtube-creators-program-2026",
+      "manual": true,
+      "published_at": "2026-12-25",
+      "title": "SwapSpace YouTube Creators Program, up to $500 plus per approved video from a $10,000 monthly pool, applications still open",
+      "type": "Creator Platform",
+      "project": "SwapSpace",
+      "fit_score": 48,
+      "deadline": "",
+      "effort": "High",
+      "url": "https://forms.gle/4SHkfXJojWNstdey9",
+      "reward_text": "Official @SwapSpaceCo X reminder read Dec 25, 2026: up to $10,000 monthly reward pool, up to $500 plus per video, paid in USDT for every approved video plus performance bonuses. Rates are agreed with each creator personally, exact rate not published.",
+      "reward_usd_est": 500,
+      "summary": "A Creator Platform paying per approved video, not a contest and not an ambassador program. Real paid per video money and SHado Tests already makes crypto explainers. Honest limits: the program recruits crypto YouTube channels in the 1,000 to 50,000 subscriber band per a secondary listing, SHado Tests subscriber count was not confirmed in this sweep, and swap topics sit outside the Privacy x AI core. Check eligibility before applying. No fee, deposit or token purchase stated.",
+      "requirements": "Crypto YouTube channel. Topics and briefs from the SwapSpace team, scripts and screen recordings if needed, create the video in your own style, payment per approved video. Apply through the form linked from the official @SwapSpaceCo post, the form fields were not read in this sweep because it returned a sign-in wall.",
+      "source": "Official @SwapSpaceCo X posts quoted in search Dec 25, 2026: applications still open, $10K monthly pool, up to $500 plus per video in USDT, rates agreed personally. Subscriber band from secondary listing only"
+    },
+    {
+      "id": "hype-ambassador-program-2026",
+      "manual": true,
+      "published_at": "2026-12-24",
+      "title": "Hype Ambassador Program, $100 USDT per 1,000 people who mine on 7 days, opened Dec 24",
+      "type": "Ambassador Program",
+      "project": "Hype Network",
+      "fit_score": 28,
+      "deadline": "",
+      "effort": "Medium",
+      "url": "https://www.hypemine.app/blog/hype-ambassador-program/",
+      "reward_text": "Official Hype blog Dec 24, 2026: $100 USDT for every 1,000 new people who join with your link and mine on 7 different days within 60 days, same rate from the first person, no limit, paid in USDT on Polygon once balance reaches $2.",
+      "reward_usd_est": null,
+      "summary": "A genuine ongoing Ambassador Program run by Hype Network itself, newly opened and honestly priced, but low expected value for this page. At $0.10 per retained miner, a 2,500 follower page would need about 100 people mining 7 days to make $10. It also requires HYPE NETWORK in your Telegram name, which clashes with the SHado identity, and phone mining sits far from Privacy x AI. Listed so the option is visible, not a priority. Joining is free.",
+      "requirements": "Telegram account with HYPE NETWORK at the start or end of the Telegram name, say yes to the Telegram bot to get the link. Recruits need an Android phone and the free Hype app and must mine on 7 different days within 60 days. Fake accounts and paid installs are removed and unpaid.",
+      "source": "Official Hype blog page opened Dec 25, 2026, post dated Dec 24, 2026: reward table, USDT on Polygon, $2 minimum, joining free"
+    },
+    {
       "id": "society-protocol-december-creative-contest-2026",
       "manual": true,
       "published_at": "2026-12-21",
@@ -186,23 +220,6 @@
       "summary": "An affiliate style Creator Platform for AI video makers, not an ambassador program and not a contest. No follower minimum, the page says a small trusted audience beats a large one, and AI video demos are a strength. Honest limit: this pays only when viewers subscribe and stay, so a 2,500 follower Privacy x AI page may earn little or nothing, and every post must disclose the commission.",
       "requirements": "Sign in or create a free Lenva account, apply on the official partners page, share the personal link, mention @lenva.ai with #lenvapartner and a clear paid partner disclosure in every post, no paid ads to the link, no coupon sites, no self purchases. No fee, deposit or token purchase stated to apply.",
       "source": "Official Lenva partner program page opened Dec 23, 2026: first partner group applications close 31 December 2026, no clock time or timezone stated, countdown timer running"
-    },
-    {
-      "id": "worldos-creator-partners-cohort-1-2026",
-      "manual": true,
-      "published_at": "2026-12-23",
-      "title": "WorldOS Creator Partners Cohort 1, 10 percent revenue share for 12 months plus unpublished view-based minimum pay, 30 spots, applications close Dec 25 15:59 WAT",
-      "type": "Creator Platform",
-      "project": "WorldOS",
-      "fit_score": 30,
-      "deadline": "2026-12-25T14:59:00Z",
-      "effort": "Medium",
-      "url": "https://worldos.gg/creators/partners",
-      "reward_text": "Official WorldOS page opened Dec 23, 2026: 10% of what users who sign up with your creator code spend in their first 12 months, continuing after contract end, with view-based pay as a guaranteed minimum set in the interview and not published. Calculator estimate $33 to $83 per 10K views on long-form YouTube is an estimate, not a promise",
-      "reward_usd_est": null,
-      "summary": "A selective official partner cohort, not an ambassador program in name and not a one-off bounty. Fit is low for a 2,500 follower page: guideline is 10,000 followers on X or YouTube, though a strong idea below guideline can still be considered. AI storytelling fits, the pay rate that matters is unpublished, and WorldOS may use partner videos in its channels and ads for 6 months.",
-      "requirements": "Apply on the official page with social accounts, best work links and a WorldOS content idea, about 10 minutes. Guideline 2 or more posts a month if selected, English-speaking audience, no bought followers, no exclusive contract with a competing AI character app. No application fee stated.",
-      "source": "Official WorldOS Creator Partners page opened Dec 23, 2026: applications close Dec 25, 2026, 23:59 JST, which is Dec 25, 15:59 WAT, reply within 5 business days"
     },
     {
       "id": "topview-happywan-challenge-2026",
