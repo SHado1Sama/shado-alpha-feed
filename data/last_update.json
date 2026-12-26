@@ -1,5 +1,7 @@
 {
-  "updated_at": "2026-12-26 01:07 UTC",
+  "updated_at": "2026-12-26 04:45 UTC",
   "auto_count": 47,
-  "total": 120
+  "total": 110,
+  "signals": 110,
+  "note": "Morning sweep Dec 26, 2026: added 6 manual signals (Arcane sunsets Aleo DEX Jan 25 after 1M private transactions pivoting to Stellar, Midnight Compact devtools 0.6.0 notes Dec 26, Midnight umbradb private sync never on disk merged Dec 24, zk.money smart account withdrawal warning merged Dec 24, Miden Red Packet reclaim fix merged Dec 25, Finch 240 hour AI labor market opened Dec 25 with at least $8,888 pool). Expired 16 signals dated Dec 18, more than 7 days old. Arcane and Finch added to watched_projects and project_categories. Money: added 1 (Siren Creator Program, Creator Platform, fit 30, 25% of paying customers for 6 months in USDC, audience region gate). Retired 6 money entries: MEXC TradFi Hub finished on its listing page, Magnific Santa Auditions and YeNo deadlines passed Dec 25, Aqevu, NOVA AI and Burnie Superteam bounties all show Winners Announced on their listing pages. Still open tonight: BiFu Season 2 closes Dec 26 16:59 WAT, AirdropBuzz closes Dec 26 19:29 WAT. Held: Zakura 1,600 byte Zcash payload merge Dec 25, secondary report only, primary PR not recovered after GitHub search this run, re-hunt next run. MeteoraMY 300 USDC Superteam bounty, listing page not recovered, do not list without it. Solana University Ambassador, undergraduates only, not a fit. Paygent launch original date Dec 16 to 19, outside or on the edge of the window, not listed as fresh. NFT free mints found were low legitimacy beside watched projects, none added. Binance latest announcements Dec 24, already covered or trading competitions, nothing new Dec 25 to 26."
 }

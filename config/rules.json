@@ -225,7 +225,9 @@
     "Robinhood",
     "Lighthouse",
     "Utexo",
-    "Umbra Privacy"
+    "Umbra Privacy",
+    "Arcane",
+    "Finch"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -516,6 +518,8 @@
     "Robinhood": "Agentic Wallet",
     "Lighthouse": "AI",
     "Utexo": "Privacy",
-    "Umbra Privacy": "Privacy"
+    "Umbra Privacy": "Privacy",
+    "Arcane": "Privacy",
+    "Finch": "Agentic Wallet"
   }
 }
