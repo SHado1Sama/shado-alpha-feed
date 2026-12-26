@@ -1,6 +1,40 @@
 {
   "opportunities": [
     {
+      "id": "ai-in-action-superteam-ukraine-bounty-2026",
+      "manual": true,
+      "published_at": "2026-12-24",
+      "title": "AI in Action bounty by Superteam Ukraine, 750 USDG across three places at 250 USDG each for a real AI workflow piece, closes Dec 31",
+      "type": "Bounty",
+      "project": "Superteam Ukraine",
+      "fit_score": 68,
+      "deadline": "2026-12-31",
+      "effort": "Medium",
+      "url": "https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups",
+      "reward_text": "Official Superteam Earn listing opened Dec 26, 2026: total prize pool 750 USDG, three outstanding submissions receive 250 USDG each. No fee, deposit or token purchase stated. The deadline field was not in the extracted listing text, a Dec 24 to 25 field report gives Dec 31, 2026, and entries were still publishing Dec 25 and 26, so check the listing header clock before submitting.",
+      "reward_usd_est": 250,
+      "summary": "A Bounty, not an ambassador program. Show how you actually use AI for content, building or productivity in an X article, thread, doc or video, in English, and tag Superteam Ukraine. Judging is practical value, originality, actionability, depth, presentation and creativity, with no views or follower criterion stated, which fits a focused 2,500 follower page with a real agent workflow. Honest limits: only three paid places, the field is growing, and generic AI generated content is explicitly scored down, so the entry must be his own words and evidence.",
+      "requirements": "Publish an original English piece showing real workflows, tools and setups with links and evidence such as screenshots or diagrams, tag Superteam Ukraine, then submit the link on Superteam Earn before the deadline shown in the listing header.",
+      "source": "Official Superteam Earn listing opened Dec 26, 2026, published Dec 24, 2026, reward and judging read on the listing itself, deadline date from a Dec 24 to 25 field report because the extracted listing text did not carry the deadline field"
+    },
+    {
+      "id": "der-whimsy-christmas-video-contest-2026",
+      "manual": true,
+      "published_at": "2026-12-14",
+      "title": "DER Whimsy Christmas Campaign, $500, $300 and $200 cash for a 30 second plus horizontal AI Christmas video made on DER, closes Dec 31 16:59 WAT",
+      "type": "Campaign",
+      "project": "DER",
+      "fit_score": 45,
+      "deadline": "2026-12-31T15:59:00Z",
+      "effort": "Medium",
+      "url": "https://der.run/christmas",
+      "reward_text": "Official DER contest page opened Dec 26, 2026: 1st place US$500 cash, 2nd US$300, 3rd US$200, paid in USDT after identity and wallet verification, winners announced Jan 11, 2027. First 300 valid entries get 50 free credits. Entering costs nothing, generation uses DER credits, and the free 5 second video cannot be entered.",
+      "reward_usd_est": 500,
+      "summary": "A time-boxed Campaign, not an ambassador program. A jury judges creativity, originality and execution, likes and views do not count, which suits video craft at 2,500 followers. Honest limits: only three cash places, the video must be 30 seconds or longer, horizontal, and made on DER, so check the credit cost before rendering. Music must be made on DER or licensed, his no music rule means voice and sound design only.",
+      "requirements": "Make an original Christmas video of 30 seconds or more on Der.run in 16:9 or 21:9 with your own idea and audio rights, submit with Join the Contest on the result page by Dec 31, 2026 23:59 MYT, which is 16:59 WAT. Optional share on TikTok, Instagram or Facebook for one extra entry.",
+      "source": "Official DER Whimsy Christmas page and rules opened Dec 26, 2026, prizes, jury judging, entry period Dec 14 to 31 and credit cost read on the page itself"
+    },
+    {
       "id": "siren-creator-program-2026",
       "manual": true,
       "published_at": "2026-12-26",
@@ -730,23 +764,6 @@
       "requirements": "Publish an original X thread, article or review of at least 200 words, or a video of at least 60 seconds on X, YouTube or TikTok, tagging @Transit_Finance. Cover two mandatory points from the listing: the 0.3 percent base aggregation fee and multichain swap and bridge support across 31 blockchains; entry must include Solana related content. Submit the public link through Superteam Earn before the deadline. Original work only; manipulated engagement disqualifies. No fee, deposit or token purchase is stated; a live swap demo is an example angle, not a requirement. Deadline note: Superteam shows a live countdown rather than a printed date; at 05:42 WAT on Dec 11 it read 17d 11h 17m remaining, which calculates to about Dec 28, 2026 15:59 UTC (16:59 WAT), so submit well before that",
       "summary": "Transit Finance is paying 1,000 USDC across 30 winners for original X posts, threads or videos about its multichain swap and bridge experience, and long-form X posts are accepted, which matches the house writing style. Thirty paid places make the odds materially better than a three-prize pool, and the top prize of 150 USDC is modest, so this is a volume play rather than a headline prize. The honest limits: judging is split evenly between team evaluation and views and engagement, which works against a 2,500 follower page, 230 submissions were already in at the Dec 11 live check, and the topic is trading infrastructure, so the angle needs a self-custody and control frame, what the aggregator does with your funds and who signs, to stay on brand. This is a one-off Bounty on Superteam Earn, not an ambassador program.",
       "source": "Official Superteam Earn listing, live-checked 2026-12-11 at 16:40 UTC: Submissions Open badge, 230 submissions, countdown 16d 23h 19m remaining calculating to about Dec 28, 2026 15:59 UTC, sidebar 1,000 USDC total (150, 100, 70, 40 each for 4th to 10th, 20 each for 20 bonus), winner announcement by Jan 1, 2027; listing published 2026-12-10. Corrects the morning sidebar reading of $2,000, which the live page no longer shows"
-    },
-    {
-      "id": "bifu-ai-video-contest-season-2-2026",
-      "title": "BiFu AI Video Contest Season 2, 54,654 USD across Reach and Content pools, top Content prize 8,888 USD, closes Dec 26 16:59 WAT",
-      "project": "BiFu",
-      "type": "Campaign",
-      "url": "https://www.bifu.co/blog/bifu-ai-video-contest-season-1-wrap-up-season-2-launch",
-      "reward_text": "Season 2 total cash prize pool 54,654 USD across 145 cash award slots. Reach Prize Pool 32,666 USD across 131 winners: Reach Grand Prize 6,666 USD (1, minimum Content Score 98), Reach Excellence 1,000 USD each (10, score 90), Reach Incentive 200 USD each (40, score 80), Reach Encouragement 100 USD each (80, score 70). Content Prize Pool 21,988 USD across 14 winners: CEO Choice 8,888 USD (1, score 95), Content First Prize 3,000 USD (1, score 97), Content Second Prize 1,500 USD each (3, score 95), Content Third Prize 900 USD each (5, score 90), Content Excellence 500 USD (1, score 86), three Special Category Awards 200 USD each (scores 80, 70, 70). Plus a Participation Prize Draw: 100 eligible entrants receive 50 USD each in futures trial credits (trial credits, not cash). Each entry can win once; if it qualifies in both pools it keeps the higher value prize. Winners announced Dec 29, 2026 20:00 UTC+8; prize distribution Dec 30, 2026 23:59 UTC+8 per the official schedule",
-      "reward_usd_est": 8888,
-      "deadline": "2026-12-26T15:59:00Z",
-      "effort": "Medium",
-      "fit_score": 55,
-      "manual": true,
-      "published_at": "2026-12-10",
-      "requirements": "30 second to 3 minute video starring BB.BOY under the theme BB.BOY Luxe Life (six directions including Open Theme), BiFu logo visible top left, publish publicly with #BiFu #BiFuAICreativeVideoContest #BBBoyLuxeLife, reply under the designated BiFu X contest post with the video link and a one sentence description, and complete the Season 2 Registration Form. Both the X reply and the form are required. No entry fee stated. Entries must not imply guaranteed or rapid wealth. Voiceover and sound effects only soundtrack keeps the music rights clean. Submission and data cutoff Dec 26, 2026 23:59 UTC+8 (16:59 WAT)",
-      "summary": "BiFu Season 2 pays 54,654 USD across two pools, and the Content Pool (21,988 USD, top prize 8,888 USD) is judged on brand fit, creativity and production quality with no follower or view threshold, which suits a 2,500 follower page with a real AI video workflow. Season 1 actually paid 21,464 USD to 133 creators. The honest limits: minimum score thresholds are high, and Season 1 paid only 21,464 of a planned 57,768 because top tiers went unfilled; the Reach Pool rewards views and engagement; the entry must star the BB.BOY mascot with the BiFu logo top left; and BiFu is a trading platform outside the Privacy x AI core, so the video must stay a creative piece with no return promises. This is a time-boxed Campaign, not an ambassador program.",
-      "source": "Official BiFu page opened Dec 23, 2026: submissions Dec 10 to Dec 26, 2026, cutoff Dec 26, 23:59 UTC+8, which is Dec 26, 16:59 WAT, 54,654 USD across Reach and Content pools. Correction Dec 23: rewards distributed by January 6, 2027, not Dec 30"
     },
     {
       "id": "flick-ai-film-festival-2027",

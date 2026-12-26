@@ -227,7 +227,10 @@
     "Utexo",
     "Umbra Privacy",
     "Arcane",
-    "Finch"
+    "Finch",
+    "Freenet",
+    "Eunomia",
+    "Zakura"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -520,6 +523,9 @@
     "Utexo": "Privacy",
     "Umbra Privacy": "Privacy",
     "Arcane": "Privacy",
-    "Finch": "Agentic Wallet"
+    "Finch": "Agentic Wallet",
+    "Freenet": "Privacy",
+    "Eunomia": "Agentic Wallet",
+    "Zakura": "Privacy"
   }
 }
