@@ -1,6 +1,42 @@
 {
   "opportunities": [
     {
+      "id": "emergent-ai-video-fest-2026",
+      "manual": true,
+      "published_at": "2026-12-27",
+      "discovered_at": "2026-12-27",
+      "title": "Emergent AI Video Fest Campaign, $10,000 first place and cash to 100th place for an AI video posted on X or YouTube, entries close Jan 8",
+      "type": "Campaign",
+      "project": "Emergent",
+      "fit_score": 48,
+      "deadline": "2027-01-08",
+      "effort": "Medium",
+      "url": "https://app.emergent.sh/video-fest/rules/",
+      "reward_text": "Official Emergent rules page opened Dec 27, 2026: $10,000 for 1st, $3,000 for 2nd, $2,000 for 3rd, $200 each for places 4 to 20, $100 each for places 21 to 100, 100 credits each for places 101 to 200, official total $26,400 plus 10,000 credits. Paid by bank transfer to a bank account in the winner name, 30 percent US withholding applies, payout date not committed. Entries and upvotes close Jan 8, 2027, extended from Dec 23, 2026, no clock time or timezone stated, so treat Jan 8 as the last safe day. No entry fee, deposit or token purchase, first video render free for new users, later generation uses credits.",
+      "reward_usd_est": 100,
+      "summary": "A time-boxed Campaign, not an ambassador program. One hundred cash places is wide, entry is free and X or YouTube both count, which suits a video maker. Honest limits: rank is pure engagement points, views, likes, comments, shares, reposts, saves and upvotes, with no jury, so a 2,500 follower page starts behind larger accounts and late entry loses accumulation time. Places 101 to 200 pay credits only, and bank transfer in his own name with 30 percent US withholding needs checking for Nigeria payout.",
+      "requirements": "18 or older, Emergent account, public X or YouTube account. More than 90 percent of the video made on Emergent with Video Agent creating the final cut, Emergent outro kept, both hashtags #EmergentVideoAgent and #EmergentVideoFest in the caption, submission link added to profile bio or channel links, post kept public until winners are announced.",
+      "source": "Official Emergent AI Video Fest rules page opened Dec 27, 2026, prizes, engagement ranking, extension to Jan 8, 2027 and requirements read on the page itself"
+    },
+    {
+      "id": "higgsfield-arena-zero-contest-2026",
+      "manual": true,
+      "published_at": "2026-12-23",
+      "discovered_at": "2026-12-27",
+      "title": "Higgsfield Arena Zero Contest Campaign, $50,000 cash to one Grand Prix winner for a 5 to 15 minute AI episode, submissions close Jan 6 23:00 WAT",
+      "type": "Campaign",
+      "project": "Higgsfield",
+      "fit_score": 30,
+      "deadline": "2027-01-06T22:00:00Z",
+      "effort": "High",
+      "url": "https://higgsfield.ai/blog/arena-zero-contest-win-for-an-original",
+      "reward_text": "Official Higgsfield contest page opened Dec 27, 2026: $50,000 cash to one Grand Prix winner, three Finalists get 300,000 Higgsfield credits each, 12 Honorable Mentions get 50,000 credits each, no other cash places. Submissions close Jan 6, 2027 22:00 UTC, 23:00 WAT, submission opens Dec 30, 2026 22:00 UTC, creation period opened Dec 23, 2026. Free accounts can enter, no purchase necessary, no entry fee, deposit or token purchase stated, generations use credits at his own cost.",
+      "reward_usd_est": 0,
+      "summary": "A time-boxed Campaign, not an ambassador program. Jury judged, so follower count does not decide it, and he already knows Higgsfield from his submitted film. Honest limits: only one cash winner in the whole contest, a 5 to 15 minute episode is a heavy build, all AI images and video must be generated inside the Contest Project on Higgsfield, and credit cost sits with him. High effort, low odds, listed for the upside only.",
+      "requirements": "18 or older, worldwide except sanctioned or prohibited countries, Higgsfield account in good standing, solo or team of up to four. Episode 5 to 15 minutes, 16:9 or 21:9, at least one official Asset Pack character in a central role, official watermark and packshot visible and unaltered, full episode posted publicly on both YouTube and Instagram with the exact required description statement, then submitted on the contest page. No religious or political messaging, no identifiable real people. His no music rule means voice and sound design only.",
+      "source": "Official Higgsfield Arena Zero contest page opened Dec 27, 2026, prize, schedule and requirements read on the page itself"
+    },
+    {
       "id": "binance-tg-community-christmas-card-campaign-2026",
       "manual": true,
       "published_at": "2026-12-24",

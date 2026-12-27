@@ -233,7 +233,8 @@
     "Zakura",
     "Tangem",
     "xrpc.sh",
-    "Liquid"
+    "Liquid",
+    "Litecoin"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -532,6 +533,7 @@
     "Zakura": "Privacy",
     "Tangem": "Privacy",
     "xrpc.sh": "Agentic Wallet",
-    "Liquid": "Agentic Wallet"
+    "Liquid": "Agentic Wallet",
+    "Litecoin": "Privacy"
   }
 }
