@@ -1,6 +1,141 @@
 {
   "signals": [
     {
+      "id": "zcash-pqzcash-hinoki-blake2s-drafts-2026-12-26",
+      "title": "Zcash post-quantum drafts Dec 26 to 27: Hinoki measured with BLAKE2s, a 104,000 line zero knowledge proof draft, and Bonsai Lite sizes, nothing adopted or live",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "project": "Zcash",
+      "score": 93,
+      "manual": true,
+      "published_at": "2026-12-26",
+      "discovered_at": "2026-12-27",
+      "url": "https://github.com/zcash/pqzcash/pull/98",
+      "source": "Primary zcash/pqzcash pull requests read Dec 27, 2026: PR 98 and 99 by daira opened Dec 26 15:06 and 15:08 UTC measuring Hinoki trees with BLAKE3 versus BLAKE2s and drafting the switch, PR 100 by alxiong Dec 26 16:26 UTC formalizing honest verifier zero knowledge for Hinoki in 253 Lean files, PR 101 by daira Dec 27 03:31 UTC on Bonsai Lite statement sizes. Repo README says no decision has been taken on adopting any design and adoption would require community consensus.",
+      "source_type": "github",
+      "summary": "Post-quantum shielded Zcash is being argued in public, draft by draft. On Dec 26 the pqzcash repo got measurements of the Hinoki prototype tree under two hash choices, a draft switch from BLAKE3 to the more conservative BLAKE2s, and a work in progress formal proof that Hinoki hides what it should, about 104,000 lines of Lean with its gaps stated. On Dec 27 a Bonsai Lite sizing draft followed. All are open drafts. Nothing is adopted, nothing is live for shielded ZEC users, and the repo itself says adoption needs community consensus.",
+      "angle": "Teach the honest state: a draft is not an upgrade. Explain in plain words why the hash choice matters, why a formal proof draft with stated gaps beats a launch claim, and ask readers what proof they want before a privacy chain changes its core maths.",
+      "tags": [
+        "privacy",
+        "zcash",
+        "post-quantum",
+        "hinoki",
+        "github"
+      ]
+    },
+    {
+      "id": "tangem-hybrid-post-quantum-ethereum-2026-12-26",
+      "title": "Tangem completes a hybrid post-quantum Ethereum transaction Dec 26 on an existing card: two signatures must both pass, user rollout still to come",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "project": "Tangem",
+      "score": 90,
+      "manual": true,
+      "published_at": "2026-12-26",
+      "discovered_at": "2026-12-27",
+      "url": "https://thefintechtimes.com/crypto-digital-assets/tangem-completes-post-quantum-protected-ethereum-transaction",
+      "source": "Tangem announcement reported Dec 26, 2026, opened Dec 27. Live Ethereum mainnet transaction with an existing Tangem card, publicly verifiable on Etherscan per the report, no protocol change and no hardware replacement. Also carried on Binance Square Dec 26.",
+      "source_type": "announcement",
+      "summary": "Tangem says a live Ethereum mainnet transaction was protected by hybrid post-quantum cryptography using an existing card. Every quantum safe account transaction needs the classical signature from the card secure element plus a post-quantum signature from Quantum Bridge software on the phone, and an on-chain contract checks both before funds move. Breaking the old lock alone would not be enough. Tangem says all existing card and ring generations are compatible through an app update, Ethereum is first, and no timeline was given for other chains. This is a completed mainnet transaction, not yet a general user rollout.",
+      "angle": "Two locks on one door. Teach hybrid signatures simply, contrast wallet level protection now versus waiting years for chain level migration, and ask readers whether wallets should ship this before chains finish their own move.",
+      "tags": [
+        "privacy",
+        "tangem",
+        "post-quantum",
+        "wallet",
+        "ethereum"
+      ]
+    },
+    {
+      "id": "coinbase-deposit-bug-corporate-cash-2026-12-25",
+      "title": "Coinbase deposit bug exploited Dec 25: company says small amount of corporate cash taken, customer funds safe, amount still unconfirmed",
+      "category": "Agentic Wallet",
+      "type": "News",
+      "project": "Coinbase",
+      "score": 88,
+      "manual": true,
+      "published_at": "2026-12-25",
+      "discovered_at": "2026-12-27",
+      "url": "https://www.reuters.com/legal/government/coinbase-says-hackers-exploited-bug-steal-corporate-cash-2026-12-26/",
+      "source": "Reuters report Dec 26, 2026 opened via search Dec 27, quoting Coinbase chief security officer Jeff Lunglhofer on X Dec 25. Coinbase confirmed the exploit in response to an unverified post claiming about $80 million withdrawn and did not comment to Reuters on the amount.",
+      "source_type": "news",
+      "summary": "Coinbase said a deposit processing bug was exploited on Dec 25 and hackers took what it called a small amount of corporate cash. The bug was patched, customer funds were said to be unaffected, and the company is pursuing those responsible and working to recover funds. On-chain trackers flagged roughly $80 million to $86 million in withdrawals, but Coinbase has not confirmed that figure or linked those wallets to the exploit, so treat the big number as unconfirmed. The gap between the company words and the on-chain traces is the story.",
+      "angle": "Coinbase wants to be the financial account for AI agents. Ask the hard question in plain words: if a deposit bug can move corporate cash, what limits, approvals and kill switches must an agent account have before it touches user money? End with a reader question on agent spending caps.",
+      "tags": [
+        "agentic-wallet",
+        "coinbase",
+        "security",
+        "exploit"
+      ]
+    },
+    {
+      "id": "xrpc-sh-zero-kyc-agent-rpc-x402-2026-12-26",
+      "title": "xrpc.sh launches Dec 26: agents get 15 chain RPC with no email or KYC, 250,000 free credits, then self fund with x402 or Lightning L402",
+      "category": "Agentic Wallet",
+      "type": "Project Watch",
+      "project": "xrpc.sh",
+      "score": 87,
+      "manual": true,
+      "published_at": "2026-12-26",
+      "discovered_at": "2026-12-27",
+      "url": "https://dev.to/juanmenesesxcomsudo/how-to-give-an-ai-agent-multi-chain-blockchain-access-and-its-own-budget-via-l402-x402-og7",
+      "source": "Builder post published Dec 26, 2026 15:56 UTC, opened Dec 27. Claims are builder reported for a small new project, label as a launch to test, not proven infrastructure.",
+      "source_type": "announcement",
+      "summary": "A builder shipped xrpc.sh for Claude Code, Cursor, Codex and other MCP clients: one command returns an API key with 250,000 free credits, no email and no KYC, across 15 chains including Bitcoin, Zcash and Monero, with HTTPS, Tor v3 and I2P routes. Its 21 MCP tools include anti-drainer simulation and honeypot checks. When credits run low the agent can fund itself through Base USDC x402 or Bitcoin Lightning L402, so the agent buys its own chain access without a human signup. Small and new, so test before trusting it with anything sensitive.",
+      "angle": "Strong Garden fit: an agent that pays for its own access, can reach Zcash and Monero, and can route over Tor with no account. Ask readers where the line sits between agent privacy and abuse control, and what they would test first.",
+      "tags": [
+        "agentic-wallet",
+        "x402",
+        "privacy",
+        "mcp",
+        "rpc"
+      ]
+    },
+    {
+      "id": "liquid-co-invest-agents-limits-2026-12-26",
+      "title": "Liquid launches Co-Invest Agents Dec 26: AI routines trade only inside a per order cap, total cap and end date, paper mode first",
+      "category": "Agentic Wallet",
+      "type": "Project Watch",
+      "project": "Liquid",
+      "score": 84,
+      "manual": true,
+      "published_at": "2026-12-26",
+      "discovered_at": "2026-12-27",
+      "url": "https://www.liquid.trade/coinvest-agents",
+      "source": "Official Liquid product page opened Dec 27, 2026, launch reported Dec 26. Page states per order limit, total limit, end date up to 90 days, paper mode, 100 free credits, paid plans $19, $49 and $99 a month. No performance results claimed on the page.",
+      "source_type": "announcement",
+      "summary": "Liquid launched Co-Invest Agents, AI routines that research, monitor and, only if Auto Trade is turned on, place orders inside limits the user sets: a per order cap, a total cap and an end date up to 90 days away. Paper mode lets a routine trade a simulated account first, every account starts with 100 free credits, and paid plans run $19 to $99 a month. The guardrail design is the news, not any return claim, and the page makes none.",
+      "angle": "Compare guardrails across agent products in plain words: per order cap, total cap, expiry date, paper mode first. Ask readers what limit they would give an agent on day one. No financial advice language.",
+      "tags": [
+        "agentic-wallet",
+        "ai-agents",
+        "liquid",
+        "guardrails"
+      ]
+    },
+    {
+      "id": "nft-weekly-sales-25m-cryptopunks-2026-12-26",
+      "title": "Weekly NFT sales rise to $25.1 million through Dec 26 while trade count falls 25 percent: CryptoPunks lead, Polygon wash trading tops its sales",
+      "category": "NFTs",
+      "type": "News",
+      "project": "CryptoPunks",
+      "score": 76,
+      "manual": true,
+      "published_at": "2026-12-26",
+      "discovered_at": "2026-12-27",
+      "url": "https://crypto.news/weekly-nft-sales-december-26-polygon-cryptopunks/",
+      "source": "crypto.news report opened Dec 27, 2026, reporting CryptoSlam data for the seven days through Dec 26. Headline Punk sales were Dec 24, not Dec 26.",
+      "source_type": "news",
+      "summary": "CryptoSlam data for the seven days through Dec 26 shows NFT sales up 11.69 percent to $25.1 million while transactions fell 24.84 percent to 761,137, so fewer, larger trades. Ethereum led with $12.04 million. Polygon jumped to second at $2.44 million, mostly Courtyard tokenized physical collectibles, while Polygon wash trading was $5.63 million, more than twice its reported sales. CryptoPunks led collections at $2.58 million across 41 transactions, with Punk 7846 at $378,641 and Punk 4379 at $288,797, both Dec 24.",
+      "angle": "Honest market read: sales value up, trade count down, wash trading larger than real Polygon sales. Ask readers whether tokenized physical collectibles are the real NFT use case now, and what number they trust.",
+      "tags": [
+        "nft",
+        "cryptopunks",
+        "sales",
+        "polygon"
+      ]
+    },
+    {
       "id": "umbra-v1-shutdown-suspicious-activity-2026-12-26",
       "title": "Umbra shuts its retired V1 privacy pool after suspicious activity Dec 25, disclosed Dec 26: about $20,000 user share, V2 withdraw only, V3 said unaffected",
       "category": "Privacy",
@@ -879,30 +1014,6 @@
       ]
     },
     {
-      "id": "privacy-pools-second-verifier-oxide-2026-12-19",
-      "title": "Privacy Pools will add a second verifier to v2 so a forged BN254 proof alone cannot move funds: built on Aztec Oxide, 1 to 2 percent more gas, v1 gets nothing",
-      "category": "Privacy",
-      "type": "Project Watch",
-      "project": "Privacy Pools",
-      "score": 86,
-      "manual": true,
-      "published_at": "2026-12-19",
-      "discovered_at": "2026-12-23",
-      "url": "https://0xbow.io/blog/pqai-update-for-privacy-pools",
-      "source": "Primary 0xbow blog opened Dec 23, 2026. Page carries no date stamp, it cites Dec 16, 2026 and the exact URL was submitted to Kiwi News Dec 19, 2026, so published_at uses Dec 19. Announced plan, second verifier not yet on, no date given",
-      "source_type": "blog",
-      "summary": "Announced plan, not live. After the Ethereum Foundation Dec 6 BN254 warning, 0xbow says there is no immediate risk and v2 keeps operating. A BN254 break would let someone forge a proof and take funds, it would not reveal who made past proofs, so this is funds risk, not history risk. The fix is a second verifier independent of BN254, built on Oxide open sourced by Aztec Labs, switched on once built and reviewed, with no migration and an estimated 1 to 2 percent more gas. First version sends private transaction details encrypted to a trusted execution environment, a later version aims for nothing private leaving the device. It guards classical attacks, not quantum. V1 contracts cannot change and get none of this.",
-      "angle": "Two locks, one old and weakening, one new in hardware you must trust for now. The team names the trade itself. Ask readers if they would pay 1 to 2 percent more gas and trust a hardware check to stop a forged proof, or wait for the full rebuild.",
-      "tags": [
-        "privacy",
-        "privacy-pools",
-        "0xbow",
-        "bn254",
-        "post-quantum",
-        "oxide"
-      ]
-    },
-    {
       "id": "gloam-stellar-private-accounts-merged-2026-12-23",
       "title": "Gloam merges Stellar private accounts that return on sign-in, unannounced: relay pays fees so your public wallet stays out, mainnet cannot turn on yet",
       "category": "Privacy",
@@ -1485,29 +1596,6 @@
       ]
     },
     {
-      "id": "samsung-bixby-agentic-commerce-teardown-2026-12-19",
-      "title": "Samsung Wallet code shows Bixby preparing orders for owner approval: Visa only in this build, server switch still off, no launch date announced",
-      "category": "Agentic Wallet",
-      "type": "Project Watch",
-      "project": "Samsung Wallet",
-      "score": 87,
-      "manual": true,
-      "published_at": "2026-12-19",
-      "discovered_at": "2026-12-21",
-      "url": "https://sammyguru.com/samsung-wallet-agentic-commerce-bixby/",
-      "source": "SammyGuru teardown of Samsung Wallet 7.0.22 published Dec 19, 2026, read Dec 21, 2026. Samsung has not announced the feature",
-      "source_type": "news",
-      "summary": "Code found, honest state not announced and not live. The teardown found an Agentic Commerce flow where Bixby sends the store, order number, items, prices and total to Samsung Wallet, Wallet opens a payment sheet for the owner to approve or cancel, and on approval returns a payment credential, default billing address and order number to Bixby. Requests are accepted only from Bixby, the add-card screen in this build accepts Visa only with co-badged cards blocked, and the whole flow sits behind a server switch that is still off. Timing and markets are unknown.",
-      "angle": "The phone assistant builds the basket, the wallet keeps the keys, the owner taps approve. Contrast approve every order with capped auto-pay wallets, and ask where readers want the tap to sit when an agent shops for them.",
-      "tags": [
-        "agentic-wallet",
-        "samsung",
-        "bixby",
-        "payments",
-        "teardown"
-      ]
-    },
-    {
       "id": "midnight-mip0036-xwing-note-encryption-2026-12-20",
       "title": "Midnight merges draft post-quantum note encryption design, unannounced: X-Wing hybrid keys make each shielded note 1,217 bytes, status stays Draft and nothing is live for users",
       "category": "Privacy",
@@ -1554,29 +1642,6 @@
       ]
     },
     {
-      "id": "gemini-zcash-pq-withdrawals-2026-12-19",
-      "title": "Gemini ships withdrawals to Zcash post-quantum transparent addresses: protection is opt-in, amounts stay public, and shielded pools are not covered yet",
-      "category": "Privacy",
-      "type": "Project Watch",
-      "project": "Zcash",
-      "score": 89,
-      "manual": true,
-      "published_at": "2026-12-19",
-      "discovered_at": "2026-12-21",
-      "url": "https://x.com/cameron/status/2134432486503399599",
-      "source": "Cameron Winklevoss on X, Dec 19, 2026, announcing shipped Gemini support; Gemini post-quantum security manifesto on gemini.com confirms the plan, amounts and eligibility from Dec 19 reporting read Dec 21, 2026",
-      "source_type": "project X",
-      "summary": "Announced live for withdrawals. After NU8 activated Dec 17 at block 3,685,000 with Bonsai hash-based signatures, Gemini shipped support for withdrawals to the new post-quantum transparent addresses, and is rolling out fresh change addresses across UTXO chains. Honest limits: protection is opt-in and holders must move funds themselves, transparent addresses keep amounts and transfers public, and shielded pools are not post-quantum yet. About 12.1M ZEC in the transparent pool is eligible to migrate, against only 2.64 ZEC in post-quantum addresses as of Dec 17.",
-      "angle": "The first major exchange gate opens and almost nobody has walked through: 12.1M ZEC eligible, 2.64 moved. Teach the trade plainly, a quantum-safe signature on a fully public amount, and ask if that beats a private classical address.",
-      "tags": [
-        "privacy",
-        "zcash",
-        "post-quantum",
-        "gemini",
-        "custody"
-      ]
-    },
-    {
       "id": "virtuals-weekly-private-inference-mcp-2026-12-20",
       "title": "Virtuals Weekly Dec 20: OpenGradient passes 100B private inference tokens, agent terminals move inside Claude, ChatGPT and Grok",
       "category": "AI",
@@ -1620,52 +1685,6 @@
         "shielded",
         "governance",
         "merged"
-      ]
-    },
-    {
-      "id": "zkmoney-backup-passkey-signin-2026-12-19",
-      "title": "zk.money merges backup passkey sign-in for mobile, unannounced: a security key added on web was being turned away, merged code not confirmed live",
-      "category": "Privacy",
-      "type": "Project Watch",
-      "project": "Aztec",
-      "score": 88,
-      "manual": true,
-      "published_at": "2026-12-19",
-      "discovered_at": "2026-12-20",
-      "url": "https://github.com/aztec-labs-eng/zkmoney/pull/5573",
-      "source": "Merged PR 5573 in aztec-labs-eng/zkmoney, merged Dec 19, 2026 09:11 UTC, PR body read Dec 20, 2026; related PR 5585 turned the search dock on in the production build config Dec 19",
-      "source_type": "github",
-      "summary": "Unannounced merged fix, honest state merged, not confirmed live in a store release. In zk.money mobile sign-in, a backup passkey kept on one device, such as a security key added on the web, was turned away. The merged change lets it open the account, as it already does on web. The PR flags user funds affected because the changed lines decide which passkey answers unlock the account. Same day, PR 5585 set the production build search dock flag to true, so the next store build should draw search and tabs in one bottom bar, with multi-passkey still staging only and no production build yet run with that pairing.",
-      "angle": "A backup key that the app refuses is not a backup. Recovery is part of privacy product design, and merged, staging and live in the store are three different states readers must not mix up.",
-      "tags": [
-        "privacy",
-        "aztec",
-        "zk-money",
-        "passkey",
-        "merged"
-      ]
-    },
-    {
-      "id": "ginger-wallet-shutdown-2026-12-19",
-      "title": "Ginger Wallet is shutting down: CoinJoin coordinator stops Jan 7, backend Jan 28, check backups and 2FA access now",
-      "category": "Privacy",
-      "type": "Project Watch",
-      "project": "Ginger Wallet",
-      "score": 90,
-      "manual": true,
-      "published_at": "2026-12-19",
-      "discovered_at": "2026-12-20",
-      "url": "https://github.com/GingerPrivacy/GingerWallet",
-      "source": "Official Ginger Wallet GitHub repository shutdown warning merged Dec 19, 2026, final release v2.0.27, read Dec 20, 2026",
-      "source_type": "github",
-      "summary": "Ginger Wallet announced its shutdown in its official repo on Dec 19, 2026. The CoinJoin coordinator stops Jan 7, 2027 and the backend stops Jan 28, 2027, after which Ginger can no longer reliably sync balance and transaction history. Users with Ginger 2FA must check backup access now, because Ginger needs its 2FA service to open protected wallet files, and should make sure bitcoin is accessible in another wallet while Ginger still works. Never share recovery words or enter them on a website. Services are still running until the January dates.",
-      "angle": "Self custodial keys can still depend on servers. Coordinator, backend and 2FA are three separate trust points, and a shutdown checklist post teaches readers to test recovery before a service dies, not after.",
-      "tags": [
-        "privacy",
-        "bitcoin",
-        "coinjoin",
-        "wallet",
-        "shutdown"
       ]
     },
     {
@@ -1987,23 +2006,6 @@
       "angle": "",
       "score": 74,
       "published_at": "2026-12-21",
-      "discovered_at": "2026-12-26",
-      "manual": false,
-      "tags": []
-    },
-    {
-      "id": "auto-base-and-arbitrum-race-to-quantum-proof-your-crypto-wallet-b",
-      "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
-      "project": "",
-      "source": "Decrypt",
-      "source_type": "news",
-      "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
-      "category": "Privacy",
-      "type": "News",
-      "summary": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.",
-      "angle": "",
-      "score": 66,
-      "published_at": "2026-12-19",
       "discovered_at": "2026-12-26",
       "manual": false,
       "tags": []

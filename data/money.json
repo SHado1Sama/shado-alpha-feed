@@ -1,6 +1,24 @@
 {
   "opportunities": [
     {
+      "id": "binance-tg-community-christmas-card-campaign-2026",
+      "manual": true,
+      "published_at": "2026-12-24",
+      "discovered_at": "2026-12-27",
+      "title": "Binance TG Community Christmas Card Campaign on Binance Square, share of $1,000 USDC for a Christmas card post, closes Jan 3 23:59 UTC",
+      "type": "Campaign",
+      "project": "Binance TG Community",
+      "fit_score": 60,
+      "deadline": "2027-01-03T23:59:00Z",
+      "effort": "Low",
+      "url": "https://www.binance.com/en/square/post/402333146566858",
+      "reward_text": "Official Binance Square post opened Dec 27, 2026: design a Binance Christmas card and win your share of $1,000 in USDC. Campaign period Dec 24, 2026 13:00 UTC to Jan 3, 2027 23:59 UTC. Winner count and split per winner are not stated, so per person value is unclear. No fee, deposit or token purchase stated on the page.",
+      "reward_usd_est": 0,
+      "summary": "A Campaign, not an ambassador program. Follow Binance TG Community on Square, post a Binance Christmas card with the two campaign hashtags in a separate post, like and repost the announcement, add a TradFi token ticker, fill the linked survey and subscribe to the next live stream. Low effort and no follower minimum stated, which suits a 2,500 follower page, but it is a broad Binance community pool with an unknown winner count, so expected value is likely small. Good filler, not a headline money item.",
+      "requirements": "Post the card on Binance Square with #BinanceSquareTG and #BinanceChristmas, follow Binance TG Community on Square, like and repost the announcement post, add a TradFi token ticker, complete the linked survey and subscribe to the next live stream before Jan 3, 2027 23:59 UTC.",
+      "source": "Official Binance Square announcement opened Dec 27, 2026, reward, steps and campaign period read on the page itself"
+    },
+    {
       "id": "ai-in-action-superteam-ukraine-bounty-2026",
       "manual": true,
       "published_at": "2026-12-24",
@@ -1308,23 +1326,6 @@
       "title": "Binance Square Write to Earn, weekly USDC for content engagement and reader trades",
       "type": "Creator Platform",
       "url": "https://www.binance.com/en/support/announcement/detail/d9c84b68e9ab4ef29bee0cc53dfdabd2"
-    },
-    {
-      "deadline": "2026-12-26T23:59:00+05:30",
-      "effort": "Low",
-      "fit_score": 60,
-      "id": "airdropbuzz-creator-campaign",
-      "manual": true,
-      "project": "AirdropBuzz",
-      "published_at": "2026-08-21",
-      "requirements": "Original content about AirdropBuzz or airdrops, in one of 5 formats (X, Telegram, article, YouTube, Reddit). Submit the published link on airdropbuzz.com/creator-campaign. Max 5 entries. No guaranteed earnings claims. Correction Dec 22, 2026: new entrants whose first entry arrives after Dec 21, 2026, 10:49 IST must complete five social steps, submit private participation proof by Dec 26 and get team approval before a prize can be confirmed.",
-      "reward_text": "1st $175, 2nd $125, 3rd $85, 4th $65, 5th $50, 6th to 10th $25 each, plus 100 BUZZ points per ranked creator. $625 USDC total. Contest, only placed entries are paid",
-      "reward_usd_est": 175,
-      "source": "AirdropBuzz official campaign page read Dec 23, 2026: LIVE, 4 days left, entries close Dec 26, 2026, 11:59 PM IST, which is Dec 26, 19:29 WAT, 334 creators joined, 427 entries approved, 625 USDC across top 10, no submission fee, new entrant verification rule still in force",
-      "summary": "AirdropBuzz, an airdrop discovery platform, is paying for original content about AirdropBuzz, airdrops, safety tools or Market Pulse: X posts and threads, Telegram posts, articles, YouTube videos or Reddit posts. Publish, then submit the link on the campaign page. Free to enter, up to 5 entries per creator, 114 creators joined and 157 entries approved so far. The deadline was extended from Nov 19 to Dec 26 because participation was lower than hoped. Rewards are competitive, not guaranteed. Off the Privacy x AI niche, but honest review content fits a creator page and the field is small.",
-      "title": "AirdropBuzz Creator Campaign, $625 USDC for Top 10 creators",
-      "type": "Campaign",
-      "url": "https://airdropbuzz.com/creator-campaign"
     },
     {
       "deadline": "",

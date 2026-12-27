@@ -1,5 +1,7 @@
 {
-  "updated_at": "2026-12-26 21:45 UTC",
-  "auto_count": 50,
-  "total": 120
+  "updated_at": "2026-12-27 04:46 UTC",
+  "auto_count": 48,
+  "total": 120,
+  "signals": 120,
+  "note": "Morning sweep Dec 27, 2026: added 6 manual signals (Zcash pqzcash Hinoki BLAKE2s and formal proof drafts Dec 26 to 27, Tangem hybrid post-quantum Ethereum transaction Dec 26, Coinbase deposit bug corporate cash Dec 25 amount unconfirmed, xrpc.sh zero KYC agent RPC with x402 self funding Dec 26, Liquid Co-Invest Agents limits Dec 26, weekly NFT sales $25.1M through Dec 26). Expired 6 signals dated Dec 19, now 8 days old. Tangem, xrpc.sh and Liquid added to watched_projects and project_categories. Money: added 1 (Binance TG Community Christmas Card Campaign, share of $1,000 USDC, winner split unstated, fit 60, closes Jan 3 23:59 UTC). Retired 1 money entry: AirdropBuzz Creator Campaign, official page shows submissions closed Dec 26, review in progress. Audit: OKX Orbit and Orbinum Genesis still current on primary pages, Transit listing open to Dec 28, Sparkling Christmas login wall deadline Dec 28. Held: Zakura and Ztreamer wallet query leakage follow-up needs primary PR check, Sahara cliff is a scheduled Aug calendar event, Lido Launchnodes exit off niche, Injective vote already on board from Dec 23."
 }

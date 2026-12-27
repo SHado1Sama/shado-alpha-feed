@@ -230,7 +230,10 @@
     "Finch",
     "Freenet",
     "Eunomia",
-    "Zakura"
+    "Zakura",
+    "Tangem",
+    "xrpc.sh",
+    "Liquid"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -526,6 +529,9 @@
     "Finch": "Agentic Wallet",
     "Freenet": "Privacy",
     "Eunomia": "Agentic Wallet",
-    "Zakura": "Privacy"
+    "Zakura": "Privacy",
+    "Tangem": "Privacy",
+    "xrpc.sh": "Agentic Wallet",
+    "Liquid": "Agentic Wallet"
   }
 }
