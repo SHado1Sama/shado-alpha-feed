@@ -1,6 +1,29 @@
 {
   "opportunities": [
     {
+      "id": "keldrin-builder-campaign-01-2026",
+      "manual": true,
+      "published_at": "2026-12-21",
+      "discovered_at": "2026-12-28",
+      "title": "keldrin Builder Campaign 01, $230 in cash and LLM credits across 3 winners for an agent or app on tokenized stock data, closes Jan 4",
+      "type": "Campaign",
+      "project": "keldrin",
+      "fit_score": 22,
+      "deadline": "2027-01-04T23:59:00Z",
+      "effort": "High",
+      "url": "https://usekeldrin.co/build",
+      "reward_text": "Official keldrin campaign page opened Dec 28, 2026: opens Dec 21, 2026, submissions close Jan 4, 2027 23:59 UTC, winners Jan 8. Headline $230 across 3 winners is mostly Bankr LLM credits: 1st $15 cash plus $100 credits, 2nd $10 cash plus $60 credits, 3rd $5 cash plus $40 credits. Cash paid in USDC on Base. No token purchase needed, holding $KELD gives no advantage, core API and MCP free with no key.",
+      "reward_usd_est": 30,
+      "summary": "A builder Campaign, not an ambassador program and not a content bounty. Honest fit is low: it needs a working agent or app with tagged API calls and a live link or demo, and the cash part is only $30 across all three places. The value is the LLM credits and a proof before action agent story that fits the Garden angle on agents checking facts before they spend.",
+      "angle": "Only if the build doubles as content: an agent that refuses to act without proof. Do not present tokenized stock data as trading advice, the rules ban it.",
+      "tags": [
+        "campaign",
+        "builder",
+        "ai-agent",
+        "usdc"
+      ]
+    },
+    {
       "id": "wegent-content-creators-bounty-2027",
       "manual": true,
       "published_at": "2026-12-26",
@@ -782,7 +805,7 @@
     },
     {
       "id": "rollercoin-creator-arena-2026",
-      "title": "RollerCoin Creator Arena, weekly USDT for top 5 per board plus RLT for qualifiers, Week 53 live Dec 21 to 27",
+      "title": "RollerCoin Creator Arena, weekly USDT for top 5 per board plus RLT for qualifiers, Week 53 live Dec 28 to Jan 3",
       "type": "Creator Platform",
       "project": "RollerCoin",
       "manual": true,
@@ -847,23 +870,6 @@
       "requirements": "Submit through FilmFreeway before Jan 1, 2027 16:59:59 JST, which is 07:59:59 UTC and 08:59:59 WAT on Jan 1, also stated as Dec 31, 2026 23:59:59 PST. Categories: Short Film and Animation at 1 to 10 minutes including credits, Commercial at 30 seconds plus or minus one second. The film must have been completed between Dec 1, 2025 and Jan 1, 2027, in .mp4 or .mov at Full HD or higher, with English subtitles if it has dialogue or narration. Generative AI must be used in at least one production stage and the tools and stages must be disclosed; films using AI only for cleanup or upscaling are not eligible. Already published or previously awarded films are eligible, and there is no limit on the number of films, one category per film. The Kling Award additionally needs at least 50 percent of the main body generated on Kling's official service with a Kling UID submitted. Free to enter, open to individuals and teams of any nationality; entrants under 18 need parent or guardian consent",
       "summary": "OMNI TOKYO 2027 is a free, first-edition AI film festival in Tokyo paying over ¥500,000 across at least eight awards, and it accepts films that have already screened or been posted online, which makes it a low-cost second stop for an AI short finished this year. The cash per award is modest, roughly $650 to $700 for a top prize at late-2026 rates, so the real return is the Tokyo screening, the named film-industry jury and a festival credit that travels to future OMNI events. Fit is moderate for a creator with finished AI film work and English subtitles ready, and low for anyone starting a film from zero in the next three weeks. This is a time-boxed festival Campaign with cash awards, not an ambassador program.",
       "source": "Official OMNI TOKYO 2027 site at omnitokyo.com/2027, read Dec 11, 2026: entries open on FilmFreeway and close Jan 1, 2027 16:59:59 JST, over ¥500,000 in prizes with the category and sponsor awards listed on the page, festival day Jan 16, 2027 at Digital Hollywood University, Surugadai Hall, Tokyo"
-    },
-    {
-      "id": "superteam-transit-create-and-earn-2026",
-      "title": "Transit Create and Earn bounty, 1,000 USDC across 30 winners for an X post, thread or video, closes Dec 28 16:59 WAT",
-      "project": "Transit Finance",
-      "type": "Bounty",
-      "url": "https://superteam.fun/earn/listing/create-and-earn-with-transit-share-your-trading-experience",
-      "reward_text": "Superteam listing, live-checked Dec 11, 2026 16:40 UTC: sidebar and body now agree on a 1,000 USDC total prize pool across 30 winners, 150 USDC for 1st, 100 USDC for 2nd, 70 USDC for 3rd, 40 USDC each for 4th to 10th, and 20 USDC each for 20 bonus winners. Winner announcement by Jan 1, 2027. This corrects the Dec 11 morning reading of $2,000 across three prizes, which the live page no longer shows",
-      "reward_usd_est": 1000,
-      "deadline": "2026-12-28T15:59:00Z",
-      "effort": "Low",
-      "fit_score": 50,
-      "manual": true,
-      "published_at": "2026-12-10",
-      "requirements": "Publish an original X thread, article or review of at least 200 words, or a video of at least 60 seconds on X, YouTube or TikTok, tagging @Transit_Finance. Cover two mandatory points from the listing: the 0.3 percent base aggregation fee and multichain swap and bridge support across 31 blockchains; entry must include Solana related content. Submit the public link through Superteam Earn before the deadline. Original work only; manipulated engagement disqualifies. No fee, deposit or token purchase is stated; a live swap demo is an example angle, not a requirement. Deadline note: Superteam shows a live countdown rather than a printed date; at 05:42 WAT on Dec 11 it read 17d 11h 17m remaining, which calculates to about Dec 28, 2026 15:59 UTC (16:59 WAT), so submit well before that",
-      "summary": "Transit Finance is paying 1,000 USDC across 30 winners for original X posts, threads or videos about its multichain swap and bridge experience, and long-form X posts are accepted, which matches the house writing style. Thirty paid places make the odds materially better than a three-prize pool, and the top prize of 150 USDC is modest, so this is a volume play rather than a headline prize. The honest limits: judging is split evenly between team evaluation and views and engagement, which works against a 2,500 follower page, 230 submissions were already in at the Dec 11 live check, and the topic is trading infrastructure, so the angle needs a self-custody and control frame, what the aggregator does with your funds and who signs, to stay on brand. This is a one-off Bounty on Superteam Earn, not an ambassador program.",
-      "source": "Official Superteam Earn listing, live-checked 2026-12-11 at 16:40 UTC: Submissions Open badge, 230 submissions, countdown 16d 23h 19m remaining calculating to about Dec 28, 2026 15:59 UTC, sidebar 1,000 USDC total (150, 100, 70, 40 each for 4th to 10th, 20 each for 20 bonus), winner announcement by Jan 1, 2027; listing published 2026-12-10. Corrects the morning sidebar reading of $2,000, which the live page no longer shows"
     },
     {
       "id": "flick-ai-film-festival-2027",
