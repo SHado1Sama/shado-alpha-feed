@@ -1,7 +1,5 @@
 {
-  "updated_at": "2026-12-28 16:45 UTC",
+  "updated_at": "2026-12-28 16:42 UTC",
   "auto_count": 45,
-  "total": 126,
-  "signals": 126,
-  "note": "Evening sweep Dec 28, 2026: added 6 manual Privacy Project Watch signals, all merged Dec 28 and unannounced (Gloam whitepaper 0.7 private finance and yield draft, yield not open; zk.money error reports keep only arrival hour; Zama SDK v4 removes cleartext subpath, cleartext still at package root; Miden upgraded private accounts keep full code for backup; Zcash recovery scan priority for paper wallets; Midnight ledger 10 action cap). Expired 0 signals, Dec 21 stories are exactly 7 days old. Money: added 1 (keldrin Builder Campaign 01, $230 cash and credits across 3, cash only $30 total, fit 22, closes Jan 4). Retired 1 (Transit Create and Earn bounty, deadline Dec 28 15:59 UTC passed). RollerCoin title corrected to Week 53 Dec 28 to Jan 3. Held or rejected: Injective Frontier launch date Dec 28 in secondary copies is wrong, proposal gives no launch date and vote story already on board; BNB Chain AtomicCall whitepaper is Dec 14, not fresh; Paygent and ChatGPT Wallet republications already rejected in the morning; De1 Ambassador pays points only with no cash stated and form not recovered, not listed; BKG New Year campaign needs spot trades on 3 days, rejected as trade gated; Binance Dec 28 notices were Monad stablecoin transfers and JOE and WAXP route endings, no Alpha launch. Privacy GitHub merged PRs checked Dec 28 across Zama, Miden, Midnight, Gloam, Zcash, Privacy Pools and zkmoney."
+  "total": 120
 }
