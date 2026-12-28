@@ -1,5 +1,7 @@
 {
-  "updated_at": "2026-12-28 01:01 UTC",
+  "updated_at": "2026-12-28 04:45 UTC",
   "auto_count": 50,
-  "total": 120
+  "total": 120,
+  "signals": 120,
+  "note": "Morning sweep Dec 28, 2026: added 4 manual signals (DeepMind Gemini cryptanalysis safeguards Dec 27, Zcash Zinder post-quantum lookups merged Dec 27, Gloam Stellar spare third owner key and stop deposits merged Dec 26 testnet only, Miden wallet balance refresh fix merged Dec 27). Expired 4 signals older than 7 days. Money: added 2 (Zerliq Trend Scout Bounty 150 USDC across 8, fit 42, closes Jan 16; Wegent Content Creators Bounty, package plus referral commission, fit 24, closes Jan 31). RollerCoin rolled to Week 53 live Dec 28 to Jan 3. Retired 0. Held: Gunzilla GUNZ mainnet still halted since Dec 24 with no restart date at Dec 27 explorer check, exact primary X post URL still not recovered. Rejected as old: Paygent Nigeria launch was Dec 16, republished Dec 28. ChatGPT Wallet original Nov 17, updated Dec 27, not fresh. Solana University Ambassador closes Jan 8 but needs enrolled undergraduates graduating May 2027 or later, not a fit, not listed. Binance Alpha: no new scheduled launch in feed, Capricorn competition Dec 24 already known. Privacy GitHub checked: Gloam, zkmoney, Zcash, Midnight, Miden merged PRs to Dec 28, no other user felt feature."
 }

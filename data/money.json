@@ -1,6 +1,52 @@
 {
   "opportunities": [
     {
+      "id": "wegent-content-creators-bounty-2027",
+      "manual": true,
+      "published_at": "2026-12-26",
+      "discovered_at": "2026-12-28",
+      "title": "Wegent Content Creators Bounty, top 5 get a free 3 month Starter package and qualifiers can earn 50 percent referral commission, 7 posts by Jan 31",
+      "type": "Bounty",
+      "project": "Wegent",
+      "fit_score": 24,
+      "deadline": "2027-01-31T23:59:00Z",
+      "effort": "High",
+      "url": "https://wegent.io/bounties/wegent-content-creators",
+      "reward_text": "Official Wegent bounty page opened Dec 28, 2026: opens Dec 26, 2026, closes Jan 31, 2027 23:59 UTC. Top 5 each get a free 3 month Starter package. Cash only comes as 50 percent commission if you qualify with at least 7 posts and refer at least 1 confirmed paid member: 9.50 USDC per Starter, 5.50 USDC per monthly Member payment, 49.50 USDC per Partner year, paid Feb 1, 2027 on Solana. No entry fee stated.",
+      "reward_usd_est": 0,
+      "summary": "A one-off Bounty, not an ambassador program. Honest fit is low: seven substantial posts for a package, with cash gated on bringing a paying member through your referral link, and conversions are 30 percent of the score. Web3 careers content sits beside the Garden niche, not inside it.",
+      "angle": "Only worth it if the seven posts double as a real Web3 careers series for his audience. Do not promise jobs or income, the rules ban it.",
+      "tags": [
+        "bounty",
+        "creator",
+        "x",
+        "referral"
+      ]
+    },
+    {
+      "id": "zerliq-trend-scout-bounty-2027",
+      "manual": true,
+      "published_at": "2026-12-28",
+      "discovered_at": "2026-12-28",
+      "title": "Zerliq Trend Scout Bounty, 150 USDC across 8 winners for a five post X thread on a live trend, closes Jan 16",
+      "type": "Bounty",
+      "project": "Zerliq",
+      "fit_score": 42,
+      "deadline": "2027-01-16",
+      "effort": "Medium",
+      "url": "http://zerliq.com/blog/trend-scout-bounty",
+      "reward_text": "Official Zerliq bounty page opened Dec 28, 2026: 150 USDC total, 50 for 1st, 30 for 2nd, 20 for 3rd, 10 each for 4th to 8th, one prize per person. Deadline Jan 16, 2027 23:59, exact timezone shown on the Superteam Earn page. No fee, no token launch, no wallet connection and no purchase required. Entry is submitted on Superteam Earn.",
+      "reward_usd_est": 10,
+      "summary": "A one-off Bounty, not an ambassador program. Follower count and likes do not count, which helps a 2,500 follower page, and the work is research and storytelling. Honest limits: the pool is small, Zerliq is a Solana token launchpad outside the Privacy x AI niche, and the thread must carry a Paid Partnership label and a screenshot from the platform.",
+      "angle": "Pick a privacy or AI trend with a real origin story, show the research trail, and keep the token idea clearly hypothetical with no profit language.",
+      "tags": [
+        "bounty",
+        "superteam",
+        "x",
+        "thread"
+      ]
+    },
+    {
       "id": "emergent-ai-video-fest-2026",
       "manual": true,
       "published_at": "2026-12-27",
@@ -736,19 +782,19 @@
     },
     {
       "id": "rollercoin-creator-arena-2026",
-      "title": "RollerCoin Creator Arena, weekly USDT for top 5 per board plus RLT for qualifiers, Week 52 live Dec 21 to 27",
+      "title": "RollerCoin Creator Arena, weekly USDT for top 5 per board plus RLT for qualifiers, Week 53 live Dec 21 to 27",
       "type": "Creator Platform",
       "project": "RollerCoin",
       "manual": true,
       "published_at": "2026-12-14",
-      "deadline": "2026-12-27T21:59:00Z",
+      "deadline": "2027-01-03T21:59:00Z",
       "url": "https://creators.rollercoin.com/?board=x",
       "reward_text": "Official Creator Arena page read Dec 21, 2026: Week 52 live Dec 21 to 27, ends Sun 22:59 CET which is 22:59 WAT, top 5 per board take the USDT, every qualifier earns RLT, 200 views in a week qualifies, per winner USDT split not published so no per winner amount is stated, RLT is in game currency",
       "reward_usd_est": null,
       "effort": "Low",
       "fit_score": 35,
       "requirements": "Apply with the Google Form linked from the official page, the team adds you to the board, post about RollerCoin on YouTube, X or TikTok, 200 views in a week qualifies. No fee, deposit or token purchase stated. Nigeria eligibility is not stated on the page, confirm at application. Week 52 runs Dec 21 to 27, 2026, then weekly rounds continue",
-      "summary": "A weekly creator leaderboard for a crypto mining game, Week 52 live now with a fresh board. Honest limits: only the top 5 per board take USDT, the rest is RLT in game currency, the weekly USDT split is unpublished, and mining game content sits off the Privacy x AI core. Low fit, listed because it is live, weekly and free to enter.",
+      "summary": "A weekly creator leaderboard for a crypto mining game, Week 52 live now with a fresh board. Honest limits: only the top 5 per board take USDT, the rest is RLT in game currency, the weekly USDT split is unpublished, and mining game content sits off the Privacy x AI core. Low fit, listed because it is live, weekly and free to enter. Rolled over Dec 28, 2026: Week 53 is live Dec 28 to Jan 3, ends Sunday 22:59 CET, Week 52 rewards being calculated, verified on the official Creator Arena page.",
       "source": "Official RollerCoin Creator Arena page read Dec 21, 2026: Week 52 live Dec 21 to 27 ends Sun 22:59 CET, Week 51 rewards being calculated"
     },
     {
