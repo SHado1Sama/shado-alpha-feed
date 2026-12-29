@@ -1,6 +1,52 @@
 {
   "opportunities": [
     {
+      "id": "adc-106-capcut-ai-filmmaking-2026",
+      "manual": true,
+      "published_at": "2026-12-29",
+      "discovered_at": "2026-12-29",
+      "title": "ADC 106th Annual Awards AI Filmmaking CapCut AI Campaign, $36,000 cash across 12 places for a solo holiday film, free entry, closes Mar 5",
+      "type": "Campaign",
+      "project": "ADC Awards and CapCut AI",
+      "fit_score": 42,
+      "deadline": "2027-03-05T23:59:00Z",
+      "effort": "High",
+      "url": "https://www.oneclub.org/press/-adc106-capcutai-launch",
+      "reward_text": "Official One Club press page opened Dec 29, 2026: free to enter, $36,000 cash total. Gold $8,000 for 1, Silver $4,000 each for 3, Bronze $2,000 each for 6, Social Impact $2,000 for 1, plus $2,000 for strongest social performance among Gold, Silver or Bronze winners. CapCut AI credits application deadline Feb 20, 2027, final entry Mar 5, 2027. No fee, deposit or token purchase to enter.",
+      "reward_usd_est": 36000,
+      "summary": "A Campaign, not an ambassador program. Brief is The Solo Agency, make a holiday film solo with CapCut AI. Free entry and a free credits route help a small creator, held down by professional competition, only 12 cash places, and the need to build mainly in CapCut AI.",
+      "angle": "One person, one AI studio, a holiday film that rivals a crew production. Test what a solo creator can actually ship with CapCut AI and show the workflow, not just the result.",
+      "tags": [
+        "campaign",
+        "ai-film",
+        "capcut",
+        "cash"
+      ]
+    },
+    {
+      "id": "eu-china-film-festival-ai-cinema-2026",
+      "manual": true,
+      "published_at": "2026-12-08",
+      "discovered_at": "2026-12-29",
+      "title": "9th EU-China Film Festival AI Cinema Campaign, EUR 18,000 across 18 places at EUR 1,000 each for an AI short, free worldwide, closes Mar 15",
+      "type": "Campaign",
+      "project": "EU-China Film Festival",
+      "fit_score": 38,
+      "deadline": "2027-03-15T22:59:00Z",
+      "effort": "Medium",
+      "url": "https://www.eucnff.com/ai-cinema/call-for-entries-en/",
+      "reward_text": "Official call for entries opened Dec 29, 2026: entries opened Dec 8, 2026 and close Mar 15, 2027 23:59 Brussels time, both streams free. Film Competition has 18 winning places at EUR 1,000 each, EUR 18,000 total, one China-produced and one international place per award. Works completed on or after Jan 1, 2024 are eligible, including previously released works. No fee, deposit or token purchase.",
+      "reward_usd_est": 18000,
+      "summary": "A Campaign, not an ambassador program. An existing AI short could enter with little extra production, held down by 18 cash places across a global field and a 3 year non-commercial screening licence on submission, which the official page states plainly.",
+      "angle": "An AI short already made for YouTube can compete for EUR 1,000 without a new production budget. The honest test is the rights licence and whether a small creator should sign it.",
+      "tags": [
+        "campaign",
+        "ai-film",
+        "festival",
+        "cash"
+      ]
+    },
+    {
       "id": "keldrin-builder-campaign-01-2026",
       "manual": true,
       "published_at": "2026-12-21",
@@ -751,23 +797,6 @@
       "requirements": "Enter via the form on the official site by Feb 8, 2027 23:59 JST (15:59 WAT). One film of 1 to 3 minutes including credits, Live Action or Animation, generative AI as a major production element, declare every AI tool, stage and source material. Open to everyone regardless of nationality, up to 3 works per category, past films eligible if they never won an award, submit a viewable video URL and keep it live until Apr 30, 2027. Japanese or English, other languages need Japanese or English subtitles. Copyright stays with the entrant, organisers get a free worldwide unlimited publicity and screening licence. Confirm bank transfer route to Nigeria before entering",
       "summary": "A first edition Japanese AI film contest with a long runway to February, a short 1 to 3 minute format that suits an explainer creator, and no tool lock-in, any AI tools count. Honest limits: only seven films win anything, the Grand Prix carries a required Tokyo trip with travel support capped well below a Nigeria to Tokyo fare, prizes are yen by bank transfer before withholding tax, and the publicity licence is broad and unlimited in time. A low cost entry with an existing or purpose made short, not a reason to build a film from scratch. This is a time-boxed Campaign, not an ambassador program.",
       "source": "Official BLOOM guidelines at bloom-aicontest.com/guidelines, read Dec 15, 2026: entry Dec 4, 2026 to Feb 8, 2027 23:59 JST, 1,000,000 JPY across 7 awards, no entry fee stated"
-    },
-    {
-      "id": "sparkling-christmas-creator-campaign-2026",
-      "title": "Sparkling Christmas Creator Campaign on The Republic, 1,000 USDT creator pool with top 20 board, daily boxes and Santa Box draw, Dec 14 to 28",
-      "type": "Campaign",
-      "project": "Sparkling",
-      "manual": true,
-      "published_at": "2026-12-14",
-      "deadline": "2026-12-28",
-      "url": "https://republic.legion.cc/",
-      "reward_text": "Company announcement dated Dec 14, 2026: 1,000 USDT to the creator campaign, half to the top 20 creators on the board with the per winner split unpublished, a quarter to daily mystery boxes Dec 14 to 27, a quarter to a Santa Box holding 250 USDT for up to 20 winners drawn Dec 28. Top 20 also get a $25 Legion Guaranteed Allocation each, which is a right to buy tokens at sale price, not free tokens, and winners pay for the tokens themselves. Top five also win Upscale prop trading challenges, which are trading tests, not cash",
-      "reward_usd_est": 1000,
-      "effort": "High",
-      "fit_score": 25,
-      "requirements": "Sign in on The Republic with Discord, submit Sparkling referral code, Upscale UID and screenshots of following Sparkling, Upscale, Legion and James Turner on X and joining Sparkling on Telegram. Save a personal Sparkling referral link on the campaign page and submit posts for approval, up to 3 a day and 42 total, ranked 10 points per approved post plus 1 per 1,000 verified views. No entry fee stated for the creator campaign, the separate trader campaign requires trading volume and is not this entry. Geographic restrictions apply to the app including the United States and United Kingdom, Nigeria eligibility is not stated, confirm before posting. Campaign page itself sits behind Discord sign-in and was not read directly, exact closing time on Dec 28 is not stated",
-      "summary": "A live Christmas creator leaderboard from an AI agent trading app, announced Dec 14 and running to Dec 28, with a small 1,000 USDT creator pool split three ways. Honest limits: the top 20 share only 500 USDT with no published split, ranking rewards post volume and views so a 2,500 follower page starts behind, entry is referral driven for a perpetuals and prediction markets app well outside the Privacy x AI core, and the allocation and prop challenge extras are not cash. Listed because it is live, dated and free to enter, scored low. This is a Campaign, not an ambassador program.",
-      "source": "Sparkling company announcement via GlobeNewswire, Dec 14, 2026, read Dec 15, 2026, participation at republic.legion.cc, campaign page behind Discord sign-in not read directly"
     },
     {
       "id": "superteam-build-station-race-updates-2026",

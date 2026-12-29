@@ -234,7 +234,8 @@
     "Tangem",
     "xrpc.sh",
     "Liquid",
-    "Litecoin"
+    "Litecoin",
+    "x402 Inc"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -534,6 +535,7 @@
     "Tangem": "Privacy",
     "xrpc.sh": "Agentic Wallet",
     "Liquid": "Agentic Wallet",
-    "Litecoin": "Privacy"
+    "Litecoin": "Privacy",
+    "x402 Inc": "Agentic Wallet"
   }
 }
