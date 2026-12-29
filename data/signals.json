@@ -2155,7 +2155,7 @@
       "url": "https://www.coingecko.com/en/coins/magma-finance",
       "category": "Web3",
       "type": "News",
-      "summary": "Magma Finance is in CoinGecko's top trending searches in the last 24 hours, rank #78.",
+      "summary": "Magma Finance is in CoinGecko's top trending searches in the last 24 hours, rank #77.",
       "angle": "",
       "score": 40,
       "published_at": "2026-12-29",
@@ -2232,15 +2232,15 @@
       "tags": []
     },
     {
-      "id": "auto-trending-on-coingecko-pump-fun-pump",
-      "title": "Trending on CoinGecko: Pump.fun (PUMP)",
+      "id": "auto-trending-on-coingecko-cetus-protocol-cetus",
+      "title": "Trending on CoinGecko: Cetus Protocol (CETUS)",
       "project": "",
       "source": "CoinGecko Trending",
       "source_type": "api",
-      "url": "https://www.coingecko.com/en/coins/pump-fun",
+      "url": "https://www.coingecko.com/en/coins/cetus-protocol",
       "category": "Web3",
       "type": "News",
-      "summary": "Pump.fun is in CoinGecko's top trending searches in the last 24 hours, rank #59.",
+      "summary": "Cetus Protocol is in CoinGecko's top trending searches in the last 24 hours, rank #815.",
       "angle": "",
       "score": 40,
       "published_at": "2026-12-29",
@@ -2249,15 +2249,15 @@
       "tags": []
     },
     {
-      "id": "auto-trending-on-coingecko-skyai-skyai",
-      "title": "Trending on CoinGecko: SkyAI (SKYAI)",
+      "id": "auto-trending-on-coingecko-pump-fun-pump",
+      "title": "Trending on CoinGecko: Pump.fun (PUMP)",
       "project": "",
       "source": "CoinGecko Trending",
       "source_type": "api",
-      "url": "https://www.coingecko.com/en/coins/skyai",
+      "url": "https://www.coingecko.com/en/coins/pump-fun",
       "category": "Web3",
       "type": "News",
-      "summary": "SkyAI is in CoinGecko's top trending searches in the last 24 hours, rank #601.",
+      "summary": "Pump.fun is in CoinGecko's top trending searches in the last 24 hours, rank #58.",
       "angle": "",
       "score": 40,
       "published_at": "2026-12-29",
@@ -2476,43 +2476,23 @@
       ]
     },
     {
-      "id": "auto-miden-release-wallet-v1-19-8",
-      "title": "Miden release: wallet v1.19.8",
-      "project": "Miden",
-      "source": "GitHub Project Watch",
-      "source_type": "github",
-      "url": "https://github.com/0xMiden/wallet/releases/tag/v1.19.8",
-      "category": "Privacy",
-      "type": "Project Watch",
-      "summary": "v1.19.8. - [FIX][all] Keep swaps available when Binance misses a price by checking Kraken's direct USD markets for all affected tokens. Batch and limit Kraken requests, and keep each previous market price only until its original ten-minute expiry.\n- [FIX][all] Defer stale follow-up ID rejection until after help selection on combined command-assistant prompts, expand threat and ",
-      "angle": "",
-      "score": 78,
-      "published_at": "2026-12-24",
-      "discovered_at": "2026-12-29",
-      "manual": false,
-      "tags": [
-        "miden",
-        "release"
-      ]
-    },
-    {
-      "id": "auto-midnight-release-midnight-node-node-2-2-0-rc-1",
-      "title": "Midnight release: midnight-node node-2.2.0-rc.1",
+      "id": "auto-midnight-dev-activity-midnight-docs",
+      "title": "Midnight dev activity: midnight-docs",
       "project": "Midnight",
       "source": "GitHub Project Watch",
       "source_type": "github",
-      "url": "https://github.com/midnightntwrk/midnight-node/releases/tag/node-2.2.0-rc.1",
+      "url": "https://github.com/midnightntwrk/midnight-docs",
       "category": "Privacy",
       "type": "Project Watch",
-      "summary": "node-2.2.0-rc.1. # node 2.2.0-rc.1\n\n## Metadata\n\n- **Release type**: minor\n  - The version moves from 2.1.300 to 2.2.0; the runtime does not change.\n- **Date**: 2026-12-23\n- **Sister-line note**: This release is on the 2.x line and follows node 2.1.300. The 3.0 pre-releases are a separate development line and cannot replace this one.\n- **Environment**: Preview\n- **Released arti",
+      "summary": "Source for the official Midnight developer documentation site (docs.midnight.network), built with Docusaurus.",
       "angle": "",
-      "score": 78,
-      "published_at": "2026-12-23",
+      "score": 70,
+      "published_at": "2026-12-29",
       "discovered_at": "2026-12-29",
       "manual": false,
       "tags": [
         "midnight",
-        "release"
+        "development"
       ]
     },
     {
@@ -2572,6 +2552,26 @@
       "manual": false,
       "tags": [
         "aleo",
+        "development"
+      ]
+    },
+    {
+      "id": "auto-prime-intellect-dev-activity-prime-agent",
+      "title": "Prime Intellect dev activity: prime-agent",
+      "project": "Prime Intellect",
+      "source": "GitHub Project Watch",
+      "source_type": "github",
+      "url": "https://github.com/PrimeIntellect-ai/prime-agent",
+      "category": "AI",
+      "type": "Project Watch",
+      "summary": "A self-improving RLM agent for coding workflows and long-running autonomous tasks.",
+      "angle": "",
+      "score": 70,
+      "published_at": "2026-12-29",
+      "discovered_at": "2026-12-29",
+      "manual": false,
+      "tags": [
+        "prime intellect",
         "development"
       ]
     }
