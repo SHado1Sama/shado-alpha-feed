@@ -1,5 +1,7 @@
 {
-  "updated_at": "2026-12-29 06:59 UTC",
+  "updated_at": "2026-12-29 16:45 UTC",
   "auto_count": 41,
-  "total": 117
+  "total": 123,
+  "signals": 123,
+  "note": "Evening sweep Dec 29, 2026: added 6 manual signals (Zcash Hinoki NU9 unveiling, Zcash 50,000 ZEC NSM donation paused until ZIP 1018 active, Starknet merged mining poll 94.08 percent, Mina stable 4.0.6, Binance Alpha COAI fourth wave, MPP agents pay without accounts). Expired 0, oldest board stories are Dec 22, exactly 7 days old. Money: added 0, nothing new passed the rules (Transit Finance bounty closed Dec 28, WebBrain ambassadors are unpaid volunteers, Nureta holiday contest needs paid scenes, Society Protocol already listed). Corrected 1: Orbinum Genesis Season 1 re-verified active on official docs, Genesis pool closes Dec 31, 2026 then monthly pools. Dated Superteam entries re-checked open on listing pages: AI in Action, TokenPocket, Build Station. Held: Mistral Vibe breach still no primary opened, Binance EU closures known since November, GitHub privacy merges from morning hold still not re-verified with PR bodies."
 }

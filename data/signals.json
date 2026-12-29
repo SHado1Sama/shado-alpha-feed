@@ -1,6 +1,142 @@
 {
   "signals": [
     {
+      "id": "zcash-hinoki-post-quantum-nu9-2026-12-29",
+      "title": "Zcash unveils Hinoki Dec 29 for NU9 in January: hash based proofs replace elliptic curve checks in Ironwood, about 4.4 million ZEC stays in place, audits only started Dec 28",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "project": "Zcash",
+      "score": 94,
+      "manual": true,
+      "published_at": "2026-12-29",
+      "discovered_at": "2026-12-29",
+      "url": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
+      "source": "CoinDesk published Dec 29, 2026 10:36 EST, opened Dec 29, reporting Zakura technical details and Sean Bowe announcement the same day. Cross checked against Zakura announcement reporting: 68 KiB standard proof, 529 ms prove and 42 ms verify on iPhone 16e, zkSecurity and osec reviews began Dec 28.",
+      "source_type": "news",
+      "summary": "Announced, not live, no NU9 activation block set. Hinoki would swap the elliptic curve proofs that verify shielded payments for hash based post-quantum proofs, paired with Bonsai Lite signatures checked inside the circuit. Ironwood keeps operating and funds need no migration to a new pool, though older holdings need a key switch step before spending under the new rules. Ironwood holds about 4.4 million ZEC, about 26 percent of supply. January is a target while audits and formal verification run, and note encryption still depends on elliptic curves with space reserved for a later replacement.",
+      "angle": "The privacy chain is replacing the lock while the money stays in the vault. Teach proof versus signature in plain words, what users must do (nothing yet, then a key switch), and why a January target with audits started Dec 28 is a schedule to watch, not a promise.",
+      "tags": [
+        "privacy",
+        "zcash",
+        "hinoki",
+        "post-quantum",
+        "nu9"
+      ]
+    },
+    {
+      "id": "zcash-nsm-50000-zec-donation-paused-2026-12-29",
+      "title": "Zcash 50,000 ZEC NSM donation proposed Dec 28, then paused Dec 29: grants committee voted unanimously Dec 23, foundation says no board vote until ZIP 1018 is marked active",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "project": "Zcash",
+      "score": 90,
+      "manual": true,
+      "published_at": "2026-12-28",
+      "discovered_at": "2026-12-29",
+      "url": "https://forum.zcashcommunity.com/t/proposed-nsm-donation-in-accordance-with-zip-1018/60583",
+      "source": "Zcash Community Forum thread opened Dec 29, 2026: Financial Privacy Foundation post Dec 28 13:57 UTC, ZCG direction Dec 28 13:58 UTC, objection on ZIP 1018 draft status, and FPF reply Dec 29 15:47 UTC.",
+      "source_type": "governance",
+      "summary": "Proposed, not moved, no transaction published. The foundation would remove 50,000 ZEC of Zcash Community Grants funds from circulation into the Network Sustainability Mechanism for future reissuance through block rewards, not a burn. Three conditions were listed: ZIP 1018 effective (in progress, ZIP 233 active), written ZCG direction (done, unanimous vote Dec 23), and a foundation board resolution. On Dec 29 the foundation said no board vote will occur until ZIP 1018 is marked active, after an objection that it still reads Draft and objections remain unaddressed.",
+      "angle": "Governance is the privacy story here. Who can move 50,000 ZEC, a committee vote, a foundation board, or a ZIP that is still Draft? Ask readers which check they would want before treasury coins leave circulation.",
+      "tags": [
+        "privacy",
+        "zcash",
+        "governance",
+        "nsm",
+        "zip-1018"
+      ]
+    },
+    {
+      "id": "starknet-bitcoin-merged-mining-poll-94-2026-12-29",
+      "title": "Starknet Bitcoin merged mining poll closes Dec 29 at 94.08 percent in favour: 150 votes, 1.03 billion STRK, non-binding, no mining pools connected yet",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "project": "Starknet",
+      "score": 86,
+      "manual": true,
+      "published_at": "2026-12-29",
+      "discovered_at": "2026-12-29",
+      "url": "https://onchainbeat.com/news/2026/12/starknet-vote-backs-bitcoin-merged-mining-with-94-support/",
+      "source": "OnchainBeat published Dec 29, 2026 15:57 UTC, opened Dec 29, counting the official Starknet governance poll records. Tally cross checked: 94.08 percent for, 3.34 against, 2.59 abstain, 150 votes.",
+      "source_type": "governance",
+      "summary": "Poll closed, design backed, nothing approved for mainnet. The planned Starknet L1 would use proof of work secured by Bitcoin merged mining, with miners earning STRK on top of bitcoin rewards and a finality rule that finalized blocks cannot be reversed. About 71 percent of voting power was staked STRK and four staking addresses supplied 47 percent, all in favour. Open questions remain: no minimum Bitcoin mining share set for launch, how miners get paid without cutting staking rewards or minting much new STRK, and public code still mines against a simulated Bitcoin job.",
+      "angle": "94 percent sounds like consensus until you count 150 votes and four addresses carrying 47 percent. Teach merged mining simply, then ask who really decided and what proof would make it real: pools connected, not a poll.",
+      "tags": [
+        "privacy",
+        "starknet",
+        "governance",
+        "bitcoin",
+        "merged-mining"
+      ]
+    },
+    {
+      "id": "mina-stable-4-0-6-mainnet-devnet-2026-12-28",
+      "title": "Mina ships stable 4.0.6 for mainnet and devnet Dec 28: Mesa stability release, proofs and chain ids unchanged, optional signed GraphQL requests for node operators",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "project": "Mina",
+      "score": 80,
+      "manual": true,
+      "published_at": "2026-12-28",
+      "discovered_at": "2026-12-29",
+      "url": "https://newreleases.io/project/github/MinaProtocol/mina/release/4.0.6",
+      "source": "MinaProtocol/mina GitHub release notes published Dec 28, 2026 17:15 UTC, opened Dec 29 via the release mirror carrying the full o1Labs notes.",
+      "source_type": "github",
+      "summary": "Live release, operators told to upgrade. 4.0.6 is a stability release for the Mesa networks with chain ids, verification keys, proofs and archive database schema unchanged from 4.0.5, so no hard fork and no user migration. Node changes drop an unused ledger cache copy and daemon bloat, networking stops duplicate address broadcasts every 5 seconds, and a new flag lets the GraphQL server accept only signed requests. Rosetta package halves in size and installs standalone. Known issue: a failed peer list download can stop the daemon, restart it.",
+      "angle": "Boring releases keep privacy chains alive. The teachable bit is optional signed GraphQL: who is allowed to ask your node questions, and why unchanged proofs mean users do nothing while operators upgrade.",
+      "tags": [
+        "privacy",
+        "mina",
+        "release",
+        "node-operators"
+      ]
+    },
+    {
+      "id": "binance-alpha-coai-fourth-wave-2026-12-29",
+      "title": "Binance Alpha opens fourth ChainOpera AI airdrop wave Dec 29: 194 COAI for 245 plus Alpha points, claim costs 15 points, confirm within 24 hours or forfeit",
+      "category": "Launches & Airdrops",
+      "type": "Launch",
+      "project": "Binance",
+      "score": 78,
+      "manual": true,
+      "published_at": "2026-12-29",
+      "discovered_at": "2026-12-29",
+      "url": "https://www.panews.io/articles/01a2c140-a3db-73a0-9564-f322212aef3b",
+      "source": "PANews published Dec 29, 2026 10:02 UTC, opened Dec 29, reporting the Binance Wallet announcement. Cross checked against BlockBeats and CoinCamps flash reports the same day with identical terms. Confirm in the Binance app Alpha event page before acting.",
+      "source_type": "news",
+      "summary": "Claim open Dec 29, first come first served. Users with at least 245 Binance Alpha points can claim 194 COAI, claiming consumes 15 Alpha points, and the threshold drops by 5 points every 5 minutes if the pool is not fully distributed. Claims must be confirmed on the Alpha event page within 24 hours or the allocation is forfeited. This is a points gated claim, not a free mint for everyone, and no value is promised.",
+      "angle": "Alpha points are a currency you spend to claim. Break down the real cost, 245 to enter and 15 spent, the falling threshold game, and the 24 hour confirm trap that quietly forfeits allocations.",
+      "tags": [
+        "binance-alpha",
+        "airdrop",
+        "coai",
+        "points"
+      ]
+    },
+    {
+      "id": "mpp-agents-pay-without-accounts-2026-12-29",
+      "title": "How agents pay without accounts, Dec 29: HTTP 402 plus Machine Payments Protocol live on Tempo, Stripe, Visa and Lightning rails, stablecoin spend capped by what you fund",
+      "category": "Agentic Wallet",
+      "type": "Project Watch",
+      "project": "Tempo",
+      "score": 84,
+      "manual": true,
+      "published_at": "2026-12-29",
+      "discovered_at": "2026-12-29",
+      "url": "https://gakonst.com/writings/how-to-get-paid-by-agents",
+      "source": "Georgios Konstantopoulos essay published Dec 29, 2026, opened Dec 29, with live Tempo mainnet demos and production constants. Claims about other firms are the author reporting, treat as leads.",
+      "source_type": "blog",
+      "summary": "Explainer with live demos, not a new launch. An agent hits an endpoint, gets a 402 price, pays with a wallet and gets the result, no signup, OAuth or API key. The same flow can settle on Tempo stablecoins, Stripe or Visa cards, or Lightning, down to a cent by stablecoin. The governance point for the Garden: stablecoins are debit only, so an agent can only spend what you funded under hard caps, while card rails add credit and chargebacks. Wallets also become machine identity, with email, subscriber or KYC checks inside the payment flow.",
+      "angle": "Agents die at checkout forms. Teach the 402 loop in plain words, then the control question: funded balance with caps versus a card with credit, and what identity check happens before a cent settles.",
+      "tags": [
+        "agentic-wallet",
+        "mpp",
+        "x402",
+        "machine-payments",
+        "tempo"
+      ]
+    },
+    {
       "id": "zcash-sapling-miner-poll-early-tally-2026-12-28",
       "title": "Zcash Sapling miner poll opens Dec 28: all 196 ballots so far back a Jan 12 pause, 95.2 percent of tallied blocks gave no answer, advisory only",
       "category": "Privacy",
