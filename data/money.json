@@ -1,6 +1,29 @@
 {
   "opportunities": [
     {
+      "id": "sigmanode-video-creation-contest-2026",
+      "manual": true,
+      "published_at": "2026-12-30",
+      "discovered_at": "2026-12-30",
+      "title": "SigmaNode Video Creation Contest Campaign, 500 USDT across 5 winners for an original video, AI generated content banned, 21 days from Dec 30",
+      "type": "Campaign",
+      "project": "SigmaNode",
+      "fit_score": 28,
+      "deadline": "2027-01-20T07:39:53Z",
+      "effort": "Medium",
+      "url": "https://medium.com/@sigmanode/sigmanode-video-creation-contest-90f17a3f341a",
+      "reward_text": "Official SigmaNode Medium post published Dec 30, 2026, opened Dec 30: 500 USDT total, 200, 120, 80, 60 and 40 USDT to five winners, open worldwide, contest duration 21 days from publication so the deadline shown is derived, not stated as a calendar date. Enter by following SigmaNode on X, reposting the announcement and submitting the video in its replies. No fee stated. AI generated footage, animation, scripts and voiceovers are strictly prohibited and shortlisted entrants may have to show project files.",
+      "reward_usd_est": 500,
+      "summary": "A Campaign, not an ambassador program. Fit is low for this page despite the video skill fit: the AI content ban rules out the usual AI assisted workflow, SigmaNode is outside the Privacy x AI core, and five places for a worldwide pool is thin odds.",
+      "angle": "Only enter with a screen recorded walkthrough you can prove is yours, and say plainly where AI help stopped.",
+      "tags": [
+        "campaign",
+        "sigmanode",
+        "video-contest",
+        "usdt"
+      ]
+    },
+    {
       "id": "gate-square-creator-growth-2026-12-28",
       "manual": true,
       "published_at": "2026-12-28",
@@ -650,23 +673,6 @@
       "requirements": "Submit a story video of at least 45 seconds by Jan 4, 2027 3:59 PM PST, which is Jan 5, 2027 00:59 WAT, with PixVerse V7 as the primary model. No entry fee, deposit or token purchase stated. Generation uses credits at your own cost. 586 entries already listed when read.",
       "summary": "A Campaign, not an ambassador program. The 45 second story format suits video craft and follower count is not stated as a judging factor. Honest limits: 18 cash places in a crowded field and a holiday superhero brief off the Privacy core. Enter one PixVerse challenge well rather than both thinly.",
       "source": "Official PixVerse challenge page live and read Dec 20, 2026: $2,500 cash, 18 cash places, closes Jan 4, 2027 3:59 PM PST"
-    },
-    {
-      "id": "kling-45-animation-challenge-2026",
-      "title": "Kling 4.5 Animation Challenge Campaign, $47,000 cash plus credits, closes Dec 30 16:59 WAT",
-      "type": "Campaign",
-      "project": "Kling AI",
-      "manual": true,
-      "published_at": "2026-12-19",
-      "deadline": "2026-12-30T15:59:00Z",
-      "url": "https://kling.ai/app/activity-zone",
-      "reward_text": "Official Kling activity page read Dec 20, 2026: $47,000 cash prize pool plus 1,100,000 Kling credits. Rules checked Dec 18, 2026: Gold $15,000 one place, Silver $5,000 three places, Bronze $500 ten places, Most Popular $300 forty places, each with credits",
-      "reward_usd_est": 47000,
-      "effort": "High",
-      "fit_score": 38,
-      "requirements": "Film of 45 seconds plus at 1080p, mainly Kling 4.5 Preview, English subtitles and a closing clip, by Dec 30, 2026 23:59 Beijing time, which is 16:59 WAT. No entry fee stated, generations use credits and free accounts may not export 1080p. Read the rights terms in the official rules before entering.",
-      "summary": "A Campaign, not an ambassador program. The pool is large and judged awards exist, but only 14 of 54 awards are judged and the 40 Most Popular places need reach far beyond a 2,500 follower page. Worth it only with a strong animation already close to finished.",
-      "source": "Official Kling activity page live and read Dec 20, 2026: $47,000 cash pool, announced Dec 19, 2026, closes Dec 30, 2026"
     },
     {
       "id": "termix-kaito-katalyst-creator-campaign-2026",

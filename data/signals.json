@@ -1,6 +1,143 @@
 {
   "signals": [
     {
+      "id": "binance-alpha-collect-third-airdrop-2026-12-30",
+      "title": "Binance Alpha opens third COLLECT airdrop Dec 30: 1,001 COLLECT at 241 plus points to start, claim costs 15 points, confirm within 24 hours",
+      "category": "Launches & Airdrops",
+      "type": "Launch",
+      "project": "Binance Alpha",
+      "score": 80,
+      "manual": true,
+      "published_at": "2026-12-30",
+      "discovered_at": "2026-12-30",
+      "url": "https://panews.io/articles/01a2c665-401f-7504-804e-15045d8d94fd",
+      "source": "PANews report published Dec 30, 2026 on the Binance Wallet post, opened Dec 30, cross checked against Odaily and BlockBeats reports of the same opening. Claim itself is in the Binance app Alpha event page.",
+      "source_type": "news",
+      "summary": "Claims opened 18:00 UTC+8 on Dec 30, first come first served. The starting threshold was 241 Alpha points, dropping by 5 points every 5 minutes while the pool lasts, and each claim consumes 15 points. Winners must confirm on the Alpha event page within 24 hours or forfeit. No token value is stated here and none should be assumed.",
+      "angle": "The threshold is not the price. Explain the two numbers every Alpha claim hides, eligibility points versus points spent, before anyone burns 15 points on a token they cannot value.",
+      "tags": [
+        "binance-alpha",
+        "airdrop",
+        "collect",
+        "points"
+      ]
+    },
+    {
+      "id": "south-korea-fsc-ai-agent-sandbox-2026-12-30",
+      "title": "South Korea sets AI agent money sandbox Dec 30: own account transfers and capped shopping first in Q1 2027, Know Your Agent checks, user final approval stays",
+      "category": "Agentic Wallet",
+      "type": "Protocol Updates",
+      "project": "South Korea FSC",
+      "score": 87,
+      "manual": true,
+      "published_at": "2026-12-30",
+      "discovered_at": "2026-12-30",
+      "url": "https://en.asiatoday.co.kr/view.php?key=20261230001347083",
+      "source": "AsiaToday report of the Financial Services Commission Dec 30, 2026 task force meeting, opened Dec 30, cross checked against Korea Herald and Kyunghyang reporting of the same FSC announcement. This is a sandbox plan, no firms approved and no consumer launch yet.",
+      "source_type": "news",
+      "summary": "Phase one tests low risk work inside limited authority: transfers between a user own accounts, payment date changes and capped commercial payments. Phase two adds transfers to other people and low risk product sign ups. Decision making is separated from execution, the user gives final approval, and a Know Your Agent procedure checks agent identity and delegated scope. The K-Agent Payment Protocol gets a 16 company proof of concept by February 2027.",
+      "angle": "Know Your Customer just got a sibling: Know Your Agent. Compare Korea approval first model with crypto agent wallets that spend inside preset limits, and ask who pays when the agent is wrong.",
+      "tags": [
+        "agentic-wallet",
+        "ai-agents",
+        "korea",
+        "sandbox",
+        "payments"
+      ]
+    },
+    {
+      "id": "fuse-private-ai-sn47-live-2026-12-30",
+      "title": "Fuse private AI app live on Bittensor SN47 Dec 30: prompts encrypted on device to a sealed chip, no account for three free messages a day, images and web search are not sealed",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "project": "Fuse",
+      "score": 88,
+      "manual": true,
+      "published_at": "2026-12-30",
+      "discovered_at": "2026-12-30",
+      "url": "https://usefuse.io",
+      "source": "Official Fuse site usefuse.io opened Dec 30, 2026, confirming the live app, encryption design, free tier and stated exceptions. Relaunch context cross checked against Dec 30 Bittensor Daily and SubnetRadar reporting of the SN47 Optia to Fuse rebrand and on-chain identity change on Dec 29.",
+      "source_type": "project-site",
+      "summary": "Live product, claims not independently audited here. Fuse says each prompt is encrypted in the browser and opened only inside a trusted execution environment, chats stay encrypted on the device, and three free messages a day need no account or email. The honest catch is on its own page: pictures, video, web searches, pasted links and spoken answers need a server to read the request, so they are not sealed. Paid plans run $9 to $49 a month.",
+      "angle": "Private AI with the exceptions printed on the homepage. Test it live: ask a sealed question, then paste a link and search, and show exactly where the privacy boundary moves.",
+      "tags": [
+        "privacy",
+        "fuse",
+        "bittensor",
+        "private-ai",
+        "tee"
+      ]
+    },
+    {
+      "id": "pharos-pq-devnet-launch-2026-12-30",
+      "title": "Pharos launches post-quantum devnet Dec 30: ML-DSA and leanSPHINCS across transactions, consensus and networking, address keeping key upgrade planned, devnet only",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "project": "Pharos",
+      "score": 86,
+      "manual": true,
+      "published_at": "2026-12-30",
+      "discovered_at": "2026-12-30",
+      "url": "https://www.theblock.co/press-releases/pharos-launches-post-quantum-devnet-spanning-transactions-consensus-and-networking-458039",
+      "source": "Pharos press release dated Dec 30, 2026 hosted by The Block, opened Dec 30. It is a company announcement, so performance and protection claims are the project own and no benchmarks were published.",
+      "source_type": "press-release",
+      "summary": "A development network, not mainnet. Pharos tests quantum resistant signatures along the full path: ML-DSA and leanSPHINCS precompiles for transactions, ML-DSA for validator votes, leanSPHINCS for finality, and a hybrid key exchange for node traffic against harvest now, decrypt later collection. The account design aims to let users switch to post-quantum keys while keeping address, balances and approvals, based on the draft EIP-8141. ZAN joined as technical advisor.",
+      "angle": "Most chains protect the signature and stop. Show the full path a transaction travels, signing, gossip, consensus, finality, and ask which link your favourite chain has actually upgraded.",
+      "tags": [
+        "privacy",
+        "pharos",
+        "post-quantum",
+        "devnet",
+        "rwa"
+      ]
+    },
+    {
+      "id": "starknet-l1-native-settlement-plan-2026-12-29",
+      "title": "Starknet plans to move L2 settlement off Ethereum Dec 29: hash only Starknet L1, no smart contracts, delayed transfers and watchtowers, privacy stays on L2, governance still to come",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "project": "Starknet",
+      "score": 92,
+      "manual": true,
+      "published_at": "2026-12-29",
+      "discovered_at": "2026-12-30",
+      "url": "https://panews.io/articles/01a2c1f3-7673-72f5-9998-71d42dc82f23",
+      "source": "PANews report published Dec 29, 2026 on Starknet official long form post Inside Starknet L1, opened Dec 30, cross checked against the official Starknet L1 design principles page at l1.starknet.io, which confirms hash only cryptography, delayed transfers, watchtowers and unaudited code public since Dec 9.",
+      "source_type": "news",
+      "summary": "A proposal, not a done move. Starknet L1 would verify STARK proofs inside the protocol instead of through Ethereum contracts, hold and move STRK first, and let other L2s settle there. Apps, DeFi and privacy features stay on Starknet L2, and the L1 itself has no privacy features. At L1 launch StarkGate keeps working and a temporary trusted signer bridge moves STRK until native settlement starts months later. Testnet is targeted for January 2027 and mainnet for Q1 2027, subject to testing and governance.",
+      "angle": "Leaving Ethereum to get safer, or leaving the safety of Ethereum. Walk through what settlement actually does, why a lean hash only base layer helps, and the trusted bridge and governance vote hiding inside the transition.",
+      "tags": [
+        "privacy",
+        "starknet",
+        "post-quantum",
+        "settlement",
+        "governance"
+      ]
+    },
+    {
+      "id": "bittensor-halt-pq-migration-exploit-2026-12-30",
+      "title": "Bittensor halts Dec 30 after about 230,000 TAO moved from six accounts: proof based post-quantum key migration disabled, six invalid bindings cleared, restart pushed to 17:30 UTC",
+      "category": "AI",
+      "type": "Project Watch",
+      "project": "Bittensor",
+      "score": 96,
+      "manual": true,
+      "published_at": "2026-12-30",
+      "discovered_at": "2026-12-30",
+      "url": "https://cryptonews.com/news/bittensor-tao-exploit-chain-halt-risc-zero/",
+      "source": "Cryptonews report updated Dec 30, 2026, opened Dec 30, cross checked against the merged RaoFoundation subtensor PR 3606 on GitHub, which disables proof based migration and clears six invalid bindings. Co-founder statement was in Discord, relayed in the report, so loss and recovery figures are preliminary and do not yet reconcile.",
+      "source_type": "news",
+      "summary": "The chain stopped at block 9,833,943 at 06:22:48 UTC. One migration route let a new post-quantum key attach to an account with a proof of secret knowledge and no owner signature, and the team says evidence strongly points to a RISC Zero flaw disclosed Dec 15, with Bittensor still on the affected 3.1.0 in its Dec 29 release. About 91,000 TAO was reported recovered and 159,000 TAO reported bridged out, figures that sum above the roughly 230,000 TAO moved. Runtimes 606 and 607 turn the proof route off. This is an incident in progress, not a settled post-mortem.",
+      "angle": "Post-quantum is not automatically safer. Teach the difference between a stronger lock and a new door: the migration path, not the new key, is where the money left, and a disclosed library flaw sat unpatched for two weeks.",
+      "tags": [
+        "ai",
+        "bittensor",
+        "post-quantum",
+        "exploit",
+        "key-migration"
+      ]
+    },
+    {
       "id": "injective-frontier-testnet-live-2026-12-29",
       "title": "Injective Frontier testnet goes live Dec 29: all active validators dual sign with ML-DSA-65, users can rekey without changing address, chain resets daily and mainnet is unchanged",
       "category": "Privacy",

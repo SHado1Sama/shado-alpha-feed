@@ -237,7 +237,9 @@
     "Litecoin",
     "x402 Inc",
     "Algorand",
-    "ABB"
+    "ABB",
+    "Pharos",
+    "Fuse"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -540,6 +542,8 @@
     "Litecoin": "Privacy",
     "x402 Inc": "Agentic Wallet",
     "Algorand": "Privacy",
-    "ABB": "Agentic Wallet"
+    "ABB": "Agentic Wallet",
+    "Pharos": "Privacy",
+    "Fuse": "Privacy"
   }
 }
