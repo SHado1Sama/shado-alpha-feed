@@ -235,7 +235,9 @@
     "xrpc.sh",
     "Liquid",
     "Litecoin",
-    "x402 Inc"
+    "x402 Inc",
+    "Algorand",
+    "ABB"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -536,6 +538,8 @@
     "xrpc.sh": "Agentic Wallet",
     "Liquid": "Agentic Wallet",
     "Litecoin": "Privacy",
-    "x402 Inc": "Agentic Wallet"
+    "x402 Inc": "Agentic Wallet",
+    "Algorand": "Privacy",
+    "ABB": "Agentic Wallet"
   }
 }

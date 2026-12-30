@@ -1,6 +1,29 @@
 {
   "opportunities": [
     {
+      "id": "gate-square-creator-growth-2026-12-28",
+      "manual": true,
+      "published_at": "2026-12-28",
+      "discovered_at": "2026-12-30",
+      "title": "Gate Square Creator Growth Campaign, 10,000 USDT budget in futures position vouchers up to $200 plus merch, post original content to Jan 28, vouchers are not cash",
+      "type": "Campaign",
+      "project": "Gate Square",
+      "fit_score": 48,
+      "deadline": "2027-01-28T15:59:00Z",
+      "effort": "Medium",
+      "url": "https://www.gate.com/announcements/article/103513",
+      "reward_text": "Official Gate announcement dated Dec 28, 2026, opened Dec 30: campaign Dec 27, 2026 16:00 UTC to Jan 28, 2027 15:59 UTC, no registration, publish eligible original posts on Gate Square. Total budget 10,000 USDT paid mainly as futures position vouchers, new creators up to $60 across stages, monthly elite up to $100 plus up to $100 influence vouchers, returning creators up to $70, plus VIP trials, traffic boosts and merch eligibility. Vouchers are not withdrawable cash and oversubscription is allocated by quality and engagement. No fee or deposit stated to take part, UK and restricted regions excluded.",
+      "reward_usd_est": 10000,
+      "summary": "A Campaign, not an ambassador program. Fit is middling for a 2,500 follower privacy and AI page: posting is free and the topics travel, but rewards are position vouchers rather than cash, elite tiers need 25 posts across 20 days averaging 200 views and 50 interactions, and Gate Square reach for this niche is unproven.",
+      "angle": "Repost the privacy explainers where a second audience pays in vouchers, and track honestly whether voucher value ever becomes real money.",
+      "tags": [
+        "campaign",
+        "gate-square",
+        "creator",
+        "vouchers"
+      ]
+    },
+    {
       "id": "adc-106-capcut-ai-filmmaking-2026",
       "manual": true,
       "published_at": "2026-12-29",

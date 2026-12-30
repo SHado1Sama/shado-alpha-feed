@@ -1,5 +1,7 @@
 {
-  "updated_at": "2026-12-29 23:31 UTC",
+  "updated_at": "2026-12-30 04:45 UTC",
   "auto_count": 43,
-  "total": 120
+  "total": 107,
+  "signals": 107,
+  "note": "Morning sweep Dec 30, 2026: added 3 manual signals (Injective Frontier testnet live Dec 29, Algorand post-quantum enterprise wallets FAQ Dec 29, ABB Mastercard Agent Pay live Dec 29). Expired 16 signals older than 7 days (Dec 22 stories). Money: added 1 (Gate Square Creator Growth Campaign, vouchers not cash, to Jan 28). Dated Superteam entries re-checked open on listing pages: AI in Action to Dec 31, TokenPocket to Jan 4, Build Station to Jan 19, none retired. Held: Dunamu GIWA Agent Funding reported Dec 30 but shipped in GIWA Yeonjang v0.1.0 on Dec 16, outside the 7 day window as fresh news; Bittensor Fuse private AI relaunch Dec 29 to 30 held, primary surfaces checked were official Discord reporting via SubnetRadar and Bittensor Daily plus on-chain identity record, no official Fuse site or blog opened; Undernet eXiles Dec 30 mint held, no official source verified. Binance Alpha COAI already on board, no new Binance announcement passed."
 }
