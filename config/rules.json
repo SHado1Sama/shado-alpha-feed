@@ -239,7 +239,8 @@
     "Algorand",
     "ABB",
     "Pharos",
-    "Fuse"
+    "Fuse",
+    "NFPrompt"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -544,6 +545,7 @@
     "Algorand": "Privacy",
     "ABB": "Agentic Wallet",
     "Pharos": "Privacy",
-    "Fuse": "Privacy"
+    "Fuse": "Privacy",
+    "NFPrompt": "AI"
   }
 }
