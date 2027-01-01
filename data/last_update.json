@@ -1,5 +1,7 @@
 {
-  "updated_at": "2026-12-31 21:22 UTC",
-  "auto_count": 50,
-  "total": 120
+  "updated_at": "2027-01-01 04:50 UTC",
+  "auto_count": 47,
+  "total": 114,
+  "signals": 114,
+  "note": "Morning sweep Jan 1, 2027: added 6 manual signals (Privacy Pools v1 deposits frozen Dec 31 with v2 still on BN254 until Oxide verifier leaves testing, Bittensor post-mortem Dec 31 with forged proofs and 158,994 TAO not recovered, Miden Earn deposits re-enabled by merged config v35 Dec 31 unannounced, Gloam old vault other-network warning merged Jan 1 unannounced, NEAR 2027 one experience plan Dec 31 with Confidential Intents over $120M, Zcash coinholder vote Dec 29 rejecting ZODL core request). Expired 12 signals over 7 days old, all Dec 24. Money: added 2 (Gate Square Content Mining Creator Platform, weekly USDT pool size unpublished, fit 58, live Dec 31, LBank Mutuals Creator Platform, $1M Creator Fund with per creator pay unpublished, fit 42, form live). Retired 6 money entries past deadline: AI in Action Superteam Ukraine, Binance Year in Review, Lenva first group, sqrtDAO Round 1, Binance Wallet Christmas Video, ReelFlix. Converted or corrected 5: Society Protocol deadline corrected to Jan 1 12:59 WAT and retire next run, UGC MATCH rolled to January closing Jan 31, Orbinum Genesis converted to Season 1 monthly pools with January pool to Jan 31, DeshiChain converted to ongoing applications open with Cycle 1 winners still unpublished, FlovaAI extended to Jan 15 08:59 WAT. Shown not slotted: Venice AI annualized revenue over $300M Dec 31 company reported not audited, Binance Bhutan full licence Dec 31 effective Dec 30 with Jan 1 contract move, Binance Alpha ICNT competition Dec 31 to Jan 7 official primary now in hand, CARF Hong Kong switch-on Jan 1, Privacy Pools view-only key release Dec 31, Arcium transparency log merged Dec 31 with Rekor publication pending, Zama selective disclosure Dec 29. Held: Ovelo and Showrunner money holds unchanged, Scroll Jan 1 outcome with no official post, IoTeX BN254 cutoff date conflict, Namada relaunch and Monero FCMP audit with no primary."
 }

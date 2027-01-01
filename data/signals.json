@@ -1,6 +1,144 @@
 {
   "signals": [
     {
+      "id": "privacy-pools-v1-deposits-frozen-v2-bn254-2026-12-31",
+      "title": "Privacy Pools v1 stops taking new deposits Dec 31, withdrawals open, v2 still on BN254 until Oxide second verifier leaves testing",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "project": "Privacy Pools",
+      "score": 95,
+      "manual": true,
+      "published_at": "2026-12-31",
+      "discovered_at": "2027-01-01",
+      "url": "https://0xbow.io/blog/pqai-update-privacy-pools-v1-deposits-frozen-v2-migration-live",
+      "source": "0xbow primary notice opened in full Jan 1, 2027, cross checked Cointelegraph Dec 31 quoting CEO Nathaniel Fried. GitHub deposit pause switch merged Dec 31, release copy Jan 1 treats deposits as closed",
+      "source_type": "blog",
+      "summary": "Live per 0xbow: v1 deposits are off, withdrawals work, nothing is locked, and users are urged to migrate to v2 with the Migrate from v1 tool or withdraw. V1 cannot be upgraded by anyone, including 0xbow, so it is being wound down. V2 uses the same BN254 curve but is upgradeable. A second verifier built on Oxide by Aztec Labs checks each transaction inside secure hardware and signs it, so funds move only if the proof and the hardware signature both pass. That verifier is written and in testing, not live, with no switch-on date, so v2 carries the same BN254 risk until it ships. 0xbow warns it will never DM users or ask for a recovery phrase.",
+      "angle": "Immutable privacy was sold as protection from the operator. On Dec 31 it became the reason users had to leave. Teach why v1 cannot be patched, what the Oxide hardware checker would hold, and ask readers if an upgradeable pool with a hardware checker beats an immutable pool nobody can fix.",
+      "tags": [
+        "privacy",
+        "privacy-pools",
+        "bn254",
+        "migration",
+        "oxide"
+      ]
+    },
+    {
+      "id": "bittensor-postmortem-forged-proofs-restitution-2026-12-31",
+      "title": "Bittensor post-mortem Dec 31: forged proofs bound attacker key to 6 accounts, 158,994 TAO still not recovered, 108,000 TAO restitution so far, proof migration stays off",
+      "category": "AI",
+      "type": "Project Watch",
+      "project": "Bittensor",
+      "score": 92,
+      "manual": true,
+      "published_at": "2026-12-31",
+      "discovered_at": "2027-01-01",
+      "url": "https://www.tao.media/bittensor-details-missed-risc-zero-patch-as-restitution-reaches-108000-tao/",
+      "source": "TAO Media opened in full Jan 1, 2027, post-mortem reported Dec 31 20:26 UTC, linking the full post-mortem and RISC Zero advisory. Cross checked PANews Jan 1 republish, same figures, published_at kept at Dec 31 original",
+      "source_type": "news",
+      "summary": "New material beyond the Dec 30 halt. The cause was not a quantum break. An optional proof route to attach a post-quantum key was on by default, the vendored RISC Zero checker had a known critical flaw fixed upstream Dec 15, and the warning never reached Bittensor scanners, so seven runtimes shipped without the fix. Forged proofs bound an attacker key to 6 accounts and 229,156.58 TAO was drained from 5 of them, about $36M then. About 70,161.30 TAO was recovered, about 158,994 TAO was bridged out and not recovered as of Dec 31, restitution reached 108,000 TAO, Coinbase was fully reimbursed, and proof migration stays disabled pending independent review. Who funds full compensation is not named.",
+      "angle": "Governance explainer. A future-proofing feature became the takeover route because the backup door was left on. Ask who should hold the off switch for account-changing paths, and whether compensation in the same token makes users whole.",
+      "tags": [
+        "ai",
+        "bittensor",
+        "post-quantum",
+        "security",
+        "governance"
+      ]
+    },
+    {
+      "id": "miden-earn-deposits-reenabled-config-v35-2026-12-31",
+      "title": "Miden merges config v35 Dec 31 to re-enable mainnet Earn deposits on Base and Ethereum, unannounced, after 236 measured deposits succeeded",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "project": "Miden",
+      "score": 88,
+      "manual": true,
+      "published_at": "2026-12-31",
+      "discovered_at": "2027-01-01",
+      "url": "https://github.com/0xMiden/wallet-config/pull/57",
+      "source": "Merged 0xMiden wallet-config pull request 57, merged Dec 31, 2026 17:41 UTC, PR body opened and read in full Jan 1, 2027",
+      "source_type": "github",
+      "summary": "Merged config, unannounced, live publish not independently verified. Version 35 removes the deposits disabled overrides for the Aave V3 USDC vaults on Base and Ethereum, reopening Earn deposits paused since an earlier config. The PR cites 472 of 475 Earn checks succeeding in five days to Dec 31, all 236 measured deposits succeeding, 2 withdrawals failed and 1 timed out. Withdrawals, positions, eligibility and routes are unchanged and no wallet release is required, so the change takes effect on config publish.",
+      "angle": "A private wallet paused its own Earn deposits, measured 236 deposits, then reopened. Show what was measured before reopening and ask what a privacy wallet should prove before it lets your money earn again.",
+      "tags": [
+        "privacy",
+        "miden",
+        "earn",
+        "merged",
+        "wallet"
+      ]
+    },
+    {
+      "id": "gloam-old-vault-other-network-warning-2027-01-01",
+      "title": "Gloam merges old vault warning Jan 1, unannounced: Home now names the network and amount when pre Dec 9 money sits in another network old vault",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "project": "Gloam",
+      "score": 87,
+      "manual": true,
+      "published_at": "2027-01-01",
+      "discovered_at": "2027-01-01",
+      "url": "https://github.com/gloamlabs/gloam/pull/705",
+      "source": "Merged gloamlabs pull request 705, merged Jan 1, 2027 03:38 UTC, PR body opened and read in full Jan 1. Site deploy not verified",
+      "source_type": "github",
+      "summary": "Merged code, unannounced, deploy not verified. The Move to the new vault card only showed on the network holding the old vault money, so a user on Base with old vault money elsewhere saw it in their total and was never told it still had to move. Home now shows a card naming the network and amount, with a button to the existing move card. Nothing moves until the user presses Move, and the move and its fee are unchanged. This matters for money added before Dec 9 that sits in the old pairing based vault, which only the user can move.",
+      "angle": "Your total said the money was there. The app never said it was stuck in the old vault on another network. Show the warning flow and ask who else is sitting on money that looks fine and is not.",
+      "tags": [
+        "privacy",
+        "gloam",
+        "vault",
+        "merged",
+        "warning"
+      ]
+    },
+    {
+      "id": "near-2027-one-experience-confidential-intents-2026-12-31",
+      "title": "NEAR says 2027 is one experience for AI and crypto Dec 31: Intents over $45B volume, Confidential Intents over $120M, hybrid post-quantum consensus early Feb",
+      "category": "AI",
+      "type": "Project Watch",
+      "project": "NEAR AI",
+      "score": 89,
+      "manual": true,
+      "published_at": "2026-12-31",
+      "discovered_at": "2027-01-01",
+      "url": "https://coinmarketcap.com/academy/article/near-combine-ai-crypto-products-2027",
+      "source": "CoinMarketCap article published Dec 31, 2026 21:00 UTC opened in full Jan 1, quoting and linking Illia Polosukhin X post that day and the NEAR Dec 18 recap. X post itself not opened, x.com fetch blocked in this run. Resolves the NEAR item held Dec 31",
+      "source_type": "news",
+      "summary": "Announced plan, not a launch. NEAR Intents for cross-chain trading and NEAR AI models on private computing both reached product-market fit in 2026 by offering confidentiality, per Polosukhin, and 2027 focus is growth plus merging them into a single experience for people and agents. Confidential Intents held over $120M, 66 percent of Intents value, against over $45B total Intents volume. Hybrid post-quantum checkpoints target early Feb 2027 mainnet with enforcement in March. No launch date or product name was given for the merged experience.",
+      "angle": "Privacy plus AI crossover. The private side is not a side feature, it is 66 percent of the money in Intents. Ask whether agents will default to confidential routes when one app holds both trading and AI.",
+      "tags": [
+        "ai",
+        "near",
+        "privacy",
+        "agents",
+        "post-quantum"
+      ]
+    },
+    {
+      "id": "zcash-coinholder-vote-rejects-zodl-2026-12-29",
+      "title": "Zcash coinholder grant vote closes Dec 29 rejecting ZODL core request: 11 of 55 approved, $1.77M of $5.87M, shielded AI agent wallet refused",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "project": "Zcash",
+      "score": 86,
+      "manual": true,
+      "published_at": "2026-12-29",
+      "discovered_at": "2027-01-01",
+      "url": "https://forum.zcashcommunity.com/t/q4-2026-coinholder-directed-retroactive-grant-program-cdrgp-voting-now-open/60272/32",
+      "source": "FPF results post on Zcash Community Forum opened Jan 1, 2027, result tables read directly. Voting closed Dec 29, 2026 20:00 UTC",
+      "source_type": "governance",
+      "summary": "Live governance result, approved grants pending payment and checks, not yet paid. Coinholders approved 11 of 55 proposals totalling $1,771,880 of $5,867,355 requested, about 30 percent. Largest approvals were Token Holder Voting by Valargroup at $840,000, Vizor at $520,000 and Zecblock at $125,000. The ZODL core protocol request of $950,000 was not approved at 0.60 percent accept, listed Zebra security requests including critical consensus vulnerabilities were also refused, and a $4,800 shielded Zcash payments for AI agents proposal was not approved.",
+      "angle": "Shielded voting refused the core team and almost every Zebra security request, while paying most to the team that built the voting system. Ask whether coin holder control protects privacy or starves the people maintaining it.",
+      "tags": [
+        "privacy",
+        "zcash",
+        "governance",
+        "grants",
+        "voting"
+      ]
+    },
+    {
       "id": "drake-bn254-evacuate-tornado-railgun-privacy-pools-2026-12-31",
       "title": "Justin Drake tells Tornado Cash, RAILGUN and Privacy Pools users to evacuate Dec 31, about $500M still behind BN254 proofs, personal take with no proof published",
       "category": "Privacy",
@@ -967,29 +1105,6 @@
       ]
     },
     {
-      "id": "litecoin-mweb-dormant-exit-code-2026-12-24",
-      "title": "Litecoin merges dormant MWEB exit code Dec 24, unannounced: pegout only mode exists in code, disabled on every network, no activation scheduled",
-      "category": "Privacy",
-      "type": "Project Watch",
-      "project": "Litecoin",
-      "score": 91,
-      "manual": true,
-      "published_at": "2026-12-24",
-      "discovered_at": "2026-12-27",
-      "url": "https://github.com/litecoin-project/litecoin/commit/dc7b0559ee17e27d00b888eb0a18fadff232b27c",
-      "source": "Merged Litecoin commit dc7b055 opened Dec 27, 2026, committed Dec 24, 2026 08:35 UTC, behaviour and warnings read in the commit and docs. Signed release binaries not verified",
-      "source_type": "github",
-      "summary": "Merged code, dormant, and MWEB operates normally today. The commit adds an mwebexit deployment, bit 5, disabled by default on every network with no scheduled activation. If it were ever turned on, no new pegins and no new MWEB outputs including change, only withdrawals that disclose each input amount and blinding factor, with a wallet Sweep MWEB flow. The docs warn plainly that broadcasting a sweep makes those details public permanently and can link inputs to the payout. It gives no post-quantum ownership protection and cannot correct past inflation.",
-      "angle": "The emergency exit is built before the fire. Explain why a privacy pool needs a one way door ready in advance, and why using it costs you your privacy by design, then ask readers if their privacy tool has an exit plan at all.",
-      "tags": [
-        "privacy",
-        "litecoin",
-        "mweb",
-        "merged",
-        "exit"
-      ]
-    },
-    {
       "id": "privacy-pools-first-party-tor-client-2026-12-26",
       "title": "Privacy Pools merges its own Tor client Dec 26, unannounced: Arti replaced, cold start to first answered call cut from 14.4s to 6.9s on Android in their tests, beta only",
       "category": "Privacy",
@@ -1355,52 +1470,6 @@
       ]
     },
     {
-      "id": "midnight-umbradb-private-sync-never-on-disk-2026-12-24",
-      "title": "Midnight merges umbradb private sync that never writes old heights to disk, unannounced Dec 24: about 480 GB a day of copies gone",
-      "category": "Privacy",
-      "type": "Project Watch",
-      "project": "Midnight",
-      "score": 88,
-      "manual": true,
-      "published_at": "2026-12-24",
-      "discovered_at": "2026-12-26",
-      "url": "https://github.com/midnightntwrk/umbradb/pull/224",
-      "source": "Primary GitHub PR merged Dec 24, 2026 20:17 UTC, read in full this sweep. Held in the Dec 25 evening sweep as shown not slotted, slotted now",
-      "source_type": "github",
-      "summary": "Merged code, not confirmed live for every wallet. A private sync server answers the last 20 heights and used to write a copy of the old form of each changed table section to a file, up to 34 MB each, about 480 GB a day on Mainnet, even if no wallet asked. Now it writes none: a few copies stay in memory and any other is calculated again when a wallet asks, about a second on a small server. Answers stay the same bytes. A new 503 height-busy answer can appear when every calculation place is taken.",
-      "angle": "Private sync should not leave a mountain of copies behind. Teach why a server answering private wallet questions was writing 480 GB a day, what never on disk changes, and ask readers if a one second wait is a fair trade.",
-      "tags": [
-        "privacy",
-        "midnight",
-        "umbradb",
-        "private-sync",
-        "github"
-      ]
-    },
-    {
-      "id": "zkmoney-smart-account-warning-2026-12-24",
-      "title": "zk.money merges a smarter withdrawal warning Dec 24, unannounced: a smart account is no longer called a contract, limits stay",
-      "category": "Privacy",
-      "type": "Project Watch",
-      "project": "Aztec",
-      "score": 86,
-      "manual": true,
-      "published_at": "2026-12-24",
-      "discovered_at": "2026-12-26",
-      "url": "https://github.com/aztec-labs-eng/zkmoney/pull/5674",
-      "source": "Primary GitHub PR merged Dec 24, 2026 15:31 UTC in aztec-labs-eng/zkmoney, read in full this sweep",
-      "source_type": "github",
-      "summary": "Merged code, not confirmed live for every user. MetaMask can upgrade a normal account to a smart account with a small delegation code at its address, and the zk.money withdraw sheet wrongly told its owner this address is a contract. The sheet now reads whether the code is a delegation and warns about a smart account instead. The risk stays real, because a malicious delegate can take what the address receives, so ETH stays blocked and the ETH top-up stays hidden for every address with code.",
-      "angle": "A wrong warning teaches people to ignore warnings. Show the before and after words, explain a smart account in one plain line, and ask readers which wallet warning they have learned to tap past.",
-      "tags": [
-        "privacy",
-        "aztec",
-        "zkmoney",
-        "wallet",
-        "github"
-      ]
-    },
-    {
       "id": "miden-red-packet-reclaim-fix-2026-12-25",
       "title": "Miden wallet merges Red Packet reclaim fix Dec 25, unannounced: reclaimed packets stop staying reclaimable and failing on retry",
       "category": "Privacy",
@@ -1421,30 +1490,6 @@
         "wallet",
         "red-packet",
         "github"
-      ]
-    },
-    {
-      "id": "umbra-nimbus-v3-post-quantum-solana-2026-12-24",
-      "title": "Umbra turns on Nimbus v3 post-quantum private pool on Solana Dec 24: hash based proofs and ML-KEM notes, deposits public, code and audit and trustless exit still pending",
-      "category": "Privacy",
-      "type": "Project Watch",
-      "project": "Umbra Privacy",
-      "score": 93,
-      "manual": true,
-      "published_at": "2026-12-24",
-      "discovered_at": "2026-12-25",
-      "url": "https://docs.nimbusprivacy.xyz",
-      "source": "Primary Nimbus docs opened Dec 25, 2026: post-quantum proofs, notes and approvals, deposits and withdrawals public, in-between private. Official X article Dec 24 16:03 UTC per secondary reports, v3 live on Solana mainnet, new users default v3",
-      "source_type": "docs",
-      "summary": "Live on Solana mainnet per the project, with honest limits. Nimbus v3 replaces elliptic curve proofs with Binary Spartan plus WHIR proofs on Keccak-256, no trusted setup, and seals notes with ML-KEM-1024, so proofs, notes and approvals are built to survive quantum computers. Registration, deposits and withdrawals stay public, ordinary Solana wallet signatures are unchanged, source code and Lean proofs are not public yet, no external audit is complete, and the Escape exit without Nimbus services is not open on Solana mainnet yet.",
-      "angle": "Privacy that survives a quantum computer, but can you leave without asking the company. Teach the three layers in plain words, proofs, notes and approvals, then name the limits, deposits public, code closed, exit not open, and ask readers which limit matters most.",
-      "tags": [
-        "privacy",
-        "umbra",
-        "nimbus",
-        "solana",
-        "post-quantum",
-        "private-pool"
       ]
     },
     {
@@ -1494,150 +1539,6 @@
         "ironwood",
         "post-quantum",
         "recovery"
-      ]
-    },
-    {
-      "id": "railgun-kohaku-cli-viewing-pubkey-leak-2026-12-24",
-      "title": "Railgun payments through Kohaku CLI leak the payer viewing pubkey Dec 24: the gas fee note publishes enough to link every payment from that wallet, funds cannot be spent or decrypted",
-      "category": "Privacy",
-      "type": "Project Watch",
-      "project": "Railgun",
-      "score": 94,
-      "manual": true,
-      "published_at": "2026-12-24",
-      "discovered_at": "2026-12-25",
-      "url": "https://github.com/kassandraoftroy/kohaku-cli/issues/83",
-      "source": "Primary GitHub issue opened Dec 25, 2026, filed Dec 24 04:22 UTC in kassandraoftroy/kohaku-cli issue 83. Disclosed, fix in ethereum/kohaku-rs#215 not yet merged at filing",
-      "source_type": "github",
-      "summary": "Disclosed, fix pending. Railgun unshields and private transfers from Kohaku CLI 0.1.12 pay gas through a paymaster, and the fee note publishes its random value in paymasterData. That is enough for anyone to recover the payer viewing pubkey, link every payment from that wallet to each other even across fresh accounts, and match them to a 0zk address they already hold. It cannot be used to spend funds or decrypt notes, and the bug sits in kohaku-rs, not in Railgun contracts. A fix only protects new payments, past payments stay linkable.",
-      "angle": "Private pool, public gas fee, and the fee gives you away. Teach in plain words why how you pay for privacy can undo the privacy itself, and ask readers who else can see the edges of their private payments.",
-      "tags": [
-        "privacy",
-        "railgun",
-        "kohaku",
-        "leak",
-        "viewing-key",
-        "paymaster"
-      ]
-    },
-    {
-      "id": "binance-scroll-network-cutoff-2026-12-24",
-      "title": "Binance cuts Scroll network transfers Dec 30 after the privacy AI vote: SCR, USDT and ETH via Scroll end 02:00 UTC, SCR migrates 1:1 to Ethereum, trading unaffected",
-      "category": "Privacy",
-      "type": "Project Watch",
-      "project": "Scroll",
-      "score": 92,
-      "manual": true,
-      "published_at": "2026-12-24",
-      "discovered_at": "2026-12-25",
-      "url": "https://www.binance.com/en/support/announcement/detail/f8b8fc8e06ee40c0ae5ba4575ac11202",
-      "source": "Primary Binance announcement opened Dec 25, 2026, published Dec 24 and updated Dec 24 to revise affected tokens to SCR, USDT and ETH. Announced, cutoff Dec 30 02:00 UTC",
-      "source_type": "announcement",
-      "summary": "Announced, not yet in effect. Binance will discontinue support for the Scroll network at Dec 30, 2026 02:00 UTC, the earliest hard cutoff after Scroll DAO voted Dec 24 to become a permissioned private AI network. Deposits and withdrawals of SCR, USDT and ETH via Scroll end then, SCR balances migrate 1:1 to Ethereum ERC20, and spot, margin, futures and Earn for SCR are unaffected. Binance will not send a separate notice when Ethereum SCR transfers open, so the transfer screen is the source of truth.",
-      "angle": "The vote was Dec 24, the exchange cutoff is Dec 30, the DeFi exit is Jan 1, the upgrade is Jan 6. Lay out the four dates in plain words and ask who carries the risk when a public chain goes permissioned on a holiday timetable.",
-      "tags": [
-        "privacy",
-        "scroll",
-        "binance",
-        "migration",
-        "private-ai",
-        "deadline"
-      ]
-    },
-    {
-      "id": "gloam-sdk-018-stellar-staged-2026-12-24",
-      "title": "Gloam merges SDK 0.18.0 unannounced Dec 24: faster post-quantum prover live on gloam.trade, Stellar tools staged but not open, BNB Chain payments now show in seconds",
-      "category": "Privacy",
-      "type": "Project Watch",
-      "project": "Gloam",
-      "score": 88,
-      "manual": true,
-      "published_at": "2026-12-24",
-      "discovered_at": "2026-12-25",
-      "url": "https://github.com/gloamlabs/gloam/pull/664",
-      "source": "Primary GitHub PRs opened Dec 25, 2026: gloamlabs/gloam pull 664 merged Dec 24, pull 668 merged early Dec 25. Merged code, npm publish pending after merge, Stellar explicitly not open",
-      "source_type": "github",
-      "summary": "Merged, unannounced, Stellar not live. SDK 0.18.0 moves proof text encode and decode into the SDK for gloam.trade/verify, ships a faster post-quantum prover file that is live on gloam.trade, and shows confirmations sooner on Solana, Starknet and Stellar. The Stellar module throws on mainnet until Gloam has a vault there, so nothing Stellar is open for users yet. A Dec 25 BNB Chain read fix cuts a new browser first payment board load from about 920 requests to five, measured live in the PR, so BNB Chain payments should show in seconds instead of minutes.",
-      "angle": "The announcement stayed silent while the code moved. Show readers how to read a merged PR for what is live, what is staged and what is still off, using Gloam Stellar as the honest example.",
-      "tags": [
-        "privacy",
-        "gloam",
-        "sdk",
-        "stellar",
-        "post-quantum",
-        "unannounced"
-      ]
-    },
-    {
-      "id": "sui-x402-facilitator-mainnet-2026-12-24",
-      "title": "Independent x402 facilitator goes live on Sui mainnet Dec 24: agents pay USDC per API call with no SUI for gas, facilitator never holds keys or funds",
-      "category": "Agentic Wallet",
-      "type": "Project Watch",
-      "project": "Sui",
-      "score": 84,
-      "manual": true,
-      "published_at": "2026-12-24",
-      "discovered_at": "2026-12-25",
-      "url": "https://forums.sui.io/t/the-first-live-x402-facilitator-on-sui-agents-pay-usdc-per-api-call-verified-humans-read-free/49391/8",
-      "source": "Primary builder post opened Dec 25, 2026, Sui Developer Forum Dec 24 12:54. Live on mainnet per builder, independent and small, not a Sui Foundation launch, first claim corrected by the builder",
-      "source_type": "forum",
-      "summary": "Live on mainnet per the builder, small and independent. The facilitator settles x402 payments on Sui mainnet and testnet at zero fees and never holds keys or funds. Buyers do not need SUI, USDC and USDSUI move as gas-free transfers with a 0.01 minimum, so an agent wallet can hold only stablecoin. The builder ran both on mainnet with real money and ships a one-file copyable shop example. This is separate from Sui Agent Payments, which launched Dec 17.",
-      "angle": "Agent payments without holding the gas token. Teach the custody point in plain words, who touches the money and who never does, and flag the small independent scale honestly.",
-      "tags": [
-        "agentic-wallet",
-        "sui",
-        "x402",
-        "agent-payments",
-        "usdc",
-        "facilitator"
-      ]
-    },
-    {
-      "id": "scroll-dao-privacy-ai-vote-passes-2026-12-24",
-      "title": "Scroll DAO passes the vote to end its public DeFi chain and become a permissioned private AI network: 8.18M SCR for, none against, upgrade planned Jan 6, DeFi users told to exit before Jan 1",
-      "category": "Privacy",
-      "type": "Project Watch",
-      "project": "Scroll",
-      "score": 95,
-      "manual": true,
-      "published_at": "2026-12-24",
-      "discovered_at": "2026-12-24",
-      "url": "https://gov.scroll.io/proposals/90097104780413001128752993492709906833045081283593428807507400957199009605274",
-      "source": "Primary Scroll governance proposal page opened Dec 24, 2026, cross-checked with Scroll Dec 24 X announcement quoted in crypto.news. Vote closed Dec 24 about 09:48 UTC. Approved, not yet executed or live",
-      "source_type": "governance",
-      "summary": "Approved, not live yet. The revised proposal passed with about 8.18 million SCR for, zero against and 20,360 SCR abstaining, clearing the 1.6 million SCR quorum and 76 percent approval threshold. This ballot covered only the protocol upgrade, SCR migration and treasury use were separate. Scroll will move from a public general purpose Layer 2 to a permissioned network for private AI, where network records are visible only to authorised participants, built around Compass, Compass API and CENO, its ZK trust layer for credentials, agent context and private compute. The upgrade is planned for Jan 6, 2027, and DeFi users are told to close positions and move assets to Ethereum before Jan 1, 2027.",
-      "angle": "A public chain voted to stop being public. Teach the difference between private and permissioned, who gets to see records now, and what users must do before Jan 1. Ask readers if a chain can call itself decentralised after authorised participants become the only ones who can see the ledger.",
-      "tags": [
-        "privacy",
-        "scroll",
-        "governance",
-        "private-ai",
-        "permissioned",
-        "ceno"
-      ]
-    },
-    {
-      "id": "zama-1b-cumulative-shielded-volume-2026-12-24",
-      "title": "Zama passes $1B in cumulative shielded volume Dec 24: confidential stablecoin wrapping is being used, but cumulative volume is not money held today",
-      "category": "Privacy",
-      "type": "Project Watch",
-      "project": "Zama",
-      "score": 88,
-      "manual": true,
-      "published_at": "2026-12-24",
-      "discovered_at": "2026-12-24",
-      "url": "https://community.zama.org/t/milestone-1b-in-cumulative-shielded-volume-through-the-zama-protocol/4876/1",
-      "source": "Primary Zama community milestone post dated Dec 24, 2026 10:59, opened Dec 24, cross-checked with Dec 24 reporting for the cumulative versus held figures. Live on Ethereum mainnet",
-      "source_type": "blog",
-      "summary": "Live milestone with an honest limit. Cumulative shielded volume through the Zama Protocol passed $1 billion on Dec 24, reported at $1.011 billion, up from $543.2 million on Sep 27, 2026. Shielding wraps tokens such as USDC into confidential versions such as cUSDC, with balances and transfer amounts encrypted on chain. Cumulative volume counts everything ever wrapped, it is not money held today: the same reporting puts current shielded TVL at about $82.4 million and $928.8 million already unshielded. BNB Chain testnet came Dec 15, with BNB mainnet planned Q1 2027.",
-      "angle": "Teach the number honestly. One billion wrapped over time proves people try confidential stablecoins, the held figure shows how many stay. Ask readers what would make them keep salary or savings shielded instead of wrapping and unwrapping.",
-      "tags": [
-        "privacy",
-        "zama",
-        "fhe",
-        "confidential-tokens",
-        "shielded",
-        "stablecoins"
       ]
     },
     {
@@ -2185,23 +2086,6 @@
       "tags": []
     },
     {
-      "id": "auto-github-activity-okeson453-mtip-efos",
-      "title": "GitHub activity: Okeson453/MTIP-EFOS",
-      "project": "Okeson453/MTIP-EFOS",
-      "source": "GitHub Search",
-      "source_type": "api",
-      "url": "https://github.com/Okeson453/MTIP-EFOS",
-      "category": "Agentic Wallet",
-      "type": "Release",
-      "summary": "MTIP (Meme Trader Intelligence Platform) — Multi-chain crypto intelligence & autonomous trading platform (Solana-first, EVM/non-EVM) with token discovery & security (MCIE), trader reconstruction (HTIS), wallet clustering (WIE), quant strategies, Grok AI multi-agent orchestration, and deterministic risk/execution.",
-      "angle": "",
-      "score": 50,
-      "published_at": "2026-12-24",
-      "discovered_at": "2026-12-31",
-      "manual": false,
-      "tags": []
-    },
-    {
       "id": "auto-github-activity-aomi-labs-aomi",
       "title": "GitHub activity: aomi-labs/aomi",
       "project": "aomi-labs/aomi",
@@ -2282,23 +2166,6 @@
       "angle": "",
       "score": 77,
       "published_at": "2026-12-31",
-      "discovered_at": "2026-12-31",
-      "manual": false,
-      "tags": []
-    },
-    {
-      "id": "auto-github-activity-h4nzs-nyx-chat",
-      "title": "GitHub activity: h4nzs/nyx-chat",
-      "project": "h4nzs/nyx-chat",
-      "source": "GitHub Search",
-      "source_type": "api",
-      "url": "https://github.com/h4nzs/nyx-chat",
-      "category": "Privacy",
-      "type": "Release",
-      "summary": "Zero-Knowledge E2EE Post-Quantum Messenger. Anonymous architecture, no PII, powered by Signal Protocol SPQR & WebAssembly.",
-      "angle": "",
-      "score": 52,
-      "published_at": "2026-12-24",
       "discovered_at": "2026-12-31",
       "manual": false,
       "tags": []
