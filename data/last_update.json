@@ -1,5 +1,7 @@
 {
-  "updated_at": "2027-01-01 06:46 UTC",
+  "updated_at": "2027-01-01 16:45 UTC",
   "auto_count": 48,
-  "total": 115
+  "total": 118,
+  "signals": 118,
+  "note": "Evening sweep Jan 1, 2027: added 3 manual signals (Starknet L1 transfer delays and watchtowers Jan 1, Wallet of Satoshi AI payments with human approval Jan 1, LCX Liberty Wallet agent waitlist Jan 1). Expired 0 signals over 7 days old. Money: added 1 Campaign (Travala Real World Travel Sale Creator Campaign, $500 Travel Credits each for 6 winners, closes Jan 31). Retired 2 money entries past deadline: Society Protocol December Creative Contest Campaign, $1,500 USDC across 3 winners at $500 each, closes Jan 1 12:59 WAT; OMNI TOKYO 2027 AI film festival, over \u00a5500,000 across eight or more awards, free entry, closes Jan 1 08:59 WAT. Shown not slotted: Binance New Year Cookies points campaign with 3,000,000 USDC pool reported Jan 1, distribution rules undisclosed and primary terms not verified, so not listed as money. Held: RaptorX Superteam listing is the Oct 2026 original with a Nov 2026 deadline, aggregator Jan 26 date rejected. Solana University Ambassador requires enrolled undergraduates graduating May 2027 or later, not a fit."
 }

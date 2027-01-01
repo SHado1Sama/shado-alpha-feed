@@ -240,7 +240,9 @@
     "ABB",
     "Pharos",
     "Fuse",
-    "NFPrompt"
+    "NFPrompt",
+    "Wallet of Satoshi",
+    "LCX Liberty Wallet"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -546,6 +548,8 @@
     "ABB": "Agentic Wallet",
     "Pharos": "Privacy",
     "Fuse": "Privacy",
-    "NFPrompt": "AI"
+    "NFPrompt": "AI",
+    "Wallet of Satoshi": "Agentic Wallet",
+    "LCX Liberty Wallet": "Agentic Wallet"
   }
 }

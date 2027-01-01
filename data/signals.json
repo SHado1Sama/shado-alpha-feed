@@ -1,6 +1,73 @@
 {
   "signals": [
     {
+      "id": "starknet-l1-transfer-delays-watchtowers-2027-01-01",
+      "title": "Starknet outlines L1 security principles Jan 1: hash based signatures, user set transfer delays and watchtowers that can extend waits but cannot move funds, testnet mid January",
+      "category": "Privacy",
+      "type": "Project Watch",
+      "project": "Starknet",
+      "score": 90,
+      "manual": true,
+      "published_at": "2027-01-01",
+      "discovered_at": "2027-01-01",
+      "url": "https://en.cryptonomist.ch/2027/01/01/starknet-quantum-security/",
+      "source": "Cryptonomist Jan 1, 2027 opened in full, reporting Eli Ben-Sasson X post that day. Primary hunt: StarkWare quantum roadmap opened, last updated Dec 28, confirming hash based L1, Q1 mainnet target, mid January public testnet, governance votes and Bramble opt in post-quantum accounts. X post itself not opened",
+      "source_type": "news",
+      "summary": "Announced design, not live. The proposed L1 would hold and transfer STRK first, with apps staying on L2, and use only hash based signatures, hashing and proofs. Holders could set how long outgoing transfers wait, including zero delay, so an unauthorised transfer or key change can be cancelled in the window. Optional watchtowers could alert and lengthen delays in stages up to a proposed two week cap, but could not move assets. Accounts would carry two keys from different hash functions so a weakened scheme can be dropped without moving funds. Public testnet is planned mid January, mainnet targeted Q1 subject to governance.",
+      "angle": "Governance angle. Who should be able to slow your money down to save it, and who must never be able to move it? Teach the delay, the watchtower cap and the two key fallback in plain words, then ask readers what delay they would set.",
+      "tags": [
+        "privacy",
+        "starknet",
+        "post-quantum",
+        "watchtowers",
+        "governance"
+      ]
+    },
+    {
+      "id": "wallet-of-satoshi-ai-payments-human-approval-2027-01-01",
+      "title": "Wallet of Satoshi launches AI payments Jan 1: ChatGPT, Claude or Grok can ask to pay from your Lightning wallet, every payment still needs your tap",
+      "category": "Agentic Wallet",
+      "type": "Project Watch",
+      "project": "Wallet of Satoshi",
+      "score": 88,
+      "manual": true,
+      "published_at": "2027-01-01",
+      "discovered_at": "2027-01-01",
+      "url": "https://lightning.news/wallet-of-satoshi-ai-payments/",
+      "source": "Lightning News Jan 1, 2027 opened in full, quoting the company launch post on X. Primary hunt: Google Play listing shows Connect your AI for self-custody wallets in Whats new, and the Wallet-of-Satoshi wos-skills repo describes agents asking the owner to approve payments. X post itself not opened, spending limits not stated",
+      "source_type": "news",
+      "summary": "Live per the launch report. Users connect an AI assistant to their Wallet of Satoshi account and the AI can request a Lightning payment, for example tipping a creator 1,000 sats in the demo, but it cannot spend on its own. Each request needs the user to approve on the phone, and a second request in the demo is declined. The feature was trailed Dec 16 with the same approval step. No spending limit, per payment cap or app update requirement was stated in the announcement.",
+      "angle": "The agent wallet split in one line: your AI asks, you approve. Compare approval per payment with a preset budget the agent spends inside, and ask readers which one they would trust with rent money.",
+      "tags": [
+        "agentic-wallet",
+        "lightning",
+        "ai-payments",
+        "human-approval"
+      ]
+    },
+    {
+      "id": "lcx-liberty-wallet-agent-waitlist-2027-01-01",
+      "title": "LCX opens Liberty Wallet waitlist Jan 1: agent gets its own wallet and a daily limit you set, keys stay on your device, over 15,000 waitlist registrations claimed",
+      "category": "Agentic Wallet",
+      "type": "Project Watch",
+      "project": "LCX Liberty Wallet",
+      "score": 82,
+      "manual": true,
+      "published_at": "2027-01-01",
+      "discovered_at": "2027-01-01",
+      "url": "https://wallet.lcx.com/",
+      "source": "Official wallet.lcx.com opened Jan 1, 2027 in full, cross checked against LCX Liberty Labs press release dated Jan 1, 2027 opened in full. Waitlist and username claim live, wallet itself not launched",
+      "source_type": "blog",
+      "summary": "Announced, waitlist stage, not a live wallet. LCX says the agent gets its own money with a daily limit the user sets and one switch to stop it, while keys are made and kept on the user device. The press release adds smart contract enforced spending limits, approved tools and revocable permissions, natural language instructions, and a browser extension first rollout. Usernames are free, inviting 3 friends qualifies for the Genesis 1000 priority invites, and LCX claims over 15,000 confirmed waitlist registrations. No launch date was given.",
+      "angle": "Put the two agent wallet models side by side: approve every payment, or fund a separate agent wallet with a daily cap and a kill switch. Ask which failure readers fear more, a slow agent or a fast one.",
+      "tags": [
+        "agentic-wallet",
+        "lcx",
+        "spending-limits",
+        "waitlist"
+      ]
+    },
+    {
       "id": "privacy-pools-v1-deposits-frozen-v2-bn254-2026-12-31",
       "title": "Privacy Pools v1 stops taking new deposits Dec 31, withdrawals open, v2 still on BN254 until Oxide second verifier leaves testing",
       "category": "Privacy",

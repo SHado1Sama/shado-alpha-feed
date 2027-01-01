@@ -1,6 +1,30 @@
 {
   "opportunities": [
     {
+      "id": "travala-real-world-travel-sale-creator-campaign-2027",
+      "manual": true,
+      "published_at": "2027-01-01",
+      "discovered_at": "2027-01-01",
+      "title": "Travala Real World Travel Sale Creator Campaign, $500 in Travel Credits each for 6 standout short videos, closes Jan 31 23:59 UTC",
+      "type": "Campaign",
+      "project": "Travala",
+      "fit_score": 38,
+      "deadline": "2027-01-31T23:59:00Z",
+      "effort": "Low to Medium",
+      "url": "https://www.travala.com/blog/real-world-travel-sale-terms-and-conditions/",
+      "reward_text": "Official Travala terms opened Jan 1, 2027: creator prize pool of $3,000 in Travel Credits shared evenly among 6 entries, $500 in Travel Credits each, judged on creativity, originality and production quality, winners notified within 14 days of close. Entry period Jan 1 07:00 UTC to Jan 31 23:59 UTC, 2027. Enter with an original short form video on X, TikTok or Instagram using the exact prewritten caption in the terms and tagging Travala, kept public until winners are notified. No entry fee stated. Travel Credits are not cash or crypto, cannot be transferred or substituted, do not expire, and only book travel on Travala. Entrants grant Travala a 6 month licence to reshare the entry.",
+      "reward_usd_est": null,
+      "summary": "A Campaign, not an ambassador program. Fit is low to medium for a focused 2,500 follower page: judging is on the video, not follower count, and there is a full month to enter, but the prize is travel credit locked to one platform, the caption is prescribed sales copy, and travel sits outside the Privacy x AI core. Only worth it if a trip is already planned.",
+      "angle": "A short video on paying for a real trip with crypto while showing what the booking still reveals about you, which keeps the Garden privacy angle inside a travel brief.",
+      "tags": [
+        "campaign",
+        "travala",
+        "creator",
+        "travel-credits",
+        "video"
+      ]
+    },
+    {
       "id": "gate-square-content-mining-creator-platform-2026",
       "manual": true,
       "published_at": "2026-12-25",
@@ -357,23 +381,6 @@
       "summary": "A genuine ongoing Ambassador Program run by Hype Network itself, newly opened and honestly priced, but low expected value for this page. At $0.10 per retained miner, a 2,500 follower page would need about 100 people mining 7 days to make $10. It also requires HYPE NETWORK in your Telegram name, which clashes with the SHado identity, and phone mining sits far from Privacy x AI. Listed so the option is visible, not a priority. Joining is free.",
       "requirements": "Telegram account with HYPE NETWORK at the start or end of the Telegram name, say yes to the Telegram bot to get the link. Recruits need an Android phone and the free Hype app and must mine on 7 different days within 60 days. Fake accounts and paid installs are removed and unpaid.",
       "source": "Official Hype blog page opened Dec 25, 2026, post dated Dec 24, 2026: reward table, USDT on Polygon, $2 minimum, joining free"
-    },
-    {
-      "id": "society-protocol-december-creative-contest-2026",
-      "manual": true,
-      "published_at": "2026-12-21",
-      "title": "Society Protocol December Creative Contest Campaign, $1,500 USDC across 3 winners at $500 each, closes Jan 1 12:59 WAT",
-      "type": "Campaign",
-      "project": "Society Protocol",
-      "fit_score": 62,
-      "deadline": "2027-01-01T11:59:00Z",
-      "effort": "Medium",
-      "url": "https://app.societyprotocol.io",
-      "reward_text": "Official Society Protocol reminder Dec 21, 2026: $1,500 USDC total, $500 USDC each to the top three winners across simple explainer, best video and best article. Contest, only placed entries are paid. Corrected Jan 1, 2027: official reminder says entries close Dec 31 23:59 AoE, which is Jan 1 11:59 UTC and 12:59 WAT, not Dec 31 23:59 UTC as first stored. Retire next run unless a January round is announced with primary evidence.",
-      "reward_usd_est": 500,
-      "summary": "A time-boxed Campaign, not an ambassador program. Strong fit for a plain-language explainer or article, no follower threshold stated, and quality matters more than reach with only three paid places. Honest limits: December entries are already published, the project is early, and entry runs through Discord, so recheck the channel terms before entering. No fee, deposit or token purchase stated.",
-      "requirements": "Create a Web3 Outpost account at app.societyprotocol.io, publish an explainer, video or article, then submit the entry and linked wallet address in the #content-creators channel at discord.gg/2H4nkUhSjW before Dec 31, 2026 23:59 AoE.",
-      "source": "Official Society Protocol Dec 21, 2026 reminder quoted in search Dec 25: $1,500 USDC, $500 each top three, closes Dec 31 23:59 AoE, entry via Web3 Outpost and Discord"
     },
     {
       "id": "bybit-ambassador-program-2026",
@@ -833,23 +840,6 @@
       "requirements": "Apply with the Google Form linked from the official page, the team adds you to the board, post about RollerCoin on YouTube, X or TikTok, 200 views in a week qualifies. No fee, deposit or token purchase stated. Nigeria eligibility is not stated on the page, confirm at application. Week 52 runs Dec 21 to 27, 2026, then weekly rounds continue",
       "summary": "A weekly creator leaderboard for a crypto mining game, Week 52 live now with a fresh board. Honest limits: only the top 5 per board take USDT, the rest is RLT in game currency, the weekly USDT split is unpublished, and mining game content sits off the Privacy x AI core. Low fit, listed because it is live, weekly and free to enter. Rolled over Dec 28, 2026: Week 53 is live Dec 28 to Jan 3, ends Sunday 22:59 CET, Week 52 rewards being calculated, verified on the official Creator Arena page.",
       "source": "Official RollerCoin Creator Arena page read Dec 21, 2026: Week 52 live Dec 21 to 27 ends Sun 22:59 CET, Week 51 rewards being calculated"
-    },
-    {
-      "id": "omni-tokyo-2027-ai-film-festival",
-      "title": "OMNI TOKYO 2027 AI film festival, over ¥500,000 across eight or more awards, free entry, closes Jan 1 08:59 WAT",
-      "type": "Campaign",
-      "project": "OMNI TOKYO",
-      "manual": true,
-      "published_at": "2026-12-11",
-      "deadline": "2027-01-01T07:59:59Z",
-      "url": "https://omnitokyo.com/2027",
-      "reward_text": "Official OMNI TOKYO 2027 page, read Dec 11, 2026: over ¥500,000 in total prize money. Best Short Film ¥100,000, Best Animation ¥100,000, Best Commercial ¥50,000, Kling Award ¥50,000, TapNow Award ¥50,000, AIstudio MiYAGi Award ¥50,000, Smoothie Studio Award ¥50,000, and Special or Jury Awards ¥50,000 each, with more awards to be announced. Prizes stack if one film wins several awards. Money is paid in Japanese yen within two months of the Jan 16, 2027 ceremony, and winning films screen at future OMNI International events. At late-2026 rates ¥100,000 is roughly $650 to $700, so treat this as a festival credit and a deadline more than income",
-      "reward_usd_est": 3300,
-      "effort": "Medium",
-      "fit_score": 40,
-      "requirements": "Submit through FilmFreeway before Jan 1, 2027 16:59:59 JST, which is 07:59:59 UTC and 08:59:59 WAT on Jan 1, also stated as Dec 31, 2026 23:59:59 PST. Categories: Short Film and Animation at 1 to 10 minutes including credits, Commercial at 30 seconds plus or minus one second. The film must have been completed between Dec 1, 2025 and Jan 1, 2027, in .mp4 or .mov at Full HD or higher, with English subtitles if it has dialogue or narration. Generative AI must be used in at least one production stage and the tools and stages must be disclosed; films using AI only for cleanup or upscaling are not eligible. Already published or previously awarded films are eligible, and there is no limit on the number of films, one category per film. The Kling Award additionally needs at least 50 percent of the main body generated on Kling's official service with a Kling UID submitted. Free to enter, open to individuals and teams of any nationality; entrants under 18 need parent or guardian consent",
-      "summary": "OMNI TOKYO 2027 is a free, first-edition AI film festival in Tokyo paying over ¥500,000 across at least eight awards, and it accepts films that have already screened or been posted online, which makes it a low-cost second stop for an AI short finished this year. The cash per award is modest, roughly $650 to $700 for a top prize at late-2026 rates, so the real return is the Tokyo screening, the named film-industry jury and a festival credit that travels to future OMNI events. Fit is moderate for a creator with finished AI film work and English subtitles ready, and low for anyone starting a film from zero in the next three weeks. This is a time-boxed festival Campaign with cash awards, not an ambassador program.",
-      "source": "Official OMNI TOKYO 2027 site at omnitokyo.com/2027, read Dec 11, 2026: entries open on FilmFreeway and close Jan 1, 2027 16:59:59 JST, over ¥500,000 in prizes with the category and sponsor awards listed on the page, festival day Jan 16, 2027 at Digital Hollywood University, Surugadai Hall, Tokyo"
     },
     {
       "id": "flick-ai-film-festival-2027",
