@@ -1,6 +1,30 @@
 {
   "opportunities": [
     {
+      "id": "higgsfield-animation-contest-2027",
+      "manual": true,
+      "published_at": "2026-12-29",
+      "discovered_at": "2027-01-02",
+      "title": "Higgsfield Animation Contest Campaign, $500,000 cash across 25 awards for a 3 to 20 minute animated film, submissions Jan 15 to Jan 26 22:00 UTC",
+      "type": "Campaign",
+      "project": "Higgsfield",
+      "fit_score": 35,
+      "deadline": "2027-01-26T22:00:00Z",
+      "effort": "Very High",
+      "url": "https://higgsfield.ai/contests/animation-contest",
+      "reward_text": "Official Higgsfield contest page opened Jan 2, 2027: $500,000 cash across 25 awards, first $150,000, second $75,000, third $55,000, Audience Choice $55,000, 12 category awards at $10,000 and 9 honorable mentions at $5,000. Contest opened Dec 29, 2026, submissions open Jan 15 and close Jan 26, 2027, event metadata Jan 26 22:00 UTC, judging to Feb 9. Make a 3 to 20 minute animated film in a Higgsfield Contest Project, post the full film on YouTube and Instagram and the film or an excerpt on X, keep posts public until results, submit links plus an English description. Solo or team up to 4, unlimited entries, production grants up to 100,000 credits per project. No entry fee stated on the page opened, generation beyond any grant may cost credits, confirm grant before committing. Described as international, Nigeria not named on the page.",
+      "reward_usd_est": null,
+      "summary": "A Campaign, not an ambassador program, and separate from Higgsfield Arena Zero already listed. Fit is low to medium for a 2,500 follower page: the cash is real and category and honorable mention places are the realistic target, but a 3 minute plus film is heavy work, only 25 paid places exist, and Audience Choice favours big audiences. Only enter with a film already planned and grant credits confirmed.",
+      "angle": "A short Garden film where an agent must prove a payment happened without showing who paid, built for a category award rather than the top prize.",
+      "tags": [
+        "campaign",
+        "higgsfield",
+        "animation",
+        "ai-film",
+        "cash"
+      ]
+    },
+    {
       "id": "picsart-firegoat-1-0-challenge-2027",
       "manual": true,
       "published_at": "2027-01-02",

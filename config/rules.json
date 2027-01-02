@@ -247,7 +247,8 @@
     "Privacy Cash",
     "Hinkal",
     "Ethereum",
-    "Grok"
+    "Grok",
+    "Nym"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -560,6 +561,7 @@
     "Privacy Cash": "Privacy",
     "Hinkal": "Privacy",
     "Ethereum": "Web3",
-    "Grok": "AI"
+    "Grok": "AI",
+    "Nym": "Privacy"
   }
 }
