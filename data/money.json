@@ -1,6 +1,102 @@
 {
   "opportunities": [
     {
+      "id": "picsart-firegoat-1-0-challenge-2027",
+      "manual": true,
+      "published_at": "2027-01-02",
+      "discovered_at": "2027-01-02",
+      "title": "Picsart Made with Firegoat 1.0 Challenge Campaign, $5,000 cash each for 5 winners, closes Jan 7 15:00 UTC",
+      "type": "Campaign",
+      "project": "Picsart",
+      "fit_score": 45,
+      "deadline": "2027-01-07T15:00:00Z",
+      "effort": "Low to Medium",
+      "url": "https://picsart.com/firegoat-1-0-challenge/",
+      "reward_text": "Official Picsart rules opened Jan 2, 2027: five cash prizes of $5,000 USD each, $25,000 total, paid by electronic transfer within 30 days of winner verification, one prize per person. Submission period Dec 23, 2026 15:00 UTC to Jan 7, 2027 15:00 UTC. Open globally to adults with a valid Picsart account except Italy, Brazil, Japan, Quebec and OFAC sanctioned regions, so Nigeria is not excluded. Entry is an original video of at least 10 seconds made with Firegoat 1.0, up to 3 entries. Judged on creativity, visual quality, use of Firegoat, storytelling and entertainment. No entry fee stated, but generation uses Picsart credits and rules do not promise free credits, so check free balance before generating and do not buy a plan just to enter. Winners on or about Jan 10. Entrants grant a perpetual royalty free licence.",
+      "reward_usd_est": null,
+      "summary": "A Campaign, not an ambassador program. Fit is medium for a 2,500 follower page because judging is on the clip, not reach, and the brief is only 10 seconds, but there are just 5 paid places worldwide, model credit cost is unclear, and the licence grant is broad. Worth one strong clip only if free credits cover it.",
+      "angle": "A 10 second Garden scene where a private payment stays hidden while the public chain watches the door, one clean visual idea with no text wall.",
+      "tags": [
+        "campaign",
+        "picsart",
+        "firegoat",
+        "ai-video",
+        "cash"
+      ]
+    },
+    {
+      "id": "tapnow-kling-original-anime-contest-2027",
+      "manual": true,
+      "published_at": "2027-01-02",
+      "discovered_at": "2027-01-02",
+      "title": "TapNow x Kling Original Anime Contest Campaign, $20,000 first prize and $100 cash for 100 shortlisted entries, closes Jan 15 15:59 UTC",
+      "type": "Campaign",
+      "project": "TapNow and Kling AI",
+      "fit_score": 40,
+      "deadline": "2027-01-15T15:59:00Z",
+      "effort": "High",
+      "url": "https://tapnow.ai/event/88",
+      "reward_text": "Official TapNow event page opened Jan 2, 2027: registration and submission Dec 25, 2026 to Jan 15, 2027, deadline Jan 15 23:59 Beijing time, 15:59 UTC. Cash prizes: First Prize $20,000 for 1 winner, Best Animated Serial Series $8,000, Most Potential Animation IP $8,000, Best Original Character $3,000, Most Mind-Blowing $3,000, several $1,000 awards, and Shortlist Award $100 cash for 100 winners who did not win a professional award. Points cannot be redeemed for cash. First episode must use Kling 4.5 Preview on TapNow. Pre-production support can be requested at registration, allocated on profile and plan. No entry fee stated, but generation may use credits or quota, confirm support before committing. The $150,000 NEXTGEN fund is a contract opportunity, not a guaranteed prize.",
+      "reward_usd_est": null,
+      "summary": "A Campaign, not an ambassador program. The 100 shortlist places at $100 make this more reachable than winner takes all, and original IP suits his video work, but a full first episode on a named model by Jan 15 is heavy work in a crowded field. Only enter with support confirmed or a short episode already planned.",
+      "angle": "Episode one of a small Garden world where an agent must prove a payment happened without showing who paid, story first and privacy lesson second.",
+      "tags": [
+        "campaign",
+        "tapnow",
+        "kling",
+        "ai-animation",
+        "cash"
+      ]
+    },
+    {
+      "id": "roam-ai-imagine-2027-challenge",
+      "manual": true,
+      "published_at": "2027-01-01",
+      "discovered_at": "2027-01-02",
+      "title": "Roam AI Imagine 2027 Challenge Campaign, 60,000 ROAM plus $150 in Roam AI credits across 6 winners, closes Jan 11 02:00 UTC",
+      "type": "Campaign",
+      "project": "Roam",
+      "fit_score": 35,
+      "deadline": "2027-01-11T02:00:00Z",
+      "effort": "Low",
+      "url": "https://roamnetwork.medium.com/roam-ai-imagine-2027-challenge-f951fcac2b9e",
+      "reward_text": "Official Roam Medium post opened Jan 2, 2027, published Jan 1: campaign Dec 31, 2026 18:00 PST to Jan 10, 2027 18:00 PST, Jan 11 02:00 UTC. Pool 60,000 ROAM plus $150 Roam AI Credits across 6 winners: first 18,000 ROAM plus $45 credits, second 12,000 ROAM plus $30 credits for 2 winners, third 6,000 ROAM plus $15 credits for 3 winners. Create artwork with Roam AI incorporating 2027, like and repost official post on X and reply with artwork, model name, Roam AI ID and Roam App Referral Code. One entry per participant. No entry fee stated. Cash value of ROAM not stated, treat token part as unpriced, and entry doubles as referral promotion.",
+      "reward_usd_est": null,
+      "summary": "A Campaign, not an ambassador program. Low effort and simple X reply entry suit a small page, but only 6 winners, most value is ROAM with no stated cash value, and entry requires a referral code. A quick artwork only, not a main effort.",
+      "angle": "A 2027 Garden gate where the year is built into the scene and every visitor leaves no name behind.",
+      "tags": [
+        "campaign",
+        "roam",
+        "ai-art",
+        "x",
+        "token-reward"
+      ]
+    },
+    {
+      "id": "gate-square-new-creator-challenge-jan-2027",
+      "manual": true,
+      "published_at": "2027-01-01",
+      "discovered_at": "2027-01-02",
+      "title": "Gate Square New Creator Challenge Campaign, up to 50 USDT cash for new Gate Square creators, closes Jan 31 15:59 UTC",
+      "type": "Campaign",
+      "project": "Gate Square",
+      "fit_score": 38,
+      "deadline": "2027-01-31T15:59:00Z",
+      "effort": "Medium",
+      "url": "https://www.gate.com/campaigns/7407",
+      "reward_text": "Official Gate campaign page opened Jan 2, 2027, campaign period Dec 31, 2026 16:00 UTC to Jan 31, 2027 15:59 UTC confirmed in Gate January announcement. Open only to new users who had never published on Gate Square before campaign start, identity verification and registration required. First valid original post earns welcome red packet 0.1 to 10 USDT at random, 3 outstanding first time creators daily get 50 USDT Futures Position Voucher each. Five creator levels unlock up to 50 USDT cumulative cash, reviewed weekly, plus 14 days double exposure. Top level needs 18 posts, 1,000 average views, 30 average engagement. Position vouchers are not cash. No entry fee or deposit stated. Restricted regions may be unable to take part.",
+      "reward_usd_est": null,
+      "summary": "A Campaign, not an ambassador program, separate from Gate Square Creator Growth and Content Mining already listed. Fit low to medium: cash ceiling small, top level needs sustained Gate Square views, and it only works if he has never posted on Gate Square. Easy only if starting that account anyway.",
+      "angle": "Repurpose Privacy This Week explainers as short Gate Square posts on what a trade reveals, one plain point each.",
+      "tags": [
+        "campaign",
+        "gate-square",
+        "creator",
+        "usdt",
+        "new-creator"
+      ]
+    },
+    {
       "id": "travala-real-world-travel-sale-creator-campaign-2027",
       "manual": true,
       "published_at": "2027-01-01",

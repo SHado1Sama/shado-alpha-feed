@@ -242,7 +242,12 @@
     "Fuse",
     "NFPrompt",
     "Wallet of Satoshi",
-    "LCX Liberty Wallet"
+    "LCX Liberty Wallet",
+    "Relay",
+    "Privacy Cash",
+    "Hinkal",
+    "Ethereum",
+    "Grok"
   ],
   "project_watchlists": {
     "Privacy": [
@@ -550,6 +555,11 @@
     "Fuse": "Privacy",
     "NFPrompt": "AI",
     "Wallet of Satoshi": "Agentic Wallet",
-    "LCX Liberty Wallet": "Agentic Wallet"
+    "LCX Liberty Wallet": "Agentic Wallet",
+    "Relay": "Privacy",
+    "Privacy Cash": "Privacy",
+    "Hinkal": "Privacy",
+    "Ethereum": "Web3",
+    "Grok": "AI"
   }
 }
