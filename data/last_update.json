@@ -1,7 +1,5 @@
 {
-  "updated_at": "2027-01-02 16:42 UTC",
-  "auto_count": 47,
-  "total": 121,
-  "signals": 121,
-  "note": "Evening sweep Jan 2, 2027: added 6 manual signals (Privacy Pools Nym and Nox routing merged Jan 2 unannounced with Nox a 10 node demo testnet, Anthropic Claude titles to Sift disclosed Jan 1, Gloam payroll gas charging merged Jan 1 unannounced with no live run yet, Zcash Sapling to Ironwood migration merged Jan 1, Coinbase AgentKit payment status fix Jan 1, Bittensor founder pays restitution Jan 1 report). Expired 0 signals, Dec 26 is the 7 day keep line today. Money: added 1 Campaign (Higgsfield Animation Contest $500,000 across 25 awards, submissions Jan 15 to Jan 26, fit 35). Freshness audit Jan 3 to 5 deadlines: RollerCoin Week 53 live to Jan 3, TokenPocket and Monica still open, keldrin closes Jan 4, PixVerse pages did not render status text, no retirements. Shown not slotted: Privacy Pools Starknet sign-in fix Jan 2, Miden wallet lock requeue Jan 2, Fhenix CoFHE hardening Jan 1, NY RAISE Act Jan 1, CryptoPunk sale Jan 2, Boundless staking credits Jan 2. Held: ZODL holder pressure allegation Jan 2 primary forum post not located (forum search checked), FluidTokens Midnight primary not opened, RaptorX Superteam reward and deadline still not rendered on listing, AIMMOVIE deadline not on official page opened, Binance Cookies verified as trading and referral campaign not creator work, do not list."
+  "updated_at": "2027-01-02 16:45 UTC",
+  "auto_count": 37,
+  "total": 111
 }
